@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商品企画 基礎から実践へ</title>
+<meta name="claude:search" content="商品企画の基本を、顧客理解・価値設計・検証・事業化・改善の流れで30章と用語集48語にまとめた日本語の図解学習ページ。架空のマイボトルを例に、ニーズの氷山図、狩野モデルの家、VPC、6W2H、スネークプロット、CSポートフォリオ、QFD、ステージゲート、16週間スケジュールなどを図で示し、損益分岐点の計算ツールも付く。紺とティールとオレンジの図解スタイル。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 実務に使える教科書。明るく、要点がすぐ目に入る。
+   IDEA: 企画会議のホワイトボード。1章ずつ図解パネルが並び、架空のマイボトルが全章を貫く。
+   PICTURE: 顧客理解→価値設計→検証→事業化→改善の5段サイクル図。各章も氷山・家・マップ・表で描く。
+   COLOUR+TYPE: 元資料の紺 #14284b を地の色、ティール #127a72 を主、オレンジ #e2661b を差し色。Zen Kaku Gothic New。
+   LAYOUT: 部ごとの帯、章ごとに番号+見出し+要点+図解パネル+実践ポイント。600px未満で1列。 */
+:root{color-scheme:light dark;--bg:light-dark(#f9f7f3,#0e1626);--card:light-dark(#fff,#16223a);--ink:light-dark(#14202f,#eef2f7);--mut:light-dark(#566170,#a6b1c2);--line:light-dark(#dde3e6,#2a3852);--teal:light-dark(#127a72,#4cc7b8);--tl:light-dark(#e2f1ef,#173535);--or:light-dark(#d9580f,#f5924f);--ol:light-dark(#fde9dc,#3a2618);--navy:light-dark(#14284b,#0a1428);--red:light-dark(#c8352c,#f07a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,h4{text-wrap:balance;line-height:1.3;margin:0}p{margin:0}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero .kick{color:#ffb37f;font-weight:700;font-size:15px}
+.hero h1{font-size:clamp(32px,4.2vw,50px);font-weight:900;line-height:1.1;margin-top:8px}
+.hero .lead{font-size:17px;margin-top:18px;color:#d5deeb;max-width:34em}
+.hero .q{margin-top:22px;background:#ffffff14;border-left:5px solid #f5924f;padding:12px 16px;font-weight:700;font-size:17px}
+.hero .q small{display:block;font-weight:400;color:#b7c3d6;font-size:13px}
+.cyc svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="kick">商品企画 基礎から実践へ ・ 図解30章+用語集</p>
+      <h1>顧客の困りごとを、<br>価値に変えて届ける</h1>
+      <p class="lead">商品企画は、顧客の困りごとを価値に変え、事業として届ける活動。顧客理解から企画書までを、架空のマイボトルを例に一枚ずつ図解します。</p>
+      <p class="q"><small>実践ポイント</small>企画の出発点は「何を作りたいか」より「誰の何を変えるか」。</p>
+    </div>
+    <div class="cyc">
+      <svg viewBox="0 0 600 480" role="img" aria-label="商品企画の5段階サイクル。1顧客理解、2価値設計、3検証、4事業化、5改善が中心の『顧客に価値を届ける商品』を囲んで回る">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4cc7b8"/></marker></defs>
+        <circle cx="300" cy="245" r="165" fill="none" stroke="#4cc7b8" stroke-width="8" stroke-dasharray="40 22" opacity=".6"/>
+        <g fill="none" stroke="#4cc7b8" stroke-width="9" stroke-linecap="round" marker-end="url(#ah)">
+          <path d="M365 95 Q430 110 450 160"/><path d="M470 300 Q460 360 405 385"/><path d="M250 410 Q190 400 165 360"/><path d="M135 230 Q140 150 200 110"/></g>
+        <circle cx="300" cy="245" r="92" fill="#f5924f"/><circle cx="300" cy="245" r="92" fill="none" stroke="#ffffff55" stroke-width="10"/>
+        <rect x="282" y="190" width="36" height="66" rx="10" fill="#fff"/><rect x="286" y="178" width="28" height="16" rx="5" fill="#14284b"/>
+        <text x="300" y="285" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">顧客に価値を</text><text x="300" y="306" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">届ける商品</text>
+        <g font-weight="900" text-anchor="middle">
+          <g transform="translate(300 70)"><circle r="54" fill="#fff"/><text y="-8" font-size="22" fill="#d9580f">1</text><text y="18" font-size="18" fill="#14284b">顧客理解</text></g>
+          <g transform="translate(470 220)"><circle r="54" fill="#fff"/><text y="-8" font-size="22" fill="#d9580f">2</text><text y="18" font-size="18" fill="#14284b">価値設計</text></g>
+          <g transform="translate(405 405)"><circle r="54" fill="#fff"/><text y="-8" font-size="22" fill="#d9580f">3</text><text y="18" font-size="18" fill="#14284b">検証</text></g>
+          <g transform="translate(195 405)"><circle r="54" fill="#fff"/><text y="-8" font-size="22" fill="#d9580f">4</text><text y="18" font-size="18" fill="#14284b">事業化</text></g>
+          <g transform="translate(130 220)"><circle r="54" fill="#fff"/><text y="-8" font-size="22" fill="#d9580f">5</text><text y="18" font-size="18" fill="#14284b">改善</text></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.nav{position:relative;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;background:var(--tl)}
+.nav a:hover{background:var(--teal);color:#fff}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+.part{background:var(--teal);color:#fff;padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.part .wrap{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}.part h2{font-size:clamp(26px,3.4vw,40px);font-weight:900}.part span{color:#d9f1ed}
+.ch{padding:clamp(28px,4vw,56px) max(5vw,16px);border-bottom:1px solid var(--line)}
+.ch-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:center;margin-bottom:22px}
+.no{grid-row:span 2;font-size:clamp(44px,6vw,72px);font-weight:900;color:var(--or);line-height:1;font-variant-numeric:tabular-nums}
+.ch-h h3{font-size:clamp(24px,3vw,34px);font-weight:900}
+.msg{font-weight:700;color:var(--teal)}.msg::before{content:"要点 ";color:var(--or)}
+.g2,.g3,.g4{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 1px 0 var(--line),0 6px 18px #14284b0d}
+.card h4{font-size:18px;font-weight:900;color:var(--teal);margin-bottom:6px}
+.card.o h4{color:var(--or)}.card p,.card li{font-size:15px}
+.card ul{margin:0;padding-left:1.2em}
+.k{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:900;font-size:15px;margin-right:8px;vertical-align:-6px}
+.card.o .k{background:var(--or)}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 0;align-items:stretch}
+.flow li{flex:1 1 120px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--tl);font-weight:700;padding:10px 22px 10px 26px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);min-height:56px;line-height:1.35;font-size:15px}
+.flow li:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-left:16px}
+.flow li:nth-child(even){background:var(--ol)}
+.flow.end li:last-child{background:var(--or);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:var(--ol);border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px}
+.chip.t{background:var(--tl)}
+.ex{display:flex;gap:16px;align-items:center;background:var(--tl);border-radius:16px;padding:16px 18px;margin-top:16px}
+.ex b.lb{flex:none;background:var(--teal);color:#fff;border-radius:10px;padding:6px 12px;font-size:14px}
+.pt{display:flex;gap:16px;align-items:center;margin-top:18px;background:var(--navy);color:#fff;border-radius:16px;padding:14px 18px;font-weight:700;font-size:17px}
+.pt b.lb{flex:none;background:var(--or);border-radius:10px;padding:6px 12px;font-size:14px}
+.pt em{font-style:normal;color:#ffb37f}
+.note{margin-top:16px;background:var(--ol);border-left:6px solid var(--or);border-radius:0 12px 12px 0;padding:12px 16px;font-size:15px}
+.note b{color:var(--or)}
+.mt{margin-top:16px}
+.lbl{font-weight:900;font-size:16px;margin:22px 0 10px}
+details.slide{margin-top:18px}
+details.slide summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:var(--mut)}
+details.slide img{display:block;width:100%;max-width:900px;height:auto;border-radius:12px;border:1px solid var(--line)}
+table.t{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;background:var(--card);border-radius:14px;overflow:hidden}
+table.t th,table.t td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t thead th{background:var(--teal);color:#fff}
+table.t tbody th{background:var(--tl);white-space:nowrap}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;background:var(--card);border-radius:18px;padding:20px;border:2px solid var(--teal)}
+.calc label{display:grid;gap:4px;font-size:14px;font-weight:700;margin-bottom:12px}
+.calc input{min-height:44px;font-size:16px;padding:6px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);width:100%}
+.res{display:grid;gap:10px}.res div{background:var(--tl);border-radius:12px;padding:10px 14px}
+.res small{display:block;font-size:13px;color:var(--mut);font-weight:700}
+.res b{font-size:clamp(24px,3.4vw,34px);font-weight:900;color:var(--teal);white-space:nowrap;font-variant-numeric:tabular-nums}
+.res div.hi{background:var(--ol)}.res div.hi b{color:var(--or)}
+.sample{font-size:13px;color:var(--mut);margin-top:6px}
+.fig svg{width:100%;height:auto;display:block}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.g2,.g4{grid-template-columns:minmax(0,1fr)}.flow li{flex-basis:100%;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),50% 100%,0 calc(100% - 10px));padding:10px 14px 18px}.flow li:first-child{clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),50% 100%,0 calc(100% - 10px));padding-left:14px}.ex,.pt{flex-direction:column;align-items:flex-start}.calc{grid-template-columns:minmax(0,1fr)}table{font-size:13px}}
+</style>
+<nav class="nav" aria-label="部の一覧"><div class="scroll">
+<a href="#p1">全体像</a><a href="#p2">顧客を知る</a><a href="#p3">価値を設計する</a><a href="#p4">手法で確かめる</a><a href="#p5">事業として成立させる</a><a href="#p6">チームと発売</a><a href="#glossary">用語集</a>
+</div></nav>
+
+<!-- PART 1 -->
+<div class="part" id="p1"><div class="wrap"><h2>全体像</h2><span>第1〜3章 ・ 企画の流れ、役割分担、BtoCとBtoB</span></div></div>
+
+<section class="ch" id="c01"><div class="wrap">
+  <div class="ch-h"><span class="no">01</span><h3>商品企画の全体像</h3><p class="msg">商品企画は、顧客の困りごとを価値に変え、事業として届ける活動。</p></div>
+  <ol class="flow end">
+    <li>1 顧客理解<br>現場の行動と不満を観察する</li><li>2 価値設計<br>誰に何を約束するかを決める</li><li>3 検証<br>仮説を顧客の反応で確かめる</li><li>4 事業化<br>採算・技術・体制を整える</li><li>5 改善<br>発売後の利用実態から育てる</li>
+  </ol>
+  <div class="ex"><b class="lb">実例(架空例)</b><p><b>「速乾やわらかタオル」の企画</b>:忙しい共働き世帯の「洗濯後に乾きにくい・ごわつく」という不満を、速く乾いてやわらかなタオルで解決する。</p></div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>企画の出発点は「何を作りたいか」より<em>「誰の何を変えるか」</em>。</span></p>
+  <details class="slide"><summary>元のスライドを見る(01/30)</summary><img data-n="01" alt="元スライド 01"></details>
+</div></section>
+
+<style>
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.roles .card{border-top:8px solid var(--teal);text-align:center}
+.roles .q{font-size:22px;font-weight:900;margin:4px 0 8px}
+.board{margin-top:14px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;align-items:center}
+.board b{font-size:18px}.board .chips .chip{background:#ffffff1f;color:#fff}
+@media(max-width:700px){.roles,.board{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c02"><div class="wrap">
+  <div class="ch-h"><span class="no">02</span><h3>企画・開発・マーケティングの役割</h3><p class="msg">3つの役割をつなぐと、価値の取りこぼしが減る。</p></div>
+  <div class="roles">
+    <div class="card"><h4>商品企画</h4><p class="q">何を・誰に・なぜ。</p><span class="chip">成果物:コンセプトと要求品質</span></div>
+    <div class="card"><h4>製品開発</h4><p class="q">どう作るか。</p><span class="chip">成果物:仕様・試作品・量産設計</span></div>
+    <div class="card"><h4>マーケティング</h4><p class="q">どう届けるか。</p><span class="chip">成果物:価格・販路・伝達・顧客接点</span></div>
+  </div>
+  <div class="board"><b>↕ 共有ボード</b><div><p style="margin-bottom:8px">市場の反応(顧客の声・評価)を3部門で共有し、並行して見直す。</p><div class="chips"><span class="chip">気づき</span><span class="chip">改善案</span><span class="chip">次のアクション</span></div></div></div>
+  <p class="lbl">例(架空例):洗いやすいボトルの価値を、構造・販売ページ・サポートまで一貫させる</p>
+  <ol class="flow end"><li>構造(製品開発)</li><li>販売ページ(マーケティング)</li><li>サポート(マーケティング)<br>「お手入れ方法をご案内します」</li></ol>
+  <details class="slide"><summary>元のスライドを見る(02/30)</summary><img data-n="02" alt="元スライド 02"></details>
+</div></section>
+
+<style>
+.bb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px}
+.who{display:grid;gap:10px;margin-top:10px}
+.who.two{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.who.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.who>div{background:var(--tl);border-radius:12px;padding:10px 12px;font-size:14px}
+.who b{display:block;font-size:16px;color:var(--teal)}
+.who .same{font-size:12px;text-align:center;color:var(--mut);font-weight:700}
+@media(max-width:900px){.bb{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.who.two,.who.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c03"><div class="wrap">
+  <div class="ch-h"><span class="no">03</span><h3>BtoCとBtoBの企画の違い</h3><p class="msg">利用する人と、購入を決める人を分けて考える。</p></div>
+  <div class="bb">
+    <div class="card"><h4>BtoC(個人向け)</h4><p>家庭での購買関係者。例:架空の家庭用コーヒーメーカー「ホームブリュー」</p>
+      <div class="who two"><div><b>利用者</b>主に使う人。コーヒーを淹れて楽しむ。使いやすさ・おいしさを重視。</div><span class="same">↔<br>同一の<br>場合も多い</span><div><b>購入者</b>お金を払う人・意思決定者。家計の中で購入を判断。価格・デザイン・評判などを総合的に検討。</div></div></div>
+    <div class="card"><h4>BtoB(法人向け)</h4><p>企業での購買関係者。例:架空の業務効率化ツール「ワークフローPro」</p>
+      <div class="who three"><div><b>利用者</b>現場の担当者。日々の業務で使う。使いやすさ・作業効率の向上を重視。</div><div><b>購買担当</b>導入を検討・調達。複数の製品を比較し、価格・契約条件・サポート体制・運用負担を確認。</div><div><b>決裁者</b>最終的に承認する人。導入の効果(コスト削減・生産性向上)、投資対効果・導入条件(期間・体制等)を判断。</div></div></div>
+  </div>
+  <div class="g4 mt">
+    <div class="card"><h4>BtoC</h4><p>生活場面、使いやすさ、感情的な満足を捉える。</p></div>
+    <div class="card"><h4>BtoB</h4><p>現場の課題、導入効果、運用負担を捉える。利用者・購買担当・決裁者の関心を整理する。</p></div>
+    <div class="card o"><h4>BtoCでも注意が必要</h4><p>贈答品や家族向け商品では購入者と利用者が異なる。</p></div>
+    <div class="card"><h4>検討の前提</h4><p>価格帯や検討期間は商材によって変わる。</p></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4><span class="k">1</span>現場には使いやすさを説明する</h4><p>日々の業務で無理なく使えること、作業が楽になることを、具体的な利用シーンや効果のイメージで伝える。</p></div>
+    <div class="card o"><h4><span class="k">2</span>決裁者には効果と導入条件を説明する</h4><p>コスト削減・生産性向上などの導入効果と、費用・導入期間・体制・リスクなどの導入条件を明確に示す。</p></div>
+  </div>
+  <details class="slide"><summary>元のスライドを見る(03/30)</summary><img data-n="03" alt="元スライド 03"></details>
+</div></section>
+
+<!-- PART 2 -->
+<div class="part" id="p2"><div class="wrap"><h2>顧客を知る</h2><span>第4〜8章 ・ ペルソナ、ニーズとインサイト、行動観察、インタビュー、体験価値</span></div></div>
+
+<style>
+.funnel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:stretch}
+.funnel>div{padding:14px;text-align:center;color:#fff;display:grid;align-content:center;gap:4px}
+.funnel>div:nth-child(1){background:#5f8f9a;border-radius:16px 0 0 16px}.funnel>div:nth-child(2){background:#2f8580}.funnel>div:nth-child(3){background:var(--teal)}.funnel>div:nth-child(4){background:var(--or);border-radius:0 16px 16px 0}
+.funnel b{font-size:20px}.funnel p{font-size:13px;opacity:.95}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;margin:4px 0}.dots i{width:10px;height:10px;border-radius:50%;background:#fff;opacity:.85}
+.prof{display:grid;grid-template-columns:7em minmax(0,1fr);gap:0;font-size:14px}
+.prof dt{font-weight:900;color:var(--teal);padding:6px 0;border-bottom:1px solid var(--line)}.prof dd{margin:0;padding:6px 0;border-bottom:1px solid var(--line)}
+@media(max-width:700px){.funnel{grid-template-columns:repeat(2,minmax(0,1fr))}.funnel>div{border-radius:0!important}}
+</style>
+<section class="ch" id="c04"><div class="wrap">
+  <div class="ch-h"><span class="no">04</span><h3>ターゲットとペルソナ</h3><p class="msg">属性だけでなく、困る場面と行動を具体化する。</p></div>
+  <div class="funnel">
+    <div><b>市場</b><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><p>さまざまなニーズを持つ大きな市場(全体の顧客)</p></div>
+    <div><b>セグメント</b><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></span><p>共通の課題や行動でまとめた層(例:通勤でボトルを使う人)</p></div>
+    <div><b>ターゲット</b><span class="dots"><i></i><i></i><i></i></span><p>価値を最優先で届ける顧客群(例:毎日ボトルを持ち歩く通勤者)</p></div>
+    <div><b>ペルソナ</b><span class="dots"><i></i></span><p>1人の人物として生活場面まで具体化(例:通勤者のAさん)</p></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4>架空例:毎朝ボトルを持参し、夜の洗浄が負担になっている通勤者</h4>
+      <dl class="prof"><dt>年齢・職業</dt><dd>32歳・会社員(事務職)</dd><dt>利用場面</dt><dd>平日の通勤・勤務中に水分補給(毎朝ボトルを持参)</dd><dt>代替手段</dt><dd>ペットボトル飲料の購入、社内の給茶機</dd><dt>不満</dt><dd>夜の洗浄(パーツの分解・乾燥)が手間で続けにくい。</dd><dt>購入条件</dt><dd>洗いやすい(パーツが少ない)、衛生的、毎日使える耐久性、5,000円以内。</dd></dl></div>
+    <div style="display:grid;gap:12px">
+      <div class="card"><h4>用語</h4><p><b>セグメント</b>:似た課題や行動を持つ市場のまとまり。<br><b>ターゲット</b>:優先して価値を届ける顧客群。<br><b>ペルソナ</b>:調査に基づき顧客像を具体化したもの。</p></div>
+      <div class="card o"><h4>記録と扱い方</h4><ul><li>年齢・職業に加え、利用場面、代替手段、不満、購入条件を記録する。</li><li>架空の設定を事実として扱わず、仮説を検証する。</li></ul></div>
+    </div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>市場を分け、共通の課題でセグメントをつくる → 価値を届ける優先顧客(ターゲット)を決める → 具体的な人物像(ペルソナ)で、<em>困る場面と行動</em>を明確にする。</span></p>
+  <details class="slide"><summary>元のスライドを見る(04/30)</summary><img data-n="04" alt="元スライド 04"></details>
+</div></section>
+
+<style>
+.ice{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px;align-items:center}
+.lv{display:grid;gap:12px}
+.lv .card{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;align-items:center}
+.lv .card h4{margin:0}
+@media(max-width:820px){.ice{grid-template-columns:minmax(0,1fr)}.lv .card{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c05"><div class="wrap">
+  <div class="ch-h"><span class="no">05</span><h3>顕在ニーズ・潜在ニーズ・インサイト</h3><p class="msg">言葉の奥にある、行動の理由を探る。</p></div>
+  <div class="ice">
+    <div class="fig"><svg viewBox="0 0 360 380" role="img" aria-label="氷山の図。水面上の顕在ニーズ、水面下の潜在ニーズ、さらに深いインサイト">
+      <rect x="0" y="120" width="360" height="260" fill="var(--tl)"/>
+      <path d="M180 18 L230 78 L262 120 L98 120 L140 66Z" fill="#fff" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M98 120 L262 120 L300 210 L270 300 L200 365 L150 360 L80 290 L60 200Z" fill="var(--teal)" opacity=".85"/>
+      <line x1="0" y1="120" x2="360" y2="120" stroke="var(--teal)" stroke-width="3"/>
+      <text x="180" y="92" text-anchor="middle" font-weight="900" font-size="18" fill="var(--navy)">顕在ニーズ</text>
+      <text x="180" y="185" text-anchor="middle" font-weight="900" font-size="18" fill="#fff">潜在ニーズ</text>
+      <text x="180" y="290" text-anchor="middle" font-weight="900" font-size="18" fill="#fff">インサイト</text>
+      <text x="8" y="112" font-size="12" font-weight="700" fill="var(--mut)">表面(言葉にできる)</text>
+      <text x="8" y="372" font-size="12" font-weight="700" fill="var(--mut)">深層(行動の理由・動機)</text>
+    </svg></div>
+    <div class="lv">
+      <div class="card"><h4>顕在ニーズ</h4><p>本人が言葉にできる要望。<br><span class="chip">例「洗いやすいボトルが欲しい」</span></p></div>
+      <div class="card"><h4>潜在ニーズ</h4><p>十分に言語化されていない願望や不満。<br><span class="chip">例「夜の家事を減らしたい」</span></p></div>
+      <div class="card o"><h4>インサイト</h4><p>行動や矛盾から見いだす動機への洞察。<br><span class="chip">例「丁寧に暮らしたいが手間は増やしたくない」</span></p></div>
+      <p class="note" style="margin:0"><b>注意</b> 洞察は仮説であり、追加の観察で確かめる。</p>
+    </div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>顧客の発言を言い換えるだけでなく、<em>背景と行動を結び付ける</em>。 発言(要望)+ 行動(実際の振る舞い)+ 背景(状況・価値観)</span></p>
+  <details class="slide"><summary>元のスライドを見る(05/30)</summary><img data-n="05" alt="元スライド 05"></details>
+</div></section>
+
+<style>
+.scn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.scn .card{position:relative;padding-top:24px}
+.scn .bub{background:var(--ol);border-radius:14px;padding:8px 12px;font-weight:700;margin:8px 0;position:relative}
+.scn .bub::after{content:"";position:absolute;left:22px;bottom:-8px;border:8px solid transparent;border-top-color:var(--ol);border-bottom:0}
+.fx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:14px;overflow:hidden}
+.fx>div{padding:12px 14px;font-size:14px}.fx>div:first-child{background:var(--tl)}.fx>div:last-child{background:var(--ol)}
+.fx b{display:block;margin-bottom:4px}
+@media(max-width:820px){.scn,.fx{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c06"><div class="wrap">
+  <div class="ch-h"><span class="no">06</span><h3>行動観察の3つの場面</h3><p class="msg">買う前・使用中・使用後をつなぐと課題が見える。</p></div>
+  <div class="scn">
+    <div class="card"><h4><span class="k">1</span>買う前:店頭選択</h4><p class="bub">「どれがいい?」</p><p>容量? 軽さ? 洗いやすさ? 価格?<br><b>見る点</b>:何と比較し、どの情報で迷うか。</p></div>
+    <div class="card"><h4><span class="k">2</span>使用中:通勤利用</h4><p class="bub">「片手だと開けにくい…」</p><p><b>見る点</b>:どこで手が止まり、何で代用するか。</p></div>
+    <div class="card o"><h4><span class="k">3</span>使用後:台所洗浄</h4><p class="bub">「乾かす場所が足りない…」</p><p><b>見る点</b>:片付け、継続、他者への紹介にどんな負担があるか。</p></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4>観察の記録の分け方</h4><div class="chips"><span class="chip t">発言(口にした言葉)</span><span class="chip t">行動(実際のふるまい)</span><span class="chip t">環境(場所・状況・周囲のモノ)</span></div></div>
+    <div><p class="lbl" style="margin-top:0">事実と解釈を分けて残す</p><div class="fx"><div><b>観察した事実(見た・聞いた・起きたこと)</b>・飲む前にフタを両手で開けた<br>・洗った後、置き場所を探していた</div><div><b>企画者の解釈(そこから考えたこと)</b>・片手で開けにくい構造が負担<br>・乾かすスペースが不足し、継続の妨げになっている</div></div></div>
+  </div>
+  <div class="ex"><b class="lb">実例(架空例)</b><p>通勤で使うマイボトルの観察。店頭での選択、移動中の飲用、帰宅後の洗浄までを追い、「開けやすさ」「乾かしやすさ」「持ち運びの負担」などの課題を発見する。</p></div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>ボトルの性能だけでなく、<em>乾かす場所</em>や<em>持ち運ぶ荷物</em>まで見る。</span></p>
+  <details class="slide"><summary>元のスライドを見る(06/30)</summary><img data-n="06" alt="元スライド 06"></details>
+</div></section>
+
+<style>
+.qs{display:grid;gap:8px}.qs div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;align-items:center;background:var(--tl);border-radius:12px;padding:8px 12px;font-weight:700}
+.qs b{background:var(--teal);color:#fff;border-radius:8px;text-align:center;padding:2px 0;font-size:14px}
+.vs2{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin-top:18px}
+.vs2>div{border-radius:14px;padding:14px;font-weight:900;font-size:18px;text-align:center}
+.vs2 .ng{background:var(--card);border:2px solid var(--line);color:var(--mut)}.vs2 .ok{background:var(--ol);border:2px solid var(--or)}
+@media(max-width:600px){.vs2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c07"><div class="wrap">
+  <div class="ch-h"><span class="no">07</span><h3>本音を探るインタビュー</h3><p class="msg">欲しい商品より、最近の具体的な経験を聞く。</p></div>
+  <div class="g2">
+    <div class="card"><h4>エピソード記録(例・架空例)</h4>
+      <dl class="prof"><dt>いつ</dt><dd>昨日の帰宅時</dd><dt>何に困った</dt><dd>急な雨でバッグの中身が濡れた</dd><dt>どう対応した</dt><dd>コンビニでビニール袋を購入</dd><dt>代用品の不満</dt><dd>見た目がよくない、持ち運びにかさばる</dd><dt>望む変化</dt><dd>普段からカバンに入れておける、コンパクトで丈夫なもの</dd></dl></div>
+    <div style="display:grid;gap:12px;align-content:start">
+      <div class="qs"><div><b>質問1</b>最後に困ったのはいつですか。</div><div><b>質問2</b>そのとき、どう対応しましたか。</div><div><b>質問3</b>今の代用品のどこが不満ですか。</div><div><b>質問4</b>何が変われば助かりますか。</div></div>
+      <p class="note" style="margin:0"><b>注意</b> 誘導質問や賛成を求める説明を避ける。</p>
+      <p class="note" style="margin:0;background:var(--tl);border-color:var(--teal)"><b style="color:var(--teal)">限界</b> 少人数調査は仮説発見に有効だが、市場全体の割合は推定できない。</p>
+    </div>
+  </div>
+  <div class="vs2"><div class="ng">✕『この機能は便利ですよね?』</div><span style="font-size:24px;color:var(--or)">→</span><div class="ok">○『昨日はどう使いましたか?』</div></div>
+  <details class="slide"><summary>元のスライドを見る(07/30)</summary><img data-n="07" alt="元スライド 07"></details>
+</div></section>
+
+<section class="ch" id="c08"><div class="wrap">
+  <div class="ch-h"><span class="no">08</span><h3>機能から体験価値へ</h3><p class="msg">顧客が得る変化まで説明すると価値が伝わる。</p></div>
+  <div class="g3">
+    <div class="card"><h4>機能</h4><p>商品が備える仕組み。</p><p class="mt"><span class="chip t">分解しやすい構造</span></p></div>
+    <div class="card"><h4>便益</h4><p>その仕組みでできること。</p><p class="mt"><span class="chip t">洗浄しやすい</span></p></div>
+    <div class="card o"><h4>体験価値</h4><p>生活や仕事で感じる意味。</p><p class="mt"><span class="chip">夜の片付けが気軽になる</span></p></div>
+  </div>
+  <p class="lbl">利用体験の設計 ― 開封・初回利用・継続利用の各段階に、迷いを減らす工夫を置く</p>
+  <ol class="flow end"><li>開封<br>すぐ使えるように、中身と手順をわかりやすく</li><li>初回利用<br>迷わず使えるシンプルな操作とガイド</li><li>継続利用<br>日々の手入れが簡単で、使い続けたくなる工夫</li></ol>
+  <p class="pt"><b class="lb">実践ポイント</b><span>機能の数より、顧客にとって<em>重要な変化</em>を優先する。</span></p>
+  <details class="slide"><summary>元のスライドを見る(08/30)</summary><img data-n="08" alt="元スライド 08"></details>
+</div></section>
+
+<!-- PART 3 -->
+<div class="part" id="p3"><div class="wrap"><h2>価値を設計する</h2><span>第9〜14章 ・ 3C・STP・4P、VPC、狩野モデル、コンセプトと6W2H</span></div></div>
+
+<style>
+.fw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fw .card{border-top:8px solid var(--teal)}.fw .card:last-child{border-top-color:var(--or)}
+.fw .big{font-size:34px;font-weight:900;color:var(--navy);line-height:1}
+:root[data-theme=dark] .fw .big{color:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fw .big{color:#fff}}
+.fw dl{margin:8px 0 0;font-size:14px}.fw dt{font-weight:900;color:var(--teal)}.fw dd{margin:0 0 6px}
+@media(max-width:900px){.fw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c09"><div class="wrap">
+  <div class="ch-h"><span class="no">09</span><h3>3C・STP・4Pをつなぐ</h3><p class="msg">市場理解を、対象顧客と実行施策に落とし込む。各分析を別々に埋めず、同じ顧客課題を軸に接続する。</p></div>
+  <div class="fw">
+    <div class="card"><span class="big">3C</span><p>市場・競合・自社を整理し、機会を見つける。</p><dl><dt>Customer(顧客)</dt><dd>顧客のニーズ・課題・行動</dd><dt>Competitor(競合)</dt><dd>競合の提供価値・強み・弱み</dd><dt>Company(自社)</dt><dd>自社の強み・資源・実現性</dd></dl></div>
+    <div class="card"><span class="big">STP</span><p>狙う市場と独自の立ち位置を決める。</p><dl><dt>Segmentation(市場分割)</dt><dd>市場をニーズ・属性などで分ける</dd><dt>Targeting(対象選定)</dt><dd>狙うべき顧客セグメントを選ぶ</dd><dt>Positioning(独自の位置づけ)</dt><dd>競合と比べた独自の価値・役割を明確にする</dd></dl></div>
+    <div class="card"><span class="big">4P</span><p>位置づけを具体的な実行施策に落とし込む。</p><dl><dt>Product(商品)</dt><dd>提供する機能・仕様・価値</dd><dt>Price(価格)</dt><dd>価格設定・価格戦略</dd><dt>Place(販路)</dt><dd>届けるチャネル・販売方法</dd><dt>Promotion(販促)</dt><dd>認知・興味・購買を促す伝え方</dd></dl></div>
+  </div>
+  <p class="lbl">例(架空例):洗浄負担の発見 → 忙しい通勤者 → 手入れの楽な商品と伝え方</p>
+  <ol class="flow end"><li>1. 課題の発見(3C)<br>顧客の声から「毎日の洗浄が面倒」という負担を発見</li><li>2. 対象の設定(STP)<br>時間が限られる忙しい通勤者をメインターゲットに「手入れの手間が少ない」を位置づけ</li><li>3. 施策への展開(4P)<br>洗いやすい構造の商品を開発し「サッと洗えて毎日ラク」で訴求</li></ol>
+  <p class="pt"><b class="lb">実践ポイント</b><span>顧客課題を起点に3C→STP→4Pを一貫して設計し、各フレームの結論を次に引き継ぐ。<em>分析で終わらず、具体的な商品と伝え方まで落とし込む。</em></span></p>
+  <details class="slide"><summary>元のスライドを見る(09/30)</summary><img data-n="09" alt="元スライド 09"></details>
+</div></section>
+
+<style>
+.jpg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.jpg .card{border-top:8px solid var(--teal)}.jpg .card:nth-child(2){border-top-color:var(--red)}.jpg .card:nth-child(3){border-top-color:var(--or)}
+.jpg h4 small{display:block;font-size:13px;color:var(--mut)}
+@media(max-width:900px){.jpg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c10"><div class="wrap">
+  <div class="ch-h"><span class="no">10</span><h3>VPC:顧客プロフィール</h3><p class="msg">提供する商品より先に、顧客の世界を整理する。</p></div>
+  <p style="margin-bottom:14px">VPCは顧客課題と提供価値の対応を確認する枠組み。1つの顧客セグメントごとに作り、<b>重要度</b>と<b>根拠</b>を記す。顧客セグメントの例:通勤者(都市部で働く社会人)。</p>
+  <div class="jpg">
+    <div class="card"><h4>Jobs<small>やりたいこと</small></h4><p>顧客が達成したいこと・実現したい状態。</p><ul class="mt"><li>機能的:用を足す、効率を高める</li><li>社会的:周囲からどう見られたいか</li><li>感情的:どんな気持ちになりたいか</li></ul></div>
+    <div class="card"><h4 style="color:var(--red)">Pains<small>困りごと・障害</small></h4><p>Jobsの達成を妨げる不便、負担、不安。</p><ul class="mt"><li>手間がかかる(例:洗浄・準備)</li><li>コストや時間の負担</li><li>衛生面の不安(例:汚れ・におい)</li></ul></div>
+    <div class="card o"><h4>Gains<small>得たい成果・価値</small></h4><p>顧客が望む成果、満足、理想の状態。</p><ul class="mt"><li>より快適・便利になる</li><li>安心・清潔で使える</li><li>気分が上がる、生活が良くなる</li></ul></div>
+  </div>
+  <p class="lbl">実践例(架空例)― テーマ:通勤者向けのマイボトル(飲み物の携帯)</p>
+  <ol class="flow end"><li>Jobs:飲み物を携帯したい</li><li>Pains:洗浄が面倒</li><li>Gains:清潔に気軽に持ち歩きたい</li></ol>
+  <p class="pt"><b class="lb">実践ポイント</b><span>1つの顧客セグメントに絞って作る。Jobs・Pains・Gainsを具体的に書く。各項目に<em>重要度(高・中・低)</em>と<em>根拠(事実・声・データ)</em>を記す。</span></p>
+  <details class="slide"><summary>元のスライドを見る(10/30)</summary><img data-n="10" alt="元スライド 10"></details>
+</div></section>
+
+<style>
+.link{display:grid;gap:10px}
+.link>div{display:grid;grid-template-columns:minmax(0,1fr) 60px minmax(0,1fr);align-items:center}
+.link .a,.link .b{background:var(--card);border-radius:14px;padding:12px 14px;font-size:14px;box-shadow:0 1px 0 var(--line)}
+.link .a{border-left:6px solid var(--teal)}.link .b{border-left:6px solid var(--or)}
+.link b{display:block;font-size:17px}
+.link .ln{height:4px;background:var(--teal);position:relative}.link .ln::before,.link .ln::after{content:"";position:absolute;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--teal)}.link .ln::before{left:-4px}.link .ln::after{right:-4px}
+.link .hd{font-weight:900;color:var(--mut);font-size:14px}
+@media(max-width:600px){.link>div{grid-template-columns:minmax(0,1fr)}.link .ln{height:18px;width:4px;margin:0 auto}.link .ln::before,.link .ln::after{display:none}}
+</style>
+<section class="ch" id="c11"><div class="wrap">
+  <div class="ch-h"><span class="no">11</span><h3>VPC:提供価値との適合</h3><p class="msg">すべての機能に、解決する課題をひも付ける。</p></div>
+  <div class="link">
+    <div><span class="hd">商品価値(提供する価値)</span><span></span><span class="hd">顧客の課題(解決したいこと)</span></div>
+    <div><p class="a"><b>広い口径</b>口が広く、奥まで洗いやすい。</p><span class="ln"></span><p class="b"><b>奥まで洗いにくく負担が大きい</b>底の汚れが残りやすく、洗うのに時間がかかる。</p></div>
+    <div><p class="a"><b>単純な構造</b>部品が少なく、分解・組み立てが簡単。</p><span class="ln"></span><p class="b"><b>手入れが面倒で続かない</b>部品が多いと、洗浄や乾燥の手間が増える。</p></div>
+    <div><p class="a"><b>軽量設計</b>持ち運びがしやすく、毎日使いやすい。</p><span class="ln"></span><p class="b"><b>持ち運びが重くて負担に感じる</b>通勤・通学や外出時に、荷物が重くなる。</p></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4>用語の解説</h4><p><b>Products &amp; Services</b>:提供する商品やサービス。<br><b>Pain Relievers</b>:不便や不安を減らす仕組み。<br><b>Gain Creators</b>:望む成果を生む仕組み。</p></div>
+    <div class="card o"><h4>検証のポイント</h4><ul><li>顧客の重要な課題に対応しているかを検証する。</li><li>対応のない機能は、必要性を再検討する。</li><li>設計上の対応だけで満足せず、試作品の利用で確かめる。</li></ul></div>
+  </div>
+  <p class="pt"><b class="lb">実例(架空例)</b><span>マイボトル:広い口径 → 奥まで洗いにくい<em>負担の軽減</em>。単純な構造 → 手入れを<em>続けやすい</em>。</span></p>
+  <details class="slide"><summary>元のスライドを見る(11/30)</summary><img data-n="11" alt="元スライド 11"></details>
+</div></section>
+
+<style>
+.kano{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;align-items:center}
+.kq{display:grid;gap:12px}.kq .card{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px;align-items:center}.kq h4{margin:0}
+@media(max-width:820px){.kano{grid-template-columns:minmax(0,1fr)}.kq .card{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c12"><div class="wrap">
+  <div class="ch-h"><span class="no">12</span><h3>狩野モデル:品質の3つの役割</h3><p class="msg">基本の安心、比較される性能、うれしい驚きを区別する。</p></div>
+  <div class="kano">
+    <div class="fig"><svg viewBox="0 0 360 330" role="img" aria-label="家の図。土台が当たり前品質、柱が一元的品質、屋根の下の部屋が魅力的品質">
+      <path d="M180 14 L350 120 L10 120Z" fill="var(--teal)"/>
+      <rect x="40" y="120" width="280" height="70" fill="var(--ol)"/><text x="180" y="152" text-anchor="middle" font-weight="900" font-size="18" fill="var(--or)">魅力的品質</text><text x="180" y="176" text-anchor="middle" font-size="13" fill="var(--ink)">うれしい驚き</text>
+      <rect x="40" y="190" width="280" height="12" fill="var(--teal)"/>
+      <rect x="62" y="202" width="34" height="76" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/><rect x="264" y="202" width="34" height="76" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/>
+      <text x="180" y="236" text-anchor="middle" font-weight="900" font-size="18" fill="var(--teal)">一元的品質</text><text x="180" y="258" text-anchor="middle" font-size="13" fill="var(--ink)">性能の充実</text>
+      <path d="M20 278 L340 278 L356 320 L4 320Z" fill="#9aa3ad"/><text x="180" y="306" text-anchor="middle" font-weight="900" font-size="17" fill="#fff">当たり前品質(基本の安心)</text>
+    </svg></div>
+    <div class="kq">
+      <div class="card o"><h4>魅力的品質</h4><p>なくても不満になりにくいが、あるとうれしい。<br><span class="chip">例:予想以上に片付けやすい工夫</span></p></div>
+      <div class="card"><h4>一元的品質</h4><p>充実するほど満足が高まる傾向。<br><span class="chip t">例:保温性能</span></p></div>
+      <div class="card"><h4 style="color:var(--mut)">当たり前品質</h4><p>欠けると不満、満たして当然。<br><span class="chip t">例:漏れない</span></p></div>
+      <p class="note" style="margin:0"><b>注意</b> 分類は顧客と状況によって異なる。</p>
+    </div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>魅力を足す前に、<em>基本機能の欠落をなくす</em>。</span></p>
+  <details class="slide"><summary>元のスライドを見る(12/30)</summary><img data-n="12" alt="元スライド 12"></details>
+</div></section>
+
+<style>
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.quad .card h4 small{font-size:13px;color:var(--mut);margin-left:6px}
+.quad .card.cut{background:var(--ol);border:2px dashed var(--or)}
+</style>
+<section class="ch" id="c13"><div class="wrap">
+  <div class="ch-h"><span class="no">13</span><h3>品質の優先順位と変化</h3><p class="msg">機能追加だけでなく、引き算と再評価も必要。</p></div>
+  <div class="g2 wide" style="--gc:minmax(0,1.3fr) minmax(0,1fr)">
+    <div><p class="lbl" style="margin-top:0">機能の分類と優先順位(例:架空のスマホアプリ)</p>
+      <div class="quad">
+        <div class="card"><h4>必須<small>基本品質</small></h4><p>なければ不満につながる基本の機能。</p><div class="chips mt"><span class="chip t">アカウント登録</span><span class="chip t">データの安全管理</span></div></div>
+        <div class="card"><h4>改善<small>性能品質</small></h4><p>あるほど満足度が高まる主力の機能。</p><div class="chips mt"><span class="chip t">動作の高速化</span><span class="chip t">データ同期</span></div></div>
+        <div class="card"><h4>試行<small>魅力品質</small></h4><p>今は差別化につながる新しい価値の機能。</p><div class="chips mt"><span class="chip t">AIによるおすすめ</span><span class="chip t">画面のカスタマイズ</span></div></div>
+        <div class="card o cut"><h4>削減<small>逆・無関心の懸念</small></h4><p>価値が低い、または一部の顧客に不満となり得る機能。</p><div class="chips mt"><span class="chip">過剰な通知</span><span class="chip">ミニゲーム機能</span></div></div>
+      </div></div>
+    <div style="display:grid;gap:12px;align-content:start">
+      <div class="card"><h4>無関心品質</h4><p>あってもなくても満足に影響しにくい。</p></div>
+      <div class="card o"><h4>逆品質</h4><p>あることが特定の顧客には不満になる。例:過剰な通知。</p></div>
+      <div class="card"><h4>魅力は当然へ変わる</h4><p>新鮮な魅力が普及に伴い当然の期待へ変わることもある。</p><ol class="flow mt"><li>当初は魅力(差別化)</li><li>普及後は当然の期待(基本)</li></ol></div>
+      <div class="card"><h4>狩野調査</h4><p>機能の有無を対で質問し、所定の評価表で分類する。顧客層別の違いも確認する。</p></div>
+    </div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>「多機能=高価値」と決めず、<em>誰にとって必要か</em>を確かめる。</span></p>
+  <details class="slide"><summary>元のスライドを見る(13/30)</summary><img data-n="13" alt="元スライド 13"></details>
+</div></section>
+
+<style>
+.w6{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:12px;align-items:center}
+.w6 .col{display:grid;gap:10px}
+.w6 .it{background:var(--card);border-radius:12px;padding:10px 12px;font-size:14px;box-shadow:0 1px 0 var(--line)}
+.w6 .it b{display:block;color:var(--teal);font-size:15px}
+.w6 .core{background:var(--navy);color:#fff;border-radius:20px;padding:22px;text-align:center}
+.w6 .core small{color:#b7c3d6;font-weight:700}.w6 .core p{font-size:clamp(19px,2.2vw,24px);font-weight:900;line-height:1.5;margin-top:6px}.w6 .core em{font-style:normal;color:#ffb37f}
+@media(max-width:820px){.w6{grid-template-columns:minmax(0,1fr)}.w6 .core{order:-1}}
+</style>
+<section class="ch" id="c14"><div class="wrap">
+  <div class="ch-h"><span class="no">14</span><h3>商品コンセプトと6W2H</h3><p class="msg">誰の、どの場面を、どう良くするかを一文にする。</p></div>
+  <div class="w6">
+    <div class="col">
+      <div class="it"><b>Why(なぜ)</b>なぜ取り組むか。例:忙しい人のケア負担を減らす。</div>
+      <div class="it"><b>Whom(誰に)</b>誰に届けるか。例:忙しい通勤者。</div>
+      <div class="it"><b>Who(誰が)</b>誰が実行するか。例:自社の商品企画・開発チーム。</div>
+      <div class="it"><b>What(何を)</b>何を提供するか。例:手入れを簡単にする携帯ボトル。</div>
+    </div>
+    <div class="core"><small>商品コンセプト(コンセプト文)</small><p>忙しい通勤者のために、<br>夜の手入れを簡単にする<br><em>携帯ボトル。</em></p></div>
+    <div class="col">
+      <div class="it"><b>When(いつ)</b>いつ使うか。例:夜、帰宅後のケア時。</div>
+      <div class="it"><b>Where(どこで)</b>どこで使うか。例:自宅・出張先のホテルなど。</div>
+      <div class="it"><b>How(どう実現)</b>どう実現するか。例:ワンプッシュで使える簡単設計。</div>
+      <div class="it"><b>How much(いくらで)</b>いくらで提供するか。例:2,980円で提供。</div>
+    </div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>8つの視点(6W2H)で抜け漏れなく整理し、中央に「誰の、どの場面を、どう良くするか」を一文でまとめる。<em>目的と対象を先に決め、手段(How)と価格(How much)を具体化する。</em></span></p>
+  <details class="slide"><summary>元のスライドを見る(14/30)</summary><img data-n="14" alt="元スライド 14"></details>
+</div></section>
+
+<!-- PART 4 -->
+<div class="part" id="p4"><div class="wrap"><h2>手法で確かめる</h2><span>第15〜22章 ・ Neo P7の7つの道具、発想、評価グリッド、アンケート、スネークプロット、ポジショニング、コンジョイント、QFD</span></div></div>
+
+<style>
+.p7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.p7>div{border-radius:12px;padding:12px 8px;text-align:center;font-weight:900;font-size:14px;line-height:1.35;color:#fff}
+.p7 .a{background:#5f8f9a}.p7 .b{background:var(--teal)}.p7 .c{background:var(--or)}
+.p7 i{display:block;font-style:normal;font-size:22px}
+.phase{display:grid;grid-template-columns:2fr 2fr 3fr;gap:6px;margin-top:6px;font-size:13px;font-weight:700;text-align:center}
+.phase span{border-top:4px solid;padding-top:4px}
+@media(max-width:820px){.p7{grid-template-columns:repeat(2,minmax(0,1fr))}.phase{display:none}}
+</style>
+<section class="ch" id="c15"><div class="wrap">
+  <div class="ch-h"><span class="no">15</span><h3>Neo P7:仮説から設計への道筋</h3><p class="msg">発想と検証を組み合わせ、企画を具体化する。</p></div>
+  <div class="p7">
+    <div class="a"><i>1</i>仮説発掘法</div><div class="a"><i>2</i>アイデア発想法</div>
+    <div class="b"><i>3</i>インタビュー調査</div><div class="b"><i>4</i>アンケート調査</div>
+    <div class="c"><i>5</i>ポジショニング分析</div><div class="c"><i>6</i>コンジョイント分析</div><div class="c"><i>7</i>品質表</div>
+  </div>
+  <div class="phase"><span style="border-color:#5f8f9a">前半:可能性を広げる(課題の仮説を立て、アイデアを広く生み出す)</span><span style="border-color:var(--teal)">中盤:顧客評価を集める(仮説・アイデアの妥当性を検証)</span><span style="border-color:var(--or)">後半:仕様へつなぐ(位置づけを決め、顧客の価値を整理し、仕様に落とし込む)</span></div>
+  <p class="note" style="background:var(--tl);border-color:var(--teal)"><b style="color:var(--teal)">↺</b> 調査の結果に応じて、仮説を修正する。</p>
+  <div class="ex"><b class="lb">実例(架空例)</b><p>携帯用ボトル「クールライト」:外出時の飲み物の温度を保ちたいという仮説から、インタビューとアンケートでニーズを確認。分析結果をもとに、軽さ・保温性・持ち運びやすさの仕様に落とし込み、商品案を設計。</p></div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>手法の実施自体が目的ではない。<em>判断に必要な証拠を集める</em>(仮説の妥当性は? 顧客は受け入れるか? どの仕様が有望か?)。</span></p>
+  <details class="slide"><summary>元のスライドを見る(15/30)</summary><img data-n="15" alt="元スライド 15"></details>
+</div></section>
+
+<style>
+.mind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;gap:10px;align-items:center;text-align:center}
+.mind span{background:var(--tl);border-radius:999px;padding:10px;font-weight:700}
+.mind .c{grid-column:2;grid-row:1/3;background:var(--or);color:#fff;border-radius:50%;aspect-ratio:1;display:grid;place-items:center;font-weight:900;font-size:18px;max-width:150px;margin:auto}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.notes span{padding:14px 8px;text-align:center;font-weight:700;transform:rotate(-1.5deg);box-shadow:0 2px 4px #0002}
+.notes span:nth-child(1){background:#fff3a8;color:#14202f}.notes span:nth-child(2){background:#ffd4d4;color:#14202f;transform:rotate(1.5deg)}.notes span:nth-child(3){background:#cdeffd;color:#14202f;transform:rotate(1deg)}.notes span:nth-child(4){background:#d9f5c9;color:#14202f}
+</style>
+<section class="ch" id="c16"><div class="wrap">
+  <div class="ch-h"><span class="no">16</span><h3>仮説発掘とアイデア発想</h3><p class="msg">発想する時間と、評価する時間を分ける。</p></div>
+  <div class="g4">
+    <div class="card"><h4>仮説発掘</h4><p>写真日記や利用記録から不便と工夫を拾う。</p></div>
+    <div class="card"><h4>焦点発想</h4><p>形・素材・場面など視点を変える。</p></div>
+    <div class="card"><h4>アナロジー</h4><p>別分野の仕組みから着想する。例:傘(水をはじく)、ザル(水切れが良い)、折りたたみ箱(コンパクトに収納)。</p></div>
+    <div class="card"><h4>ブレインライティング</h4><p>書いた案を交換して発展させる。</p></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4>付箋で発想を広げる</h4><div class="notes"><span>洗いやすく</span><span>早く乾く</span><span>コンパクト</span><span>持ち運びやすく</span></div></div>
+    <div class="card"><h4>アイデアの枝分かれ(発展)</h4><div class="mind"><span>洗いやすい構造</span><b class="c">中心の<br>アイデア</b><span>早く乾く工夫</span><span>コンパクトに収納</span><span>携帯しやすい形</span></div></div>
+  </div>
+  <p class="note"><b>注意</b> 大量の案は探索の手段。件数だけで質や成功は保証されない。</p>
+  <p class="lbl">架空例:洗浄・乾燥・収納・携帯の4場面から別々に案を出す</p>
+  <div class="g4">
+    <div class="card"><h4><span class="k">1</span>洗浄</h4><ul><li>口が広く洗いやすい</li><li>分解してすみずみまで洗える</li></ul></div>
+    <div class="card"><h4><span class="k">2</span>乾燥</h4><ul><li>立てて早く乾く</li><li>風が通るスタンド付き</li></ul></div>
+    <div class="card"><h4><span class="k">3</span>収納</h4><ul><li>重ねて省スペース</li><li>パーツをまとめて収納できる</li></ul></div>
+    <div class="card"><h4><span class="k">4</span>携帯</h4><ul><li>軽くて持ちやすい</li><li>バッグの外ポケットに収まる</li></ul></div>
+  </div>
+  <details class="slide"><summary>元のスライドを見る(16/30)</summary><img data-n="16" alt="元スライド 16"></details>
+</div></section>
+
+<style>
+.ladder{display:grid;gap:6px;justify-items:center;text-align:center}
+.ladder .r{display:grid;grid-template-columns:7.5em minmax(0,1fr);width:min(100%,480px);border-radius:12px;overflow:hidden;font-weight:900}
+.ladder .r small{background:var(--teal);color:#fff;padding:10px 6px;font-size:13px;display:grid;place-items:center}
+.ladder .r span{background:var(--card);border:2px solid var(--teal);padding:10px;font-size:22px}
+.ladder .r.top span{background:var(--ol);border-color:var(--or)}.ladder .r.top small{background:var(--or)}
+.ladder .up{color:var(--teal);font-size:20px;line-height:1}
+.ladder .base{display:grid;grid-template-columns:7.5em minmax(0,1fr) minmax(0,1fr);gap:6px;width:min(100%,480px)}
+.ladder .base small{background:var(--teal);color:#fff;border-radius:12px;padding:10px 6px;font-size:13px;font-weight:900;display:grid;place-items:center}
+.ladder .base span{background:var(--card);border:2px solid var(--teal);border-radius:12px;padding:10px;font-weight:900;font-size:18px}
+</style>
+<section class="ch" id="c17"><div class="wrap">
+  <div class="ch-h"><span class="no">17</span><h3>評価グリッド法で価値を深掘り</h3><p class="msg">好き嫌いを、理由と具体条件に分解する。</p></div>
+  <div class="g2">
+    <div class="card"><h4>架空例:マイボトルの比較調査</h4>
+      <div class="ladder mt">
+        <div class="r top"><small>上位の価値<br>(求める状態)</small><span>気軽に続けたい</span></div><span class="up">▲ なぜそれがよいのか?</span>
+        <div class="r"><small>評価<br>(選ばれた理由)</small><span>洗いやすい</span></div><span class="up">▲ 具体的に何が必要か?</span>
+        <div class="base"><small>具体条件<br>(必要な仕様)</small><span>口が広い</span><span>部品が少ない</span></div>
+      </div></div>
+    <div class="card"><h4>進め方とポイント</h4><ol style="margin:0;padding-left:1.4em"><li>まず複数の商品や案を比較してもらう。</li><li>評価理由を聞き「なぜそれがよいのか」で上位の価値へ進む。</li><li>「具体的に何が必要か」で下位の条件へ進む。</li><li>顧客の言葉を保ち、企画者の解釈を押し付けない。</li><li>複数人の共通点と違いを整理する。</li></ol></div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>機能の要望を、<em>その機能が必要な理由</em>までつなぐ。</span></p>
+  <details class="slide"><summary>元のスライドを見る(17/30)</summary><img data-n="17" alt="元スライド 17"></details>
+</div></section>
+
+<style>
+.stk{display:flex;height:44px;border-radius:10px;overflow:hidden;font-weight:900;font-size:14px}
+.stk span{display:grid;place-items:center;color:#fff}
+.wide{grid-template-columns:var(--gc)}@media(max-width:900px){.wide{grid-template-columns:minmax(0,1fr)}}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}@media(max-width:900px){.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.g5{grid-template-columns:minmax(0,1fr)}}
+.lgd{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:8px}.lgd i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+</style>
+<section class="ch" id="c18"><div class="wrap">
+  <div class="ch-h"><span class="no">18</span><h3>アンケート設計と評価の読み方</h3><p class="msg">聞き方と対象者が、結果の意味を決める。</p></div>
+  <div class="g4 g5">
+    <div class="card"><h4>対象</h4><p>実際に想定する顧客を集める。</p></div>
+    <div class="card"><h4>設問</h4><p>1問で1つのことを聞く。</p></div>
+    <div class="card"><h4>尺度</h4><p>選択肢の意味をそろえる。</p></div>
+    <div class="card"><h4>順序</h4><p>提示順による偏りに注意する。</p></div>
+    <div class="card"><h4>分析</h4><p>平均だけでなく分布と顧客層の差を見る。</p></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4>良い設問と二重質問の比較</h4>
+      <p style="color:var(--red);font-weight:900">✕ 二重質問(避ける):「軽くて洗いやすいですか?」</p><p style="font-size:14px">「重さ」と「洗いやすさ」の2つを同時に質問しており、どちらに対する回答か分からない。</p>
+      <p style="color:var(--teal);font-weight:900;margin-top:10px">○ 良い設問(1問で1つ)</p><p style="font-size:14px">Q1:この商品は軽いと思いますか?<br>Q2:この商品は洗いやすいと思いますか?<br>それぞれの評価を分けて聞くことで、課題や改善点がはっきり分かる。</p></div>
+    <div class="card"><h4>回答分布の見方(概念イラスト)</h4><p style="font-size:14px;font-weight:700">Q. 購入したいと思いますか?(購入意向)</p>
+      <div class="stk mt" role="img" aria-label="とても購入したい28%、やや37%、どちらともいえない20%、あまり10%、まったく5%"><span style="width:28%;background:var(--teal)">28%</span><span style="width:37%;background:#6fb8b0">37%</span><span style="width:20%;background:#a7b0ba">20%</span><span style="width:10%;background:#f2a678">10%</span><span style="width:5%;background:var(--or)">5</span></div>
+      <div class="lgd"><span><i style="background:var(--teal)"></i>とても購入したい</span><span><i style="background:#6fb8b0"></i>やや購入したい</span><span><i style="background:#a7b0ba"></i>どちらともいえない</span><span><i style="background:#f2a678"></i>あまり購入したくない</span><span><i style="background:var(--or)"></i>まったく購入したくない</span></div>
+      <ul class="mt"><li>購入意向は実売予測そのものではない。</li><li>少数回答の小さな差を過大解釈しない。</li><li>平均だけでなく、回答の分布や、顧客層ごとの違い(例:年齢・使用頻度別)を確認する。</li></ul></div>
+  </div>
+  <details class="slide"><summary>元のスライドを見る(18/30)</summary><img data-n="18" alt="元スライド 18"></details>
+</div></section>
+
+<style>
+.csq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.csq div{border-radius:12px;padding:12px;text-align:center;font-size:14px;background:var(--tl)}
+.csq div b{display:block;font-size:17px}
+.csq .hot{background:var(--ol);border:3px solid var(--or)}.csq .hot b{color:var(--or)}
+.ax{font-size:13px;color:var(--mut);font-weight:700;text-align:center;margin-top:6px}
+</style>
+<section class="ch" id="c19"><div class="wrap">
+  <div class="ch-h"><span class="no">19</span><h3>スネークプロットとCSポートフォリオ</h3><p class="msg">比較の全体像と、優先して直す課題を見分ける。</p></div>
+  <div class="g2">
+    <div class="card"><h4>スネークプロット(項目別の比較)</h4><p style="font-size:14px">共通尺度で複数商品の項目別評価を並べ、強みと弱みを見る図。</p>
+      <div class="fig mt"><svg viewBox="0 0 440 270" role="img" aria-label="保温性・洗浄性・使いやすさ・デザイン・価格の納得感について、自社商品と競合A・Bの評価を折れ線で比較した概念図">
+        <g font-size="13" font-weight="700" fill="var(--ink)"><text x="0" y="44">保温性</text><text x="0" y="94">洗浄性</text><text x="0" y="144">使いやすさ</text><text x="0" y="194">デザイン</text><text x="0" y="244">価格の納得感</text></g>
+        <g stroke="var(--line)" stroke-dasharray="3 4"><line x1="110" y1="40" x2="420" y2="40"/><line x1="110" y1="90" x2="420" y2="90"/><line x1="110" y1="140" x2="420" y2="140"/><line x1="110" y1="190" x2="420" y2="190"/><line x1="110" y1="240" x2="420" y2="240"/></g>
+        <text x="110" y="16" font-size="12" fill="var(--mut)">← 評価が低い</text><text x="420" y="16" font-size="12" fill="var(--mut)" text-anchor="end">評価が高い →</text>
+        <polyline points="380,40 220,90 320,140 200,190 290,240" fill="none" stroke="var(--teal)" stroke-width="4"/>
+        <polyline points="280,40 170,90 230,140 300,190 250,240" fill="none" stroke="var(--or)" stroke-width="4"/>
+        <polyline points="320,40 260,90 350,140 360,190 230,240" fill="none" stroke="#7fa8d0" stroke-width="4"/>
+        <g fill="var(--teal)"><circle cx="380" cy="40" r="6"/><circle cx="220" cy="90" r="6"/><circle cx="320" cy="140" r="6"/><circle cx="200" cy="190" r="6"/><circle cx="290" cy="240" r="6"/></g>
+      </svg></div>
+      <div class="lgd"><span><i style="background:var(--teal)"></i>自社商品(例)</span><span><i style="background:var(--or)"></i>競合A(例)</span><span><i style="background:#7fa8d0"></i>競合B(例)</span></div>
+      <p class="sample">線の位置は考え方を示す概念図で、測定値ではありません。</p></div>
+    <div class="card"><h4>CSポートフォリオ(改善の優先度整理)</h4><p style="font-size:14px">重要度と満足度を対応させ、改善候補を探す図。重要度が高く満足度が低い項目を重点検討する。</p>
+      <div class="csq mt"><div class="hot"><b>重要・不満</b>改善を優先検討する(重点領域)</div><div><b>重要・満足</b>現状を維持し、強みとして活かす。</div><div><b>非重要・不満</b>優先度は低く、他の課題とバランスを見て検討する。</div><div><b>非重要・満足</b>現状維持でよい(必要に応じて効率化を検討)。</div></div>
+      <p class="ax">縦:重要度(上が高)/横:満足度(右が高)</p>
+      <p style="font-size:14px;margin-top:8px"><b>重要度の求め方(例)</b>:顧客アンケートで「購買時の重視度」を評価してもらい算出。尺度は5段階(とても重視〜重視しない)などの共通尺度を使い、満足度も同じ尺度で評価する。</p></div>
+  </div>
+  <p class="note"><b>注意</b> 図は意思決定を支える材料であり、結論の自動判定ではない。改善の検討では、顧客の声やコスト・実現性も合わせて判断する。</p>
+  <div class="ex"><b class="lb">例(架空例)</b><p>保温は十分でも、重要な洗浄性が低評価なら改善候補になる。</p></div>
+  <details class="slide"><summary>元のスライドを見る(19/30)</summary><img data-n="19" alt="元スライド 19"></details>
+</div></section>
+
+<section class="ch" id="c20"><div class="wrap">
+  <div class="ch-h"><span class="no">20</span><h3>ポジショニング分析</h3><p class="msg">市場の空白と、顧客が欲しい位置を区別する。</p></div>
+  <div class="g2 wide" style="--gc:minmax(0,1.3fr) minmax(0,1fr)">
+    <div class="card"><h4>市場マップ(概念図・架空例):家庭用の美容家電(美顔ケア機器)</h4>
+      <div class="fig"><svg viewBox="0 0 520 400" role="img" aria-label="縦軸が機能の高さ、横軸が手入れの続けやすさの市場マップ。右下寄りに顧客の希望と自社案、中央右上寄りに市場の空白がある">
+        <defs><marker id="m20" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--teal)"/></marker><pattern id="hat" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="var(--or)" stroke-width="2" opacity=".4"/></pattern></defs>
+        <ellipse cx="370" cy="255" rx="105" ry="62" fill="var(--ol)"/>
+        <ellipse cx="300" cy="175" rx="95" ry="55" fill="url(#hat)" stroke="var(--or)" stroke-width="2" stroke-dasharray="6 5"/>
+        <line x1="30" y1="200" x2="490" y2="200" stroke="var(--teal)" stroke-width="3" marker-start="url(#m20)" marker-end="url(#m20)"/>
+        <line x1="260" y1="30" x2="260" y2="370" stroke="var(--teal)" stroke-width="3" marker-start="url(#m20)" marker-end="url(#m20)"/>
+        <g font-size="13" font-weight="700" fill="var(--ink)"><text x="260" y="20" text-anchor="middle">高機能(多機能・高性能)</text><text x="260" y="392" text-anchor="middle">シンプル(機能を絞った使いやすさ)</text><text x="30" y="225">手入れが続けにくい</text><text x="490" y="225" text-anchor="end">手入れを続けやすい</text></g>
+        <g fill="var(--teal)" font-size="13" font-weight="700"><circle cx="110" cy="90" r="8"/><text x="124" y="95" fill="var(--ink)">競合A(多機能モデル)</text><circle cx="330" cy="70" r="8"/><text x="344" y="75" fill="var(--ink)">競合B(高機能・上位モデル)</text><circle cx="110" cy="300" r="8"/><text x="124" y="305" fill="var(--ink)">代替手段(エステ通い)</text><circle cx="285" cy="340" r="8"/><text x="299" y="345" fill="var(--ink)">競合C(基本機能モデル)</text></g>
+        <text x="300" y="172" text-anchor="middle" font-size="14" font-weight="900" fill="var(--or)">市場の空白</text>
+        <text x="380" y="290" text-anchor="middle" font-size="14" font-weight="900" fill="var(--or)">顧客の希望(選好の中心)</text>
+        <path d="M370 222 l7 14 15 2 -11 10 3 15 -14 -7 -14 7 3 -15 -11 -10 15 -2z" fill="var(--or)"/><text x="400" y="240" font-size="13" font-weight="900" fill="var(--ink)">自社案</text>
+      </svg></div>
+      <p class="sample">斜線の領域=市場の空白(狙い目の候補)/オレンジの領域=顧客の希望/★=自社案(顧客の希望と、自社の強みが重なる位置)</p></div>
+    <div class="card"><h4>解説</h4><ul><li>競合と自社案を、顧客が重視する共通軸で比較する。</li><li>軸は調査から検討し、主成分分析などを使う場合もある。</li><li>空白があるだけでは需要があるとは限らない。</li><li>顧客の選好と、自社が実現できる強みを重ねて判断する。</li><li>競合には同種商品だけでなく代替手段も含める。</li></ul></div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>「高機能」より<em>「手入れを続けやすい」</em>が選ばれる理由になることもある。</span></p>
+  <details class="slide"><summary>元のスライドを見る(20/30)</summary><img data-n="20" alt="元スライド 20"></details>
+</div></section>
+
+<style>
+.attr td,.attr th{text-align:center}
+</style>
+<section class="ch" id="c21"><div class="wrap">
+  <div class="ch-h"><span class="no">21</span><h3>コンジョイント分析</h3><p class="msg">機能と価格の組み合わせで、選ばれ方を調べる。</p></div>
+  <div class="g2 wide" style="--gc:minmax(0,1.3fr) minmax(0,1fr)">
+    <div><p class="lbl" style="margin-top:0">属性の水準を組み合わせた商品案(架空例:洗濯機)</p>
+      <div class="scroll"><table class="t attr" style="min-width:440px"><thead><tr><th>属性 ╲ 案</th><th>商品案A</th><th>商品案B</th><th>商品案C</th></tr></thead><tbody>
+        <tr><th>価格</th><td>手頃な価格</td><td>標準的な価格</td><td>高めの価格</td></tr>
+        <tr><th>容量</th><td>コンパクト</td><td>標準</td><td>大容量</td></tr>
+        <tr><th>洗浄構造</th><td>標準洗浄</td><td>強力洗浄</td><td>節水洗浄</td></tr></tbody></table></div>
+      <p class="sample">各属性の水準(選択肢)の例:価格=手頃/標準的/高め、容量=コンパクト/標準/大容量、洗浄構造=標準/強力/節水。</p></div>
+    <div class="card"><ul><li><b>属性</b>:比較する要素。例は価格・容量・洗浄構造。</li><li><b>水準</b>:各属性の選択肢。</li><li>組み合わせた商品案を比較評価してもらい、選好への寄与を推定する。</li><li>回答負担や現実に存在しない組み合わせに注意する。</li><li>分析結果は試験販売や利用評価と合わせて判断する。</li></ul></div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>すべての機能を最大化するのではなく、<em>顧客が受け入れる組み合わせ</em>を探す。</span></p>
+  <details class="slide"><summary>元のスライドを見る(21/30)</summary><img data-n="21" alt="元スライド 21"></details>
+</div></section>
+
+<style>.qfd td{text-align:center;font-size:18px}.qfd td.w{background:var(--tl)}</style>
+<section class="ch" id="c22"><div class="wrap">
+  <div class="ch-h"><span class="no">22</span><h3>QFD:顧客の言葉を仕様へ</h3><p class="msg">要求品質を、測定できる技術特性に変換する。</p></div>
+  <ol class="flow end"><li>顧客の声(要求品質)<br>「洗いやすいボトルがほしい」</li><li>品質表(QFDの中心となる表)<br>両者の関連と重要度を整理</li><li>ボトルの設計図<br>目標値と試験方法を開発側と合意</li></ol>
+  <div class="g2 mt wide" style="--gc:minmax(0,1.2fr) minmax(0,1fr)">
+    <div><div class="scroll"><table class="t qfd" style="min-width:440px"><thead><tr><th>要求品質(顧客の言葉)</th><th>重要度</th><th>口径</th><th>部品数</th><th>分解手順</th></tr></thead><tbody>
+      <tr><th>洗いやすい</th><td class="w"></td><td>◎</td><td>○</td><td>◎</td></tr>
+      <tr><th>持ち運びやすい</th><td class="w"></td><td>△</td><td>○</td><td>○</td></tr>
+      <tr><th>漏れにくい</th><td class="w"></td><td>○</td><td>◎</td><td>○</td></tr></tbody></table></div>
+      <p class="sample">列は技術特性(設計で管理できる項目)。屋根の部分で相反する条件も確認する(例:口径を広げると携帯性に影響)。</p></div>
+    <div class="card"><ul><li><b>要求品質</b>:顧客が実現したいこと。例「洗いやすい」。</li><li><b>技術特性</b>:設計で管理できる項目。例「口径・部品数・分解手順」。</li><li><b>品質表で整理</b>:両者の関連と重要度を整理する。</li><li><b>相反する条件の確認</b>:口径を広げると携帯性に影響する場合がある。</li><li><b>目標値と試験方法の合意</b>:開発側と合意する。</li></ul></div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>「使いやすくする」で終わらず、<em>何を測って確認するか</em>まで決める。</span></p>
+  <details class="slide"><summary>元のスライドを見る(22/30)</summary><img data-n="22" alt="元スライド 22"></details>
+</div></section>
+
+<!-- PART 5 -->
+<div class="part" id="p5"><div class="wrap"><h2>事業として成立させる</h2><span>第23〜26章 ・ ステージゲート、価格と利益、損益分岐点、資金繰り</span></div></div>
+
+<style>
+.gate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.1fr);gap:10px;align-items:stretch}
+.gate .card{text-align:center;border-top:8px solid var(--teal)}
+.gate small{font-weight:900;color:var(--mut)}
+.dec{display:grid;gap:6px}.dec span{border-radius:10px;padding:6px 10px;font-weight:700;font-size:14px;background:var(--tl)}
+@media(max-width:900px){.gate{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gate{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c23"><div class="wrap">
+  <div class="ch-h"><span class="no">23</span><h3>試作・検証とステージゲート</h3><p class="msg">大きな投資の前に、不確実性を段階的に減らす。</p></div>
+  <div class="gate">
+    <div class="card"><small>審査①</small><h4>市場性</h4><p>顧客課題と独自価値があるか。</p></div>
+    <div class="card"><small>審査②</small><h4>戦略適合</h4><p>自社の方向性と整合するか。</p></div>
+    <div class="card"><small>審査③</small><h4>技術実現性</h4><p>品質・調達・製造条件を満たせるか。</p></div>
+    <div class="card"><small>審査④</small><h4>事業性</h4><p>費用と収益が成立するか。</p></div>
+    <div class="card o"><h4>各ゲートの判断</h4><div class="dec"><span>✓ 継続(次の段階へ進む)</span><span>↻ 修正(内容を見直して再検討)</span><span>Ⅱ 保留(情報を追加して判断)</span><span style="background:var(--ol)">✕ 中止(撤退する)</span></div></div>
+  </div>
+  <div class="ex"><b class="lb">架空の実例</b><p>携帯できる保温ボトルの試作品(プロトタイプ)。試作は見た目だけでなく、<b>使い方と運用</b>も検証する。</p></div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>ゲートの基準は<em>事前に設定</em>し、都合のよい結果だけで判断しない。</span></p>
+  <details class="slide"><summary>元のスライドを見る(23/30)</summary><img data-n="23" alt="元スライド 23"></details>
+</div></section>
+
+<style>
+.dec2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.blk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);border-radius:14px;overflow:hidden;min-height:180px;font-weight:900}
+.blk .s{background:var(--teal);color:#fff;display:grid;place-items:center;font-size:20px}
+.blk .r{display:grid;grid-template-rows:1fr 1fr}
+.blk .r span{display:grid;place-items:center;text-align:center;padding:8px;font-size:15px}
+.blk .r span:first-child{background:var(--tl)}.blk .r span:last-child{background:var(--ol);color:var(--or)}
+.eq{margin-top:10px;background:var(--tl);border-radius:10px;padding:8px 12px;font-weight:900;text-align:center}
+@media(max-width:700px){.dec2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c24"><div class="wrap">
+  <div class="ch-h"><span class="no">24</span><h3>価格・原価・利益を分ける</h3><p class="msg">粗利益と限界利益は、計算の目的が違う。</p></div>
+  <div class="dec2">
+    <div class="card"><h4>費用分解図①:粗利益</h4><p style="font-size:14px">売上から「売上原価」を引いた利益。商品の仕入れ・製造など、販売する商品の原価を差し引く。</p>
+      <div class="blk mt"><span class="s">売上高</span><span class="r"><span>売上原価<br><small>仕入れ・製造など商品の原価</small></span><span>粗利益<br><small>売上総利益</small></span></span></div><p class="eq">粗利益 = 売上高 − 売上原価</p></div>
+    <div class="card"><h4>費用分解図②:限界利益</h4><p style="font-size:14px">売上から「変動費」を引いた利益。販売数の増減に応じて変わる費用だけを差し引く。</p>
+      <div class="blk mt"><span class="s">売上高</span><span class="r"><span>変動費<br><small>販売数や売上に応じて増減</small></span><span>限界利益<br><small>貢献利益</small></span></span></div><p class="eq">限界利益 = 売上高 − 変動費</p></div>
+  </div>
+  <div class="g4 mt">
+    <div class="card"><h4>固定費</h4><p>販売数によらず一定範囲で発生する費用。</p></div>
+    <div class="card"><h4>変動費</h4><p>販売数や売上に応じて増減する費用。</p></div>
+    <div class="card"><h4>送料・決済手数料・販促費</h4><p>実際の発生条件に従い分類する。</p></div>
+    <div class="card o"><h4>採算計算では</h4><p>費用の二重計上と漏れを防ぐ。</p></div>
+  </div>
+  <div class="ex"><b class="lb">価格を検討する商品(架空例)</b><p>オリジナルタンブラー:日常使いしやすい、オリジナルデザインのタンブラー。</p></div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>価格は原価だけでなく、<em>顧客の評価・競合・販売条件</em>も踏まえて設計する。</span></p>
+  <details class="slide"><summary>元のスライドを見る(24/30)</summary><img data-n="24" alt="元スライド 24"></details>
+</div></section>
+
+<style>
+.bev svg{width:100%;height:auto;display:block}
+</style>
+<section class="ch" id="c25"><div class="wrap">
+  <div class="ch-h"><span class="no">25</span><h3>損益分岐点を計算する</h3><p class="msg">固定費を回収するための必要販売量を把握する。</p></div>
+  <div class="g2 wide" style="--gc:minmax(0,1fr) minmax(0,1.6fr)">
+    <div class="card"><h4>基本の計算式</h4><p style="font-weight:700">限界利益率 =(売上高 − 変動費)÷ 売上高</p><p style="font-weight:700;margin-top:8px">損益分岐点売上高 = 固定費 ÷ 限界利益率</p><p class="mt" style="font-size:14px">限界利益率は、売上のうち固定費の回収に充てられる割合を示す。</p></div>
+    <div class="calc" style="grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)">
+      <div>
+        <label for="b1">単価(円)<input id="b1" type="number" inputmode="numeric" value="5000" min="0"></label>
+        <label for="b2">1個当たり変動費(円)<input id="b2" type="number" inputmode="numeric" value="2000" min="0"></label>
+        <label for="b3">固定費(円)<input id="b3" type="number" inputmode="numeric" value="3000000" min="0"></label>
+        <p class="sample">初期値は資料の架空例。一定の単価と費用構造を仮定する簡易モデルです。</p>
+      </div>
+      <div class="res">
+        <div><small>1個当たり限界利益</small><b id="bo1"></b></div>
+        <div><small>限界利益率</small><b id="bo2"></b></div>
+        <div class="hi"><small>必要販売数(損益分岐点の販売量)= 固定費 ÷ 1個当たり限界利益</small><b id="bo3"></b></div>
+        <div class="hi"><small>損益分岐点売上高 = 固定費 ÷ 限界利益率</small><b id="bo4"></b></div>
+      </div>
+    </div>
+  </div>
+  <div class="card mt bev"><h4>販売数と利益の関係</h4><div id="bev" style="height:260px;position:relative"><svg id="bsv" style="position:absolute;inset:0;width:100%;height:100%" role="img" aria-label="販売数に応じた売上と総費用の直線と、その交点の損益分岐点"></svg></div>
+    <div class="lgd"><span><i style="background:var(--teal)"></i>売上高</span><span><i style="background:var(--or)"></i>総費用(固定費+変動費)</span></div></div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>粗利益率と限界利益率を<em>無条件に同じものとして扱わない</em>。</span></p>
+  <details class="slide"><summary>元のスライドを見る(25/30)</summary><img data-n="25" alt="元スライド 25"></details>
+</div></section>
+
+<style>
+.cash{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.cash>div{background:var(--card);border-radius:14px;padding:14px 8px;border-bottom:6px solid var(--teal)}
+.cash>div:first-child{border-color:var(--red)}.cash>div:last-child{border-color:var(--or)}
+.cash b{display:block;font-size:17px}.cash small{color:var(--mut);font-size:13px}
+.gap{margin-top:10px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;font-weight:700;font-size:14px;color:var(--or)}
+.gap i{height:4px;background:var(--or);border-radius:2px}
+.scen .card:nth-child(2){border:3px solid var(--or)}
+@media(max-width:700px){.cash{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="ch" id="c26"><div class="wrap">
+  <div class="ch-h"><span class="no">26</span><h3>販売シナリオと資金繰り</h3><p class="msg">利益が出る計画でも、現金が先に足りなくなることがある。</p></div>
+  <p class="lbl" style="margin-top:0">資金の流れと時間差(イメージ)</p>
+  <div class="cash"><div><b>製造への支払い</b><small>仕入・製造費の支払い</small></div><div><b>在庫</b><small>保管・販売準備</small></div><div><b>販売</b><small>お客さまへ提供</small></div><div><b>入金</b><small>販売代金の入金</small></div></div>
+  <p class="gap"><span>支払い</span><i></i><span>入金</span></p><p style="text-align:center;font-size:14px;color:var(--mut)">支払いから入金までに時間差がある(この間、在庫を抱え、現金が減る)</p>
+  <p class="lbl">販売予測の3シナリオ(例:架空の新商品)</p>
+  <div class="g3 scen">
+    <div class="card"><h4>慎重シナリオ</h4><p>やや控えめな見通し。需要が想定より弱い場合を想定し、在庫の長期化や追加販促の必要性を確認する。</p></div>
+    <div class="card o"><h4>基準シナリオ</h4><p>計画の中心となる見通し。現時点の情報にもとづく、もっとも現実的な販売の見通し。資金繰りの基本計画に使う。</p></div>
+    <div class="card"><h4>好調シナリオ</h4><p>伸びる場合の見通し。想定より反応が良い場合を想定し、追加発注や販促の強化による機会拡大の影響を確認する。</p></div>
+  </div>
+  <div class="card mt"><h4>計画で確認するポイント</h4><ul><li>販売予測は慎重・基準・好調の複数シナリオで確認する。</li><li>最小ロット、在庫、返品、値引き、追加販促の影響を見る。</li><li>製造への支払い時期と、販売代金の入金時期を並べる。</li><li>売れ残りと資金不足の両方に備える。</li><li>撤退や追加発注の条件を先に決める。</li></ul></div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>予測の数字には<em>根拠と前提</em>を添え、希望だけで販売数を置かない。</span></p>
+  <details class="slide"><summary>元のスライドを見る(26/30)</summary><img data-n="26" alt="元スライド 26"></details>
+</div></section>
+
+<!-- PART 6 -->
+<div class="part" id="p6"><div class="wrap"><h2>チームと発売</h2><span>第27〜30章 ・ 横断チーム、16週間スケジュール、発売後の改善、企画書</span></div></div>
+
+<section class="ch" id="c27"><div class="wrap">
+  <div class="ch-h"><span class="no">27</span><h3>横断チームと意思決定</h3><p class="msg">少人数でも、判断・顧客理解・実行の役割をそろえる。</p></div>
+  <div class="g3">
+    <div class="card o"><h4>決める人</h4><p>優先順位と継続判断を担う。</p></div>
+    <div class="card"><h4>顧客の声を持つ人</h4><p>観察と評価の証拠を共有する。</p></div>
+    <div class="card"><h4>実務の人</h4><p>製造・販売・運用の条件を確認する。</p></div>
+  </div>
+  <div class="g2 mt wide" style="--gc:minmax(0,1.4fr) minmax(0,1fr)">
+    <div><p class="lbl" style="margin-top:0">決定ログ</p><table class="t"><thead><tr><th>決定事項</th><th>担当者</th><th>期限</th><th>未解決点</th></tr></thead><tbody><tr><td>&nbsp;</td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td></tr></tbody></table>
+      <p class="sample">企画ボードには、企画の概要とともに「顧客のニーズ・実現の条件・次のアクション」を並べる。</p></div>
+    <div class="card"><ul><li>短い定例でも、決定事項・担当者・期限・未解決点を記録する。</li><li>役割や人数は事業規模に合わせて調整する。</li></ul></div>
+  </div>
+  <div class="vs2"><div class="ng">「誰かが確認する」</div><span style="font-size:24px;color:var(--or)">→</span><div class="ok">「誰が・いつまでに・何を確認する」</div></div>
+  <details class="slide"><summary>元のスライドを見る(27/30)</summary><img data-n="27" alt="元スライド 27"></details>
+</div></section>
+
+<style>
+.tl{min-width:820px;display:grid;grid-template-columns:7.5em repeat(6,minmax(0,1fr)) 6em;gap:6px;font-size:13px}
+.tl .wk{text-align:center;font-weight:900;background:var(--tl);border-radius:999px;padding:2px 0}
+.tl .wk.z{background:var(--or);color:#fff}
+.tl .lane{display:grid;place-items:center;background:var(--teal);color:#fff;font-weight:900;border-radius:10px;padding:6px;text-align:center}
+.tl .lane.s{background:var(--navy)}
+.tl .t{background:var(--card);border-radius:10px;padding:8px;font-weight:700;text-align:center;display:grid;place-items:center;box-shadow:0 1px 0 var(--line)}
+.tl .launch{grid-row:2/4;grid-column:8;background:var(--or);color:#fff;font-size:20px;font-weight:900;border-radius:12px;display:grid;place-items:center}
+</style>
+<section class="ch" id="c28"><div class="wrap">
+  <div class="ch-h"><span class="no">28</span><h3>発売から逆算するスケジュール</h3><p class="msg">作る準備と、売る準備を同時に進める。</p></div>
+  <p class="lbl" style="margin-top:0">発売工程ロードマップ(16週間モデル・例示)</p>
+  <div class="scroll"><div class="tl">
+    <span></span><span class="wk">−16週</span><span class="wk">−14週</span><span class="wk">−10週</span><span class="wk">−8週</span><span class="wk">−6週</span><span class="wk">−2週</span><span class="wk z">0週</span>
+    <span class="lane">作る準備<br>開発・生産</span><span class="t">方向性と採算仮説</span><span class="t">仕様調整</span><span class="t">試作確認</span><span class="t" style="grid-column:span 2">量産判断</span><span class="t">出荷準備(出荷・品質・説明資料の確認)</span><span class="launch">発売</span>
+    <span class="lane s">売る準備<br>市場・販売</span><span class="t">市場・顧客の整理と訴求の方向</span><span class="t">訴求内容・販売計画の仕様調整</span><span class="t" style="grid-column:span 3">先行モニターと案内</span><span class="t">出荷・説明・FAQ確認(問い合わせ準備)</span>
+  </div></div>
+  <div class="g2 mt">
+    <div class="card"><h4>スケジュールのポイント</h4><ul><li>16週間モデルは例示。必要期間は商材により異なる。</li><li>調達遅延や仕様修正の予備期間を確保する。</li></ul></div>
+    <div class="card"><h4>企画の実例イメージ(架空例)</h4><p>新しいマイボトルの発売に向け、16週間モデルで開発・生産と、販促・案内を並行して進める。</p></div>
+  </div>
+  <p class="pt"><b class="lb">実践ポイント</b><span>先行案内では、<em>試作段階の仕様</em>(現時点の内容)や<em>提供時期</em>(予定のタイミング)を明確に伝える。</span></p>
+  <details class="slide"><summary>元のスライドを見る(28/30)</summary><img data-n="28" alt="元スライド 28"></details>
+</div></section>
+
+<style>
+.after{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px;align-items:center}
+.tm{display:grid;gap:10px}.tm div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border-radius:14px;padding:10px 14px;box-shadow:0 1px 0 var(--line)}
+.tm b{background:var(--teal);color:#fff;border-radius:10px;padding:8px 0;text-align:center;font-size:17px}
+@media(max-width:820px){.after{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c29"><div class="wrap">
+  <div class="ch-h"><span class="no">29</span><h3>発売後の改善と共創</h3><p class="msg">発売は、顧客から学ぶ新しい出発点。</p></div>
+  <div class="after">
+    <div class="fig"><svg viewBox="0 0 340 320" role="img" aria-label="購入、利用、声、改善が円環状に回り、顧客と一緒によりよい商品へ育てる共創の図">
+      <defs><marker id="m29" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--teal)"/></marker></defs>
+      <g fill="none" stroke="var(--teal)" stroke-width="7" marker-end="url(#m29)"><path d="M215 50 Q280 70 290 120"/><path d="M290 200 Q280 250 215 272"/><path d="M125 272 Q60 250 50 200"/><path d="M50 120 Q60 70 125 50"/></g>
+      <g font-weight="900" text-anchor="middle" font-size="17">
+        <g transform="translate(170 44)"><rect x="-48" y="-22" width="96" height="44" rx="22" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/><text y="6" fill="var(--ink)">購入</text></g>
+        <g transform="translate(296 160)"><rect x="-42" y="-22" width="84" height="44" rx="22" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/><text y="6" fill="var(--ink)">利用</text></g>
+        <g transform="translate(170 278)"><rect x="-48" y="-22" width="96" height="44" rx="22" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/><text y="6" fill="var(--ink)">声</text></g>
+        <g transform="translate(44 160)"><rect x="-42" y="-22" width="84" height="44" rx="22" fill="var(--card)" stroke="var(--or)" stroke-width="3"/><text y="6" fill="var(--or)">改善</text></g>
+      </g>
+      <text x="170" y="150" text-anchor="middle" font-size="15" font-weight="900" fill="var(--teal)">顧客と一緒に</text><text x="170" y="172" text-anchor="middle" font-size="15" font-weight="900" fill="var(--teal)">よりよい商品へ育てる</text>
+    </svg></div>
+    <div style="display:grid;gap:12px">
+      <div class="tm"><div><b>1週間後</b>問い合わせと初期のつまずきを確認。</div><div><b>1か月後</b>商品説明や利用案内を改善。</div><div><b>3か月後</b>同梱物、導線、継続利用を検証。</div></div>
+      <div class="chips"><span class="chip t">計測指標は利用状況・返品理由・リピートなど目的に合わせる</span><span class="chip t">顧客の提案には採否と理由を返す</span><span class="chip t">変更を記録し、効果を確かめる</span></div>
+    </div>
+  </div>
+  <p class="lbl">具体的な問題から直す(例:架空例)</p>
+  <div class="g3">
+    <div class="card"><h4>色の印象違い</h4><p>「想像より濃い」との声 → 商品ページの写真と色の説明を見直す。</p></div>
+    <div class="card"><h4>使い方の迷い</h4><p>「最初の設定が分かりにくい」との声 → 手順を整理し、図解や動画で案内する。</p></div>
+    <div class="card"><h4>梱包破損</h4><p>「届いたときに箱が潰れていた」との声 → 緩衝材の追加や梱包方法を見直す。</p></div>
+  </div>
+  <details class="slide"><summary>元のスライドを見る(29/30)</summary><img data-n="29" alt="元スライド 29"></details>
+</div></section>
+
+<style>
+.doc{background:var(--card);border-radius:16px;border:2px solid var(--line);padding:18px;display:grid;gap:10px}
+.doc .ti{background:var(--ol);border-radius:10px;padding:10px 14px;font-weight:900}
+.doc .ti small{display:block;font-weight:400;font-size:13px}
+.doc .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.doc .row span{background:var(--tl);border-radius:10px;padding:10px;font-weight:700;font-size:14px}
+.doc .row span small{display:block;font-weight:400;color:var(--mut)}
+.structure{display:grid;gap:8px}
+.structure div{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px;align-items:start;font-size:14px}
+.structure b{background:var(--teal);color:#fff;border-radius:8px;text-align:center;padding:4px 0}
+</style>
+<section class="ch" id="c30"><div class="wrap">
+  <div class="ch-h"><span class="no">30</span><h3>伝わる商品企画書</h3><p class="msg">企画書の役割は、判断と次の行動を明確にすること。</p></div>
+  <div class="g2">
+    <div class="doc">
+      <p class="ti">企画:忙しい人のための簡単調理キット<small>提案内容:新しい商品を開発し、発売の承認をお願いします。(商品企画書 1枚版・架空の実例)</small></p>
+      <div class="row"><span>背景</span><span>ターゲット</span><span>独自価値<small>選ばれる理由</small></span><span>検証結果<small>試作・調査の示唆</small></span><span>実行計画<small>予算・採算・体制・日程</small></span><span>判断材料<small>リスク・代替案・次のアクション</small></span></div>
+      <p class="note" style="margin:0">選択肢は費用と効果を公平に比較し、不確実な点も示す。</p>
+      <p style="font-size:14px;font-weight:700">+ 添付資料(詳細データは別添):市場・顧客の詳細データ/検証の詳細結果/採算の詳細試算/実行の詳細計画</p>
+    </div>
+    <div class="card"><h4>企画書の構成とポイント</h4><div class="structure">
+      <div><b>冒頭</b><span>誰の課題を、何で解決し、何を承認してほしいか。</span></div>
+      <div><b>本文</b><span>背景(なぜ今、取り組むのか)/ターゲット(誰の、どんな課題か)/独自価値(他にはない価値は何か)/検証結果(試作・調査での示唆は何か)</span></div>
+      <div><b>実行</b><span>予算(必要な費用はどれくらいか)/採算(費用と効果の見通しはどうか)/体制(誰が、どの役割で進めるか)/日程(いつまでに、何を行うか)</span></div>
+      <div><b>判断</b><span>リスク(想定される懸念は何か)/代替案(うまくいかない場合の選択肢)/次のアクション(承認後に何を進めるか)</span></div></div>
+      <p class="note">詳細データは別添にする。</p></div>
+  </div>
+  <p class="lbl">実践ポイント(最終チェック)― 提出前に、次の5点が一目で分かるか確認する</p>
+  <div class="chk" id="final"></div>
+  <details class="slide"><summary>元のスライドを見る(30/30)</summary><img data-n="30" alt="元スライド 30"></details>
+</div></section>
+
+<style>
+.chk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.chk label{display:flex;gap:10px;align-items:flex-start;background:var(--card);border-radius:12px;padding:12px;cursor:pointer;box-shadow:0 1px 0 var(--line);font-size:14px}
+.chk input{width:22px;height:22px;flex:none;accent-color:var(--or);margin:2px 0 0}
+.chk b{display:block;font-size:16px}
+.chk label:has(input:checked){background:var(--ol)}
+@media(max-width:900px){.chk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.chk{grid-template-columns:minmax(0,1fr)}}
+.gl-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
+.gl-tools input{min-height:44px;font-size:16px;padding:6px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);width:min(100%,24em)}
+.gl-tools button{min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--teal);background:var(--card);font-weight:700;cursor:pointer;font-size:14px}
+.gl-tools button[aria-pressed=true]{background:var(--teal);color:#fff}
+.gcat{grid-column:1/-1;margin:18px 0 2px;font-weight:900;font-size:20px;color:var(--teal);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.gcat small{font-size:14px;color:var(--mut);font-weight:700}
+.gcat a{font-size:14px;color:var(--or)}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.term h4{font-size:17px;color:var(--ink)}.term h4::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--or);margin-right:8px}
+.term p{font-size:14.5px;margin-top:4px}.term .eg{color:var(--mut);font-size:14px;margin-top:6px}
+.gnote{grid-column:1/-1;font-size:14px;background:var(--tl);border-radius:10px;padding:8px 14px}
+footer{background:var(--navy);color:#cbd5e4;font-size:14px}footer p{max-width:1240px;margin:0 auto 6px}
+</style>
+<div class="part" id="glossary"><div class="wrap"><h2>用語集</h2><span>別冊 商品企画用語集 ・ 6分野48語</span></div></div>
+<section class="ch"><div class="wrap">
+  <div class="gl-tools"><input id="gq" type="search" placeholder="用語を検索(例:インサイト、限界利益)" aria-label="用語を検索"><div id="gf" style="display:flex;flex-wrap:wrap;gap:6px"></div></div>
+  <div class="terms" id="terms"></div>
+  <p id="gempty" hidden style="color:var(--mut);margin-top:12px">該当する用語はありません。</p>
+  <details class="slide"><summary>元の用語集ページを見る(別冊 1〜6/6)</summary><div id="gslides"></div></details>
+</div></section>
+
+<footer class="band">
+  <p>提供PDF『商品企画 基礎から実践へ』(本編30ページ+別冊用語集6ページ)をウェブページとして再構成したものです。図は元資料の内容をもとに描き直した概念図で、商品・人物・数値の例はすべて資料内の架空例です。</p>
+  <p>各章の「元のスライドを見る」から原本のページを確認できます。</p>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const yen=n=>isFinite(n)?Math.round(n).toLocaleString('ja-JP')+'円':'—';
+const num=id=>Math.max(0,+$(id).value||0);
+
+/* slide images */
+const ia=n=>{const s=String(n).padStart(2,'0');return {src:`img/s${s}-800.webp`,srcset:`img/s${s}-800.webp 800w, img/s${s}-1672.webp 1672w`}};
+document.querySelectorAll('details.slide img[data-n]').forEach(im=>{const a=ia(im.dataset.n);Object.assign(im,{loading:'lazy',decoding:'async',width:1672,height:941});im.sizes='(max-width: 960px) 100vw, 900px';im.srcset=a.srcset;im.src=a.src});
+$('gslides').innerHTML=[31,32,33,34,35,36].map(n=>{const a=ia(n);return `<img style="margin-bottom:12px" src="${a.src}" srcset="${a.srcset}" sizes="(max-width: 960px) 100vw, 900px" width="1672" height="941" loading="lazy" decoding="async" alt="別冊 用語集 ${n-30}/6">`}).join('');
+
+/* final check */
+const F=[['顧客価値','どんな価値を提供するか'],['検証根拠','なぜ実現できるといえるか'],['採算','費用と効果の見通しは明確か'],['担当','誰が責任を持って進めるか'],['承認事項','何を承認してほしいか']];
+let sv={};try{sv=JSON.parse(localStorage.getItem('pp-final')||'{}')}catch(e){}
+$('final').innerHTML=F.map((f,i)=>`<label><input type="checkbox" data-i="${i}"${sv[i]?' checked':''}><span><b>${esc(f[0])}</b>${esc(f[1])}</span></label>`).join('');
+$('final').addEventListener('change',e=>{const i=e.target.dataset.i;if(i==null)return;if(e.target.checked)sv[i]=1;else delete sv[i];try{localStorage.setItem('pp-final',JSON.stringify(sv))}catch(er){}});
+
+/* break-even */
+const svg=$('bsv');let B={p:5000,v:2000,f:3000000};
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const {p,v,f}=B;const m=p-v;
+ const be=m>0?f/m:null;const qMax=be?be*2:1000;const yMax=Math.max(p*qMax,f+v*qMax)*1.05||1;
+ const L=W<520?44:64,R=12,T=12,Bt=34;const x=q=>L+(W-L-R)*q/qMax,y=a=>T+(H-T-Bt)*(1-a/yMax);
+ const fmt=a=>a>=1e8?(a/1e8).toFixed(1)+'億':a>=1e4?Math.round(a/1e4).toLocaleString('ja-JP')+'万':Math.round(a).toLocaleString('ja-JP');
+ let s='';for(let i=0;i<=4;i++){const a=yMax*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y(a)}" y2="${y(a)}" stroke="var(--line)"/><text x="${L-6}" y="${y(a)+4}" text-anchor="end" font-size="11" fill="var(--mut)">${fmt(a)}</text>`}
+ for(let i=0;i<=4;i++){const q=qMax*i/4;if(W<520&&i%2)continue;s+=`<text x="${x(q)}" y="${H-12}" text-anchor="middle" font-size="11" fill="var(--mut)">${fmt(q)}個</text>`}
+ s+=`<line x1="${x(0)}" y1="${y(f)}" x2="${x(qMax)}" y2="${y(f+v*qMax)}" stroke="var(--or)" stroke-width="4"/>`;
+ s+=`<line x1="${x(0)}" y1="${y(0)}" x2="${x(qMax)}" y2="${y(p*qMax)}" stroke="var(--teal)" stroke-width="4"/>`;
+ s+=`<line x1="${x(0)}" y1="${y(f)}" x2="${x(qMax)}" y2="${y(f)}" stroke="var(--or)" stroke-dasharray="4 4" opacity=".6"/><text x="${x(qMax)-4}" y="${y(f)-6}" text-anchor="end" font-size="11" fill="var(--or)">固定費</text>`;
+ if(be){const bx=x(be),by=y(p*be);s+=`<line x1="${bx}" x2="${bx}" y1="${by}" y2="${y(0)}" stroke="var(--ink)" stroke-dasharray="3 3"/><circle cx="${bx}" cy="${by}" r="7" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/><text x="${bx+10}" y="${by+(bx>W*.6?24:-10)}" font-size="13" font-weight="700" fill="var(--ink)" text-anchor="${bx>W*.6?'end':'start'}" dx="${bx>W*.6?-20:0}">損益分岐点 ${Math.ceil(be).toLocaleString('ja-JP')}個</text>`}
+ else s+=`<text x="${W/2}" y="${H/2}" text-anchor="middle" font-size="14" fill="var(--red)" font-weight="700">限界利益が0円以下のため、損益分岐点はありません</text>`;
+ svg.innerHTML=s};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+const be=()=>{const p=num('b1'),v=num('b2'),f=num('b3');B={p,v,f};const m=p-v;
+ $('bo1').textContent=yen(m);$('bo2').textContent=p>0?(m/p*100).toLocaleString('ja-JP',{maximumFractionDigits:1})+'%':'—';
+ $('bo3').textContent=m>0?Math.ceil(f/m).toLocaleString('ja-JP')+'個':'—';$('bo4').textContent=m>0&&p>0?yen(f/(m/p)):'—';draw()};
+['b1','b2','b3'].forEach(i=>$(i).addEventListener('input',be));be();
+
+/* glossary */
+const G=[
+['顧客理解','04〜07',[
+['ニーズ','顧客が満たしたい要求。','例(架空例):外出先でも手軽においしいコーヒーを飲みたい。'],
+['顕在ニーズ','本人が自覚し言語化できる要求。','例(架空例):「手軽に淹れられて、コスパのよいコーヒーがほしい」。'],
+['インサイト','行動の背景にある動機への洞察。','例(架空例):「忙しくても、自分の時間を大切にしたい」という気持ちが、コーヒーを選ぶ動機になっている。'],
+['ターゲット','優先して届ける顧客群。','例(架空例):今回は「忙しい20〜30代のビジネスパーソン」をターゲットにする。'],
+['ウォンツ','要求を満たす具体的な対象への欲求。','例(架空例):持ち運べて保温できるタンブラーが欲しい。'],
+['潜在ニーズ','十分に自覚・言語化されていない要求。','例(架空例):実は、コーヒーで「短い休息や気分の切り替え」を求めている。'],
+['セグメント','共通する課題や特徴を持つ顧客群。','例(架空例):「忙しいビジネスパーソン」「育児中の親」「学生」などに分ける。'],
+['ペルソナ','調査を基に具体化した顧客像。','例(架空例):山田健太さん(32歳・営業職)。平日は忙しく、移動中やオフィスで手軽にコーヒーを楽しみたい。']]],
+['価値と戦略','08〜14・20',[
+['ジョブ','顧客がある状況で達成したいこと。','対応例(架空例):「通勤時間でスキルを身につけ、仕事に活かしたい」という達成したいこと。'],
+['ペイン','達成を妨げる不便や不安。','対応例(架空例):「まとまった学習時間が取れない」「何から始めればよいか分からない」。'],
+['ゲイン','顧客が望む成果や満足。','対応例(架空例):「短時間でも着実にスキルが伸び、自信がつく・成長を実感できる」。'],
+['VPC','顧客課題と提供価値の対応を整理する枠組み。','対応例(架空例):「ペイン:学習時間がない」⇔「提供価値:1回5分の学習で続けられる」のように対応を整理する。'],
+['コンセプト','対象・場面・提供価値をまとめた企画の核。','対応例(架空例):「通勤時間に、スキルを手軽に学べるマイクロ学習アプリ」。'],
+['ベネフィット','機能を通じて顧客が得る便益。','対応例(架空例):「すきま時間で学べて、知識が身につき、仕事の成果につながる」。'],
+['ポジショニング','顧客の認識の中での独自の位置づけ。','対応例(架空例):「通勤時間の学習」に特化した、スキマ学習アプリとして、他の学習サービスと差別化する。'],
+['バリュープロポジション','顧客に提供し、選ばれる理由になる価値の提案。','対応例(架空例):「通勤時間を“成長の時間”に変え、忙しくてもステップアップできる学習体験」という価値の提案。']]],
+['調査と分析','07・15〜21',[
+['定性調査','発言や行動から理由や背景を深く探る調査。','実例(架空例):「新しい飲料の試飲後に、感じた魅力や気になった点を自由に聞く」。'],
+['デプスインタビュー','1対1で経験や動機を深掘りする面接。','実例(架空例):「ヘビーユーザーに、使い続けている理由や生活での役立ち方を詳しく聞く」。'],
+['スネークプロット','項目別評価を折れ線で比較する図。','実例(架空例):「新商品AとBを、味・香り・デザイン・価格・使いやすさの5項目で比較する」。'],
+['コンジョイント分析','属性の組み合わせへの評価から選好を推定する分析。','実例(架空例):「容量・価格・味の組み合わせを変えた商品案を提示し、どの組み合わせが選ばれやすいかを分析する」。'],
+['定量調査','数値で傾向や違いを把握する調査。','実例(架空例):「1,000人にアンケートを実施し、購入意向の割合や属性ごとの差を確認する」。'],
+['評価グリッド法','評価理由と具体条件を階層化する手法。','実例(架空例):「“飲みやすさ”の評価理由を、味・後味・香りなどの具体条件に分解して整理する」。'],
+['CSポートフォリオ','重要度と満足度から改善候補を整理する図。','実例(架空例):「飲料の各要素を“重要度×満足度”で整理し、優先的に改善すべき項目を特定する」。'],
+['仮説','検証可能な、暫定的な説明や予測。','実例(架空例):「“健康志向の高まりにより、無糖飲料の需要が増えるのではないか”という仮説を立てる」。']]],
+['品質と開発','12・13・22・23',[
+['当たり前品質','欠けると不満、満たして当然の品質。','例(ボトル):漏れない・安全に使える。'],
+['魅力的品質','なくても困りにくいが、あるとうれしい品質。','例(ボトル):軽さ・おしゃれなデザイン。'],
+['逆品質','あることが不満につながる品質要素。','例(ボトル):重すぎる・装飾が多くて使いにくい。'],
+['プロトタイプ','機能や体験を検証するための試作。','例(ボトル):試作ボトルで重さ・持ちやすさ・保温性能をユーザーにテストする。'],
+['一元的品質','充足度と満足度が対応する傾向の品質。','例(ボトル):保温時間の長さ(長いほど満足度が上がる)。'],
+['無関心品質','満足に影響しにくい品質要素。','例(ボトル):内部の色(多くの人は気にしない)。'],
+['QFD','顧客の要求を技術特性へ展開する手法。','例(ボトル):「保温したい」などの要求を、断熱材や構造などの具体仕様に落とし込む。'],
+['ステージゲート','段階ごとに継続などを判断する管理方法。','例(ボトル):企画→試作→検証→量産の各段階で、評価基準を満たすかを判定する。']]],
+['採算と収益','24〜26',[
+['売上原価','販売した商品やサービスに対応する原価。',''],
+['粗利益','売上高から売上原価を差し引いた利益。','粗利益 = 売上高 − 売上原価。'],
+['変動費','販売数や売上に応じて変化する費用。',''],
+['固定費','一定の範囲で販売量によらず発生する費用。',''],
+['限界利益','売上高から変動費を差し引いた額。','限界利益 = 売上高 − 変動費。粗利益は「売上原価」を、限界利益は「変動費」を引く点が異なる。'],
+['限界利益率','限界利益を売上高で割った比率。',''],
+['損益分岐点','利益がゼロになる売上や販売量の水準。','損益分岐点と資金繰りをあわせて見て、採算の確保と現金の安定を両立させる。'],
+['資金繰り','入金と支払いの時期を管理し現金を確保すること。','']]],
+['実行と改善','27〜30',[
+['KGI','達成したい最終成果の指標。','(例)売上、営業利益、シェアなど事業のゴールを示す数値。'],
+['マイルストーン','進行を確認する重要な節目。','(例)試作完了、評価完了、発売準備完了など、計画の中間の到達点。'],
+['ローンチ','商品やサービスの市場投入。','(例)発売、営業開始、一般公開など、顧客が利用できる状態にすること。'],
+['NPS','推奨度質問の推奨者割合から批判者割合を引いた指標。','(例)「この商品を知人にすすめたいですか?」(0〜10点)の結果で、推奨者(9〜10点)の割合−批判者(0〜6点)の割合で算出する。'],
+['KPI','成果につながる過程や活動の指標。','(例)新規登録数、体験利用数、成約率、継続率など。'],
+['バッファ','遅延や変動に備える余裕。','(例)開発期間に10%の予備期間を設定し、仕様変更や検証のやり直しに対応する。'],
+['LTV','取引期間全体で顧客がもたらす価値。','売上基準・利益基準、対象期間、含める費用を明示して計算する。'],
+['ピボット','検証結果に基づく戦略や提供価値の方向転換。','(例)需要が想定より小さいため、ターゲットや機能を見直して再設計する。']]]];
+let cat=-1;
+$('gf').innerHTML=['すべて',...G.map((g,i)=>`${i+1} ${g[0]}`)].map((t,i)=>`<button type="button" data-c="${i-1}" aria-pressed="${i===0}">${esc(t)}</button>`).join('');
+const render=()=>{const q=$('gq').value.trim().toLowerCase();let n=0;
+ $('terms').innerHTML=G.map((g,gi)=>{if(cat>=0&&cat!==gi)return'';const ts=g[2].filter(t=>!q||t.join('').toLowerCase().includes(q));n+=ts.length;if(!ts.length)return'';
+  return `<p class="gcat">用語集 ${gi+1} ${esc(g[0])} <small>${ts.length}語 ・ 関連ページ:${esc(g[1])}</small></p>`+ts.map(t=>`<div class="card term"><h4>${esc(t[0])}</h4><p>${esc(t[1])}</p>${t[2]?`<p class="eg">${esc(t[2])}</p>`:''}</div>`).join('')}).join('');
+ $('gempty').hidden=n>0};
+$('gq').addEventListener('input',render);
+$('gf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=+b.dataset.c;$('gf').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+render();
+}
+</script>
+</body>
+</html>
