@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブランディング基礎</title>
+<meta name="claude:search" content="ブランディングの基本を24章の図解と6分野の用語集でまとめた日本語の学習ページ。ケラーのCBBEピラミッドを階層ごとに開いて読め、アーカーの5要素、アイデンティティの6面、パーパス・ミッション・ビジョン・バリュー、ブランド人格とトーンの切り替え比較、ブランドアーキテクチャ、ジャーニーマップ、90日実践計画などを架空のカフェの例で示す。ティールとゴールドとアイボリーの図解スタイル。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: やさしく体系的な入門書。落ち着いて、要点がすぐ目に入る。
+   IDEA: 架空のカフェの店内掲示。ティールの看板とゴールドの差し色で、章ごとに図解パネルが並ぶ。
+   PICTURE: CBBEピラミッドを主役に、冒頭は「商品」と「ブランド」の違いを描いた大きな図。各章も図・表・比較で描く。
+   COLOUR+TYPE: 元資料のティール #155f57 を主、ゴールド #b8871d を差し色、アイボリーの地。Zen Kaku Gothic New。
+   LAYOUT: 部ごとの帯、章ごとに番号+見出し+リード+図解パネル+要点。600px未満で1列。 */
+:root{color-scheme:light dark;--bg:light-dark(#faf6ec,#10201d);--card:light-dark(#fff,#172b27);--ink:light-dark(#1b2422,#eef3f1);--mut:light-dark(#5b6563,#a7b4b0);--line:light-dark(#e4ddcc,#2b423d);--teal:light-dark(#155f57,#5cc2b2);--tl:light-dark(#e3efeb,#183631);--gold:light-dark(#a87814,#e3b54c);--gl:light-dark(#f8ecd0,#3a3018);--deep:light-dark(#0f4640,#0a2724);--red:light-dark(#b8442e,#f08a72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,h4{text-wrap:balance;line-height:1.3;margin:0}p{margin:0}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero .kick{color:#f0cf7a;font-weight:700;font-size:15px}
+.hero h1{font-size:clamp(32px,4.4vw,52px);font-weight:900;line-height:1.15;margin-top:8px}
+.hero h1 b{color:#f0cf7a}
+.hero .lead{font-size:17px;margin-top:18px;color:#d3e6e2;max-width:34em}
+.hero .q{margin-top:22px;background:#ffffff14;border-left:5px solid #e3b54c;padding:12px 16px;font-weight:700;font-size:16px}
+.hero .q small{display:block;font-weight:400;color:#b4d1cb;font-size:13px}
+.cyc svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="kick">ブランディング基礎シリーズ ・ 図解24章+用語集</p>
+      <h1>ブランドとは、人々の心の中にある<b>「意味の総体」</b></h1>
+      <p class="lead">商品やサービスが、他と区別され、選ばれる理由となる価値のまとまり。ブランドの定義から資産モデル、表現、組織、測定と改善までを、架空のカフェを例に一枚ずつ図解します。</p>
+      <p class="q"><small>カフェの例:そらカフェ</small>「そらカフェ」というブランドは、単なるコーヒーの提供ではなく、“安らぎの時間”という価値まで含みます。</p>
+    </div>
+    <div class="cyc">
+      <svg viewBox="0 0 600 440" role="img" aria-label="商品とブランドの違いの図。左の商品はコーヒーという飲み物・味・価格・サイズで他のカフェでも提供できる。右のブランドは安らぎの時間と心地よさ、雰囲気や体験や信頼で、また行きたくなる">
+        <rect x="10" y="40" width="250" height="360" rx="24" fill="#ffffff12"/>
+        <rect x="320" y="20" width="270" height="400" rx="28" fill="#f0cf7a"/>
+        <text x="135" y="84" text-anchor="middle" fill="#fff" font-weight="900" font-size="24">商品</text><text x="135" y="108" text-anchor="middle" fill="#b4d1cb" font-size="14">機能・スペック</text>
+        <g transform="translate(135 190)"><ellipse cy="44" rx="70" ry="12" fill="#00000040"/><path d="M-48 -20 h96 l-10 60 a12 12 0 0 1 -12 10 h-52 a12 12 0 0 1 -12 -10z" fill="#fff"/><path d="M48 -6 a20 20 0 0 1 0 34" fill="none" stroke="#fff" stroke-width="8"/><ellipse cy="-20" rx="48" ry="9" fill="#7a4a23"/></g>
+        <g fill="#d3e6e2" font-size="15"><text x="40" y="290">・コーヒーという飲み物</text><text x="40" y="318">・味、価格、サイズ</text><text x="40" y="346">・他のカフェでも提供できる</text></g>
+        <text x="290" y="228" text-anchor="middle" fill="#f0cf7a" font-size="34" font-weight="900">⇄</text>
+        <text x="455" y="66" text-anchor="middle" fill="#0f4640" font-weight="900" font-size="24">ブランド</text><text x="455" y="90" text-anchor="middle" fill="#5a4310" font-size="14">意味・価値</text>
+        <g transform="translate(455 180)"><circle r="62" fill="#fff"/><path d="M-36 14 a18 18 0 0 1 4 -34 a26 26 0 0 1 50 -2 a18 18 0 0 1 22 36z" fill="#155f57"/><text y="44" text-anchor="middle" font-size="16" font-weight="900" fill="#155f57">そらカフェ</text></g>
+        <g fill="#0f4640" font-size="15" font-weight="700"><text x="345" y="286">・「そらカフェ」で過ごす</text><text x="360" y="308">安らぎの時間と心地よさ</text><text x="345" y="336">・おいしさに加え、雰囲気・</text><text x="360" y="358">体験・信頼</text><text x="345" y="386">・だからこそ、また行きたくなる</text></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.nav{position:relative;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;background:var(--tl)}
+.nav a:hover{background:var(--teal);color:#fff}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+.part{background:var(--teal);color:#fff;padding:clamp(22px,3vw,36px) max(5vw,16px)}
+.part .wrap{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}.part h2{font-size:clamp(26px,3.4vw,40px);font-weight:900}.part span{color:#d6ece7}
+.ch{padding:clamp(28px,4vw,56px) max(5vw,16px);border-bottom:1px solid var(--line)}
+.ch-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:center;margin-bottom:22px}
+.no{grid-row:span 2;font-size:clamp(44px,6vw,72px);font-weight:900;color:var(--gold);line-height:1;font-variant-numeric:tabular-nums}
+.ch-h h3{font-size:clamp(24px,3vw,34px);font-weight:900}
+.msg{color:var(--mut);font-size:15.5px;max-width:62em}
+.g2,.g3,.g4,.g5{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.wide{grid-template-columns:var(--gc)}
+.card{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 1px 0 var(--line),0 6px 18px #155f570d}
+.card h4{font-size:18px;font-weight:900;color:var(--teal);margin-bottom:6px}
+.card.g h4{color:var(--gold)}.card p,.card li{font-size:15px}
+.card ul{margin:0;padding-left:1.2em}
+.k{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:900;font-size:15px;margin-right:8px;vertical-align:-6px}
+.card.g .k{background:var(--gold)}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 0;align-items:stretch}
+.flow li{flex:1 1 120px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--tl);font-weight:700;padding:10px 22px 10px 26px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);min-height:56px;line-height:1.35;font-size:15px}
+.flow li:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-left:16px}
+.flow li:nth-child(even){background:var(--gl)}
+.flow.end li:last-child{background:var(--gold);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:var(--gl);border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px}
+.chip.t{background:var(--tl)}
+.ex{display:flex;gap:16px;align-items:center;background:var(--tl);border-radius:16px;padding:16px 18px;margin-top:16px}
+.ex b.lb{flex:none;background:var(--teal);color:#fff;border-radius:10px;padding:6px 12px;font-size:14px}
+.sum{margin-top:18px;background:var(--deep);color:#fff;border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.sum>b{background:var(--gold);border-radius:10px;padding:6px 12px;font-size:14px}
+.sum ul{margin:0;padding-left:1.2em;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 24px;font-size:15px}
+.note{margin-top:16px;background:var(--gl);border-left:6px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 16px;font-size:15px}
+.note b{color:var(--gold)}
+.mt{margin-top:16px}
+.lbl{font-weight:900;font-size:16px;margin:22px 0 10px}
+.ref{font-size:14px;color:var(--mut);margin-top:12px}.ref a{color:var(--teal);font-weight:700}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:stretch}
+.ba>div{border-radius:16px;padding:16px}.ba .b4{background:var(--card);border:2px solid var(--line)}.ba .af{background:var(--gl);border:2px solid var(--gold)}
+.ba h4{font-size:17px;font-weight:900;margin-bottom:6px}.ba .b4 h4{color:var(--mut)}.ba .af h4{color:var(--gold)}
+.ba>span{align-self:center;font-size:28px;color:var(--gold);font-weight:900}
+details.slide{margin-top:18px}
+details.slide summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:var(--mut)}
+details.slide img{display:block;width:100%;max-width:900px;height:auto;border-radius:12px;border:1px solid var(--line)}
+table.t{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;background:var(--card);border-radius:14px;overflow:hidden}
+table.t th,table.t td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t thead th{background:var(--teal);color:#fff}table.t thead th.g{background:var(--gold)}
+table.t tbody th{background:var(--tl);white-space:nowrap}
+.fig svg{width:100%;height:auto;display:block}
+@media(max-width:900px){.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.wide{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.g2,.g4,.g5{grid-template-columns:minmax(0,1fr)}.flow li{flex-basis:100%;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),50% 100%,0 calc(100% - 10px));padding:10px 14px 18px}.flow li:first-child{clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),50% 100%,0 calc(100% - 10px));padding-left:14px}.ex{flex-direction:column;align-items:flex-start}.sum{grid-template-columns:minmax(0,1fr)}.ba{grid-template-columns:minmax(0,1fr)}.ba>span{transform:rotate(90deg);justify-self:center}table{font-size:13px}}
+</style>
+<nav class="nav" aria-label="部の一覧"><div class="scroll">
+<a href="#p1">ブランドの基本</a><a href="#p2">ブランド資産のモデル</a><a href="#p3">ブランドの核</a><a href="#p4">見える形と体験</a><a href="#p5">社内外への浸透</a><a href="#p6">測定・刷新・実践</a><a href="#glossary">用語集</a>
+</div></nav>
+
+<!-- PART 1 -->
+<div class="part" id="p1"><div class="wrap"><h2>ブランドの基本</h2><span>第1〜3章 ・ 定義、マーケティングとの関係、経営価値</span></div></div>
+
+<section class="ch" id="c01"><div class="wrap">
+  <div class="ch-h"><span class="no">01</span><h3>ブランドとは何か</h3><p class="msg">ブランドとは、商品やサービスが人々の心の中でもつ「意味の総体」であり、他と区別され、選ばれる理由となる価値のまとまりです。</p></div>
+  <p class="lbl" style="margin-top:0">ブランドを理解する主要概念</p>
+  <div class="g5">
+    <div class="card"><h4>アイデンティティ</h4><p>ブランドが「何者で、何を大切にするか」を示す中核。</p></div>
+    <div class="card"><h4>イメージ</h4><p>人々の頭の中にある、ブランドの印象や連想(例:やさしい、上質)。</p></div>
+    <div class="card"><h4>エクイティ(ブランド資産)</h4><p>ブランドがもたらす価値の蓄積(認知、信頼、選ばれやすさ など)。</p></div>
+    <div class="card"><h4>ロイヤルティ</h4><p>そのブランドを継続的に選び、支持してくれる顧客の存在。</p></div>
+    <div class="card"><h4>ポジショニング</h4><p>市場の中で、他と比べてどのような独自の位置づけを築くか。</p></div>
+  </div>
+  <div class="ex"><b class="lb">カフェの例:そらカフェ</b><div class="chips"><span class="chip">静かで落ち着く</span><span class="chip">手づくりのやさしい味</span><span class="chip">ほっとできる居場所</span></div></div>
+  <p class="ref">ブランドが強くなるプロセスは <a href="#c05">第5章 CBBEピラミッド</a>、価値を構成する要素は <a href="#c04">第4章 アーカーの5要素</a> で詳しく扱います。</p>
+  <div class="sum"><b>要点</b><ul><li>ブランドは「意味の総体」で、他と区別され選ばれる価値のまとまりである。</li><li>アイデンティティ、イメージ、エクイティ、ロイヤルティ、ポジショニングが主要概念。</li><li>CBBEは、認知→意味→反応→共鳴の4階層6要素で、ブランドの成長を示す。</li><li>アーカーは、認知・連想・知覚品質・ロイヤルティ・その他の資産の5要素で価値を捉える。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(01/30)</summary><img data-n="01" alt="元スライド 01"></details>
+</div></section>
+
+<style>
+.venn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center}
+@media(max-width:820px){.venn{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c02"><div class="wrap">
+  <div class="ch-h"><span class="no">02</span><h3>ブランディングとマーケティング</h3><p class="msg">マーケティングで「選ばれる理由」をつくり、ブランディングで「長く選ばれ続ける価値」を育てる。両者は対立ではなく、連携して成果を高めます。</p></div>
+  <div class="venn">
+    <div class="fig"><svg viewBox="0 0 420 260" role="img" aria-label="マーケティング(価値を届ける)とブランディング(価値を育てる)の2つの円が重なり、共通のゴールは選ばれる・選ばれ続けること">
+      <circle cx="150" cy="130" r="115" fill="var(--teal)" opacity=".25"/><circle cx="270" cy="130" r="115" fill="var(--gold)" opacity=".3"/>
+      <text x="95" y="124" text-anchor="middle" font-weight="900" font-size="17" fill="var(--teal)">マーケティング</text><text x="95" y="146" text-anchor="middle" font-size="13" fill="var(--ink)">価値を届ける</text>
+      <text x="325" y="124" text-anchor="middle" font-weight="900" font-size="17" fill="var(--gold)">ブランディング</text><text x="325" y="146" text-anchor="middle" font-size="13" fill="var(--ink)">価値を育てる</text>
+      <text x="210" y="116" text-anchor="middle" font-weight="900" font-size="16" fill="var(--ink)">共通の</text><text x="210" y="136" text-anchor="middle" font-weight="900" font-size="16" fill="var(--ink)">ゴール</text><text x="210" y="158" text-anchor="middle" font-size="12" fill="var(--ink)">選ばれる・</text><text x="210" y="174" text-anchor="middle" font-size="12" fill="var(--ink)">選ばれ続ける</text>
+    </svg></div>
+    <div class="scroll"><table class="t" style="min-width:460px"><thead><tr><th>観点</th><th>マーケティング</th><th class="g">ブランディング</th></tr></thead><tbody>
+      <tr><th>主な目的</th><td>選ばれる機会をつくり、顧客を獲得する</td><td>選ばれ続ける理由をつくり、信頼を育てる</td></tr>
+      <tr><th>時間軸</th><td>比較的、短・中期</td><td>中・長期</td></tr>
+      <tr><th>主な対象</th><td>市場・顧客のニーズ</td><td>顧客の心の中のイメージ・価値</td></tr>
+      <tr><th>主な手段</th><td>商品設計、価格、販促、流通、コミュニケーションなど</td><td>ブランドの価値・世界観・体験の一貫性(店舗、商品、接客、発信)</td></tr></tbody></table></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4>ブランディングとは</h4><p>顧客の心の中に、特定の価値やイメージ(ブランド)を築き、長期的な信頼と選ばれ続ける理由をつくる活動。</p></div>
+    <div class="card"><h4>マーケティングとは</h4><p>顧客のニーズを理解し、商品・サービスの価値を設計・伝え・届けることで、選ばれる機会をつくる活動。</p></div>
+  </div>
+  <p class="lbl">具体例:やすらぎカフェ ― めざす姿「忙しい日常の中で、ほっと一息つけるやすらぎのカフェ」</p>
+  <div class="g2">
+    <div class="card"><h4>マーケティングの取り組み(例)</h4><ul><li>ターゲット:仕事や勉強の合間にくつろぎたい人</li><li>商品:こだわりのコーヒーと季節のスイーツ</li><li>プロモーション:新メニューの告知や来店のきっかけづくり</li><li>チャネル:店舗・SNSでの情報発信</li></ul></div>
+    <div class="card g"><h4>ブランディングの取り組み(例)</h4><ul><li>「やすらげる空間」を一貫して提供(内装・音楽・接客)</li><li>コーヒーの品質やストーリーを丁寧に発信</li><li>ロゴや店舗デザイン、メッセージの統一</li><li>来店体験を通じて「また行きたい」という気持ちを育てる</li></ul></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>マーケティングは「選ばれる機会」を、ブランディングは「選ばれ続ける価値」を育てる。</li><li>目的・時間軸・対象・手段は異なるが、両者は連携してブランドの成長とビジネスの成果を高める。</li><li>商品設計や告知などのマーケティングと、空間・体験・一貫した世界観によるブランディングを組み合わせる。</li><li>CBBE(4階層6要素)で顧客の心にブランドを築き、アーカー(5要素)で価値を多面的に把握・強化する。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(02/30)</summary><img data-n="02" alt="元スライド 02"></details>
+</div></section>
+
+<section class="ch" id="c03"><div class="wrap">
+  <div class="ch-h"><span class="no">03</span><h3>ブランドが生む経営価値</h3><p class="msg">ブランドは「選ばれる理由」をつくり、顧客・収益・成長の土台となる、長期的な経営価値を生み出します。ブランドが顧客にとって特別な意味・価値を持ち、企業の持続的な成果につながる価値のことです。</p></div>
+  <div class="g4">
+    <div class="card"><h4><span class="k">1</span>選ばれやすくなる</h4><p>競合の中でも指名・再購入が増える。</p></div>
+    <div class="card"><h4><span class="k">2</span>価格の価値が伝わる</h4><p>価格競争に陥りにくく、適正な価格で選ばれる。</p></div>
+    <div class="card"><h4><span class="k">3</span>経営が安定する</h4><p>顧客の支持が続き、売上の土台が強くなる。</p></div>
+    <div class="card"><h4><span class="k">4</span>成長の選択肢が広がる</h4><p>新商品・新店舗・多店舗展開など、事業の広がりを支える。</p></div>
+  </div>
+  <p class="lbl">具体例:架空の「森のカフェ」― ブランドの約束「自然の中で、心からくつろげるカフェ」</p>
+  <div class="ba"><div class="b4"><h4>ブランドが弱い状態</h4><ul><li>他のカフェとの違いが伝わらない。</li><li>価格で選ばれやすい。</li><li>一度の利用で終わりやすい。</li></ul></div><span>→</span><div class="af"><h4>ブランドが育った状態</h4><ul><li>「くつろげるカフェ」として選ばれやすい。</li><li>雰囲気や体験の価値が伝わり、価格の納得感が高まる。</li><li>「また行きたい」と感じるリピーターが増える。</li></ul></div></div>
+  <div class="sum"><b>要点</b><ul><li>ブランドは、顧客に特別な価値を提供し、経営の成果(選ばれる・収益・安定・成長)を生む。</li><li>CBBEは、顧客の心の中でブランドが育つ4階層・6要素のモデル。</li><li>アーカーは、ブランドの価値を5つの要素で捉える。</li><li>自社のブランドの「約束」と提供する体験を一貫させ、経営価値につなげることが大切。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(03/30)</summary><img data-n="03" alt="元スライド 03"></details>
+</div></section>
+
+<!-- PART 2 -->
+<div class="part" id="p2"><div class="wrap"><h2>ブランド資産のモデル</h2><span>第4〜9章 ・ アーカーの5要素、CBBE、認知、知覚品質、連想、ロイヤルティ</span></div></div>
+
+<style>
+.aak{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.aak .card{border-top:8px solid var(--teal);display:flex;flex-direction:column;gap:6px}
+.aak .card:nth-child(even){border-top-color:var(--gold)}
+.aak small{font-size:13px;color:var(--mut);font-weight:700}
+.aak .eg{margin-top:auto;background:var(--gl);border-radius:10px;padding:8px 10px;font-size:13.5px}
+.aak .eg b{display:block;font-size:12px;color:var(--gold)}
+@media(max-width:1000px){.aak{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.aak{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c04"><div class="wrap">
+  <div class="ch-h"><span class="no">04</span><h3>アーカーのブランド資産5要素</h3><p class="msg">デビッド・アーカーが提唱した、ブランドの価値を構成する5つの資産。これらが高まることで、顧客に選ばれやすくなり、収益や競争力の向上につながります。</p></div>
+  <div class="aak">
+    <div class="card"><small>1 知名度</small><h4>ブランド認知</h4><p>ブランドがどれだけ知られ、思い出してもらえるかという資産。</p><p class="eg"><b>まどかカフェの例</b>「カフェといえばまどかカフェ」と名前が思い浮かぶ。</p></div>
+    <div class="card g"><small>2 イメージ・想起</small><h4>ブランド連想</h4><p>ブランドを想起したときに浮かぶイメージや印象の集まり。</p><p class="eg"><b>まどかカフェの例</b>「落ち着ける」「手づくりスイーツがある」「居心地がよい」といったイメージがある。</p></div>
+    <div class="card"><small>3 品質の認識</small><h4>知覚品質</h4><p>実際の品質だけでなく、顧客が「品質が高い」と感じる、主観的な品質評価。</p><p class="eg"><b>まどかカフェの例</b>「コーヒーが本格的でおいしい」「素材にこだわっている」と感じてもらえる。</p></div>
+    <div class="card g"><small>4 忠誠度</small><h4>ブランド・ロイヤルティ</h4><p>ブランドを繰り返し選び、長く関係を続けたいと思う、顧客の愛着や継続利用の意向。</p><p class="eg"><b>まどかカフェの例</b>気に入って何度も通い、友人にもすすめてくれる常連がいる。</p></div>
+    <div class="card"><small>5 競争上の権利</small><h4>その他の独自資産</h4><p>特許・商標・デザイン・独自のノウハウなど、他社が簡単にまねできない権利や資産。</p><p class="eg"><b>まどかカフェの例</b>「まどかカフェ」の商標、オリジナルのブレンドレシピ、店舗デザインの独自性など。</p></div>
+  </div>
+  <p class="lbl">5要素が高まると、どんな良いことがある?</p>
+  <div class="chips"><span class="chip t">選ばれやすくなる(集客・指名の増加)</span><span class="chip t">価格の価値が伝わりやすくなる(価格競争を避けやすい)</span><span class="chip t">競合との差別化ができる(まねされにくい強み)</span><span class="chip t">長期的な事業の安定につながる(収益性・成長の土台)</span></div>
+  <div class="sum"><b>要点</b><ul><li>アーカーのブランド資産は「認知・連想・知覚品質・ロイヤルティ・その他の独自資産」の5要素。</li><li>これらは互いに関係し合い、ブランドの総合的な価値を高める。</li><li>自社のブランドをこの5つの視点で点検し、強みを育てていくことが大切。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(04/30)</summary><img data-n="04" alt="元スライド 04"></details>
+</div></section>
+
+<style>
+.cbbe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+.pyr{display:grid;gap:4px;justify-items:center}
+.pyr .lv{display:grid;gap:4px;grid-auto-flow:column;grid-auto-columns:1fr}
+.pyr button{border:0;cursor:pointer;color:#fff;font-weight:900;font-size:15px;line-height:1.3;padding:12px 6px;min-height:58px;background:var(--teal);transition:filter .2s,transform .2s}
+.pyr button small{display:block;font-weight:700;font-size:12px;opacity:.9}
+.pyr button:hover{filter:brightness(1.1)}.pyr button[aria-pressed=true]{outline:4px solid var(--gold);outline-offset:-4px;transform:translateY(-2px)}
+.pyr .l4{width:34%}.pyr .l4 button{background:var(--gold);clip-path:polygon(50% 0,100% 100%,0 100%);padding-top:28px;min-height:96px}
+.pyr .l3{width:56%}.pyr .l3 button{background:#2a7a70}
+.pyr .l2{width:78%}.pyr .l2 button{background:#1f6c63}
+.pyr .l1{width:100%}.pyr .l1 button{background:#5f9d94}
+.pyr .side{font-size:12px;color:var(--mut);font-weight:700}
+.cdet{background:var(--card);border-radius:16px;padding:20px;border-left:8px solid var(--gold);min-height:220px}
+.cdet small{color:var(--gold);font-weight:900}.cdet h4{font-size:22px;font-weight:900;margin:4px 0 8px}
+.cdet .eg{background:var(--tl);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:15px}
+@media(max-width:820px){.cbbe{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c05"><div class="wrap">
+  <div class="ch-h"><span class="no">05</span><h3>ケラーのCBBEピラミッド</h3><p class="msg">CBBE(Customer-Based Brand Equity)は、ケラーが提唱した「顧客の視点でブランド資産を段階的に高めるモデル」。顧客がブランドに抱く認識・評価・感情・関係を積み上げ、最終的に強いブランドをつくります。</p></div>
+  <div class="cbbe">
+    <div>
+      <div class="pyr" id="pyr" role="group" aria-label="CBBEピラミッドの階層。押すと右に説明が出ます">
+        <div class="lv l4"><button data-k="res">第4階層<br>レゾナンス<small>関係性</small></button></div>
+        <div class="lv l3"><button data-k="jud">ジャッジメント<small>評価</small></button><button data-k="fee">フィーリング<small>感情</small></button></div>
+        <div class="lv l2"><button data-k="per">パフォーマンス<small>機能的価値</small></button><button data-k="ima">イメージ<small>象徴的価値</small></button></div>
+        <div class="lv l1"><button data-k="sal">第1階層 セイリエンス<small>ブランド認知・想起</small></button></div>
+      </div>
+      <p class="side" style="text-align:center;margin-top:8px">下から順に高めていく4階層6要素 ・ 各階層を押すと説明と例が表示されます</p>
+    </div>
+    <div class="cdet" id="cdet" aria-live="polite"></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h4>アーカーの5要素との比較</h4><p>ブランド資産を構成する要素を、より広い視点で整理したフレームワーク:①ブランド認知(どれだけ知られているか)②ブランド連想(どんなイメージがあるか)③知覚品質(品質が高いと認識されているか)④ブランド・ロイヤルティ(どれだけ繰り返し選ばれるか)⑤その他の資産(商標・知的財産など)。</p></div>
+    <div class="card g"><h4>両者の関係と使い分け</h4><p><b>CBBE</b>:顧客の心理プロセスを段階的に設計し、ブランドをどう育てるかを示すモデル。<br><b>アーカー</b>:ブランド資産の構成要素を整理し、ブランドの強さを多面的に把握するモデル。<br>CBBEで「育て方(プロセス)」、アーカーで「資産の構成(要素)」を整理すると、より実践的に活用できる。</p></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>ブランドの価値を、顧客の認知・評価・感情・関係の積み重ねとして捉える。</li><li>セイリエンス→パフォーマンス・イメージ→ジャッジメント・フィーリング→レゾナンスの順に段階的に高める。</li><li>「知ってもらう」から「深い絆を築く」まで、取り組みを体系的に設計できる。</li><li>各要素に応じて、商品・サービス、コミュニケーション、体験の施策を考えやすい。</li></ul></div>
+  <p class="note"><b>補足</b> 資料内では、第1階層を「認知」「顕著性」「存在」「アイデンティティ」などとも表記しています。いずれもブランドが知られ、思い出される段階を指します。</p>
+  <details class="slide"><summary>元のスライドを見る(05/30)</summary><img data-n="05" alt="元スライド 05"></details>
+</div></section>
+
+<style>
+.rv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rv .card .ill{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0;align-items:end}
+.rv .cup{height:70px;border-radius:6px 6px 14px 14px;background:#e7dcc4}.rv .cup.on{background:var(--teal);height:84px;position:relative}
+.rv .cup.on::after{content:"そら";position:absolute;inset:auto 0 18px;text-align:center;color:#fff;font-size:12px;font-weight:900}
+.rv .think{background:var(--gl);border-radius:40px;padding:18px;text-align:center;font-weight:900;color:var(--teal);margin:10px 0;position:relative}
+.rv .think::after{content:"";position:absolute;left:28px;bottom:-10px;width:16px;height:16px;border-radius:50%;background:var(--gl)}
+@media(max-width:700px){.rv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c06"><div class="wrap">
+  <div class="ch-h"><span class="no">06</span><h3>ブランド認知:再認と想起</h3><p class="msg">ブランド認知とは、消費者が「そのブランドを知っている」状態のこと。表れ方には「再認(見ればわかる)」と「想起(思い出せる)」の2つがあり、想起度が高いほど選ばれやすくなります。まず「知ってもらう」ことが、検討・選択のスタートです。</p></div>
+  <div class="rv">
+    <div class="card"><h4>再認(さいにん)― 受動的な認知</h4><p>見れば「知っている」とわかること。</p><div class="ill" aria-hidden="true"><span class="cup"></span><span class="cup on"></span><span class="cup"></span></div><p><b>例</b> 売り場で「そらカフェ」のロゴやパッケージを見て「知ってる!」と思う。SNSで「そらカフェ」の投稿を見て「このカフェ、知ってる!」と思う。</p></div>
+    <div class="card g"><h4>想起(そうき)― 能動的な認知</h4><p>何も見ずに、思い出して名前が出ること。</p><p class="think" aria-hidden="true">そらカフェ</p><p><b>例</b> 「落ち着いて過ごせるカフェといえば?」と聞かれ「そらカフェ!」と思い出す。「ゆっくり読書できるカフェは?」と考えたとき「そらカフェ」を思い出す。</p></div>
+  </div>
+  <p class="lbl">関連する主な概念</p>
+  <div class="g4">
+    <div class="card"><h4>認知のレベル</h4><p>想起は再認よりも高いレベルの認知で、選ばれやすさに直結する。</p></div>
+    <div class="card"><h4>第一想起</h4><p>トップ・オブ・マインド。あるカテゴリで、最初に思い浮かぶブランド。強い想起の状態。</p></div>
+    <div class="card"><h4>想起集合</h4><p>エボークト・セット。購入を検討する際に、候補として思い出されるブランドの集まり。</p></div>
+    <div class="card"><h4>カテゴリ想起</h4><p>「カフェなら?」など、商品カテゴリにひもづいて思い出されること。</p></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>ブランド認知は、ブランドの「入口」となる基礎的で重要な資産。</li><li>再認は見ればわかる認知、想起は何も見ずに思い出せる認知。</li><li>想起はより高いレベルで、第一想起や想起集合と関係し、選ばれやすさを高める。</li><li>カテゴリに合わせて想起されることが重要で、選択の文脈で思い出される状態を目指す。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(06/30)</summary><img data-n="06" alt="元スライド 06"></details>
+</div></section>
+
+<style>
+.pq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:relative}
+.pq span{background:var(--tl);border-radius:12px;padding:12px;text-align:center;font-weight:700;font-size:14px}
+.pq b{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:var(--gold);color:#fff;border-radius:50%;width:110px;height:110px;display:grid;place-items:center;text-align:center;font-size:15px;line-height:1.3;box-shadow:0 0 0 8px var(--card)}
+</style>
+<section class="ch" id="c07"><div class="wrap">
+  <div class="ch-h"><span class="no">07</span><h3>知覚品質と信頼のつくり方</h3><p class="msg">商品やサービスの「実際の品質」だけでなく、お客様がどう“感じるか(知覚品質)”が、選ばれ続けるための「信頼」を生み、ブランドの価値を高めます。</p></div>
+  <div class="g3">
+    <div class="card"><h4>1. 知覚品質とは</h4><p>お客様がブランドに対して「どれくらい質が高いと感じるか」という主観的な評価。実際の品質に加え、見た目・体験・情報などの総合的な印象で決まる。</p>
+      <div class="pq mt"><span>商品・サービスの質</span><span>見た目・デザイン</span><span>接客・体験の質</span><span>情報のわかりやすさ</span><b>知覚品質<br><small>感じる品質</small></b></div></div>
+    <div class="card"><h4>2. 信頼とは、継続的な安心</h4><p>お客様が「このブランドなら大丈夫」「また利用したい」と思える、継続的な安心感。約束どおりの品質や誠実な対応の積み重ねで育つ。</p><ul class="mt"><li>約束した品質を安定して届ける</li><li>誠実で一貫した対応を続ける</li><li>トラブル時も丁寧に対応する</li></ul></div>
+    <div class="card g"><h4>3. 信頼をつくる4つの方法</h4><ul><li><b>品質の一貫性</b>:味・サービス・雰囲気を安定させ、期待を裏切らない。</li><li><b>誠実なコミュニケーション</b>:商品説明や案内をわかりやすく、正直に伝える。</li><li><b>心地よい体験</b>:接客、店内の快適さ、使いやすさなど、全体の体験を整える。</li><li><b>ブランドの約束と実行</b>:「大切にすること(例:素材にこだわる)」を決め、日々の行動で実現する。</li></ul></div>
+  </div>
+  <p class="lbl">具体例:カフェ「そらカフェ」― 同じカフェでも、知覚品質を高める工夫で信頼が生まれる</p>
+  <div class="ba"><div class="b4"><h4>改善前の課題(知覚品質が低い状態)</h4><ul><li>店の雰囲気が伝わりにくい</li><li>メニューのこだわりが不明</li><li>サービスにばらつきがある</li><li>ブランドの方針が見えない</li></ul></div><span>→</span><div class="af"><h4>改善の取り組み(信頼を高める工夫)</h4><ul><li>統一感のあるデザインに刷新</li><li>素材やこだわりを明確に表示</li><li>接客の基準を整え、安定した対応</li><li>「やさしい時間を届けるカフェ」という約束を掲げ、発信と行動を一貫</li></ul></div></div>
+  <div class="sum"><b>要点</b><ul><li>知覚品質とは、お客様が主観的に感じる品質のこと。</li><li>信頼とは、継続的に「安心して選べる」という評価。</li><li>品質の一貫性・誠実な情報・心地よい体験・ブランドの約束の実行で築く。</li><li>これらを積み重ねることで、ブランドが長く選ばれ、価値が高まる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(07/30)</summary><img data-n="07" alt="元スライド 07"></details>
+</div></section>
+
+<section class="ch" id="c08"><div class="wrap">
+  <div class="ch-h"><span class="no">08</span><h3>ブランド連想とポジショニング</h3><p class="msg">顧客がブランドから思い浮かべるイメージ(ブランド連想)を意図的に育て、競合の中での独自の立ち位置(ポジショニング)を明確にする。</p></div>
+  <div class="g2">
+    <div class="card"><h4>ブランド連想の具体例:架空の「森のカフェ」</h4><p style="font-size:14px">ブランドを見聞きしたときに、顧客の頭に浮かぶイメージや考えのつながり。製品の特徴だけでなく、感情・価値観・利用シーンなども含まれる。</p>
+      <div class="fig mt"><svg viewBox="0 0 440 300" role="img" aria-label="森のカフェを中心に、こだわりのコーヒー、読書・集中、環境に配慮、落ち着いた大人の空間、やさしい素材、自然・やすらぎの6つの連想が線でつながる図">
+        <g stroke="var(--gold)" stroke-width="3"><line x1="220" y1="150" x2="220" y2="40"/><line x1="220" y1="150" x2="370" y2="90"/><line x1="220" y1="150" x2="370" y2="215"/><line x1="220" y1="150" x2="220" y2="262"/><line x1="220" y1="150" x2="70" y2="215"/><line x1="220" y1="150" x2="70" y2="90"/></g>
+        <g font-size="13" font-weight="700" text-anchor="middle" fill="var(--ink)">
+          <g transform="translate(220 40)"><rect x="-74" y="-20" width="148" height="40" rx="20" fill="var(--card)" stroke="var(--teal)" stroke-width="2"/><text y="5">こだわりのコーヒー</text></g>
+          <g transform="translate(370 90)"><rect x="-58" y="-20" width="116" height="40" rx="20" fill="var(--card)" stroke="var(--teal)" stroke-width="2"/><text y="5">読書・集中</text></g>
+          <g transform="translate(370 215)"><rect x="-58" y="-20" width="116" height="40" rx="20" fill="var(--card)" stroke="var(--teal)" stroke-width="2"/><text y="5">環境に配慮</text></g>
+          <g transform="translate(220 262)"><rect x="-88" y="-20" width="176" height="40" rx="20" fill="var(--card)" stroke="var(--teal)" stroke-width="2"/><text y="5">落ち着いた大人の空間</text></g>
+          <g transform="translate(70 215)"><rect x="-62" y="-20" width="124" height="40" rx="20" fill="var(--card)" stroke="var(--teal)" stroke-width="2"/><text y="5">やさしい素材</text></g>
+          <g transform="translate(70 90)"><rect x="-62" y="-20" width="124" height="40" rx="20" fill="var(--card)" stroke="var(--teal)" stroke-width="2"/><text y="5">自然・やすらぎ</text></g>
+        </g>
+        <circle cx="220" cy="150" r="46" fill="var(--teal)"/><text x="220" y="156" text-anchor="middle" font-weight="900" font-size="17" fill="#fff">森のカフェ</text>
+      </svg></div>
+      <p style="font-size:14px"><b>主な連想の種類(例)</b>:製品・機能(味、品質、素材、メニュー)/感情(くつろぎ、安心、満たされる)/ライフスタイル(読書、仕事、ひとりの時間)/価値観(サステナブル、地域との共生)</p></div>
+    <div class="card"><h4>ポジショニングの例(知覚マップ)</h4><p style="font-size:14px">市場の中で、競合と比べて自社ブランドが占める独自の立ち位置を決め、顧客の頭の中に「選ばれる理由」を明確にすること。</p>
+      <div class="fig mt"><svg viewBox="0 0 440 320" role="img" aria-label="縦軸がこだわり・高品質と手軽・カジュアル、横軸がにぎやか・活発と静か・落ち着きの知覚マップ。森のカフェは右上、カフェAは左上、カフェBは左下、カフェCは右下">
+        <defs><marker id="m8" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--teal)"/></marker></defs>
+        <line x1="30" y1="160" x2="410" y2="160" stroke="var(--teal)" stroke-width="3" marker-start="url(#m8)" marker-end="url(#m8)"/><line x1="220" y1="30" x2="220" y2="290" stroke="var(--teal)" stroke-width="3" marker-start="url(#m8)" marker-end="url(#m8)"/>
+        <g font-size="13" font-weight="700" fill="var(--ink)"><text x="220" y="20" text-anchor="middle">こだわり・高品質</text><text x="220" y="312" text-anchor="middle">手軽・カジュアル</text><text x="30" y="184">にぎやか・活発</text><text x="410" y="184" text-anchor="end">静か・落ち着き</text></g>
+        <g font-size="14" font-weight="700" text-anchor="middle"><circle cx="120" cy="90" r="30" fill="var(--tl)"/><text x="120" y="95" fill="var(--ink)">カフェA</text><circle cx="120" cy="235" r="30" fill="var(--tl)"/><text x="120" y="240" fill="var(--ink)">カフェB</text><circle cx="320" cy="235" r="30" fill="var(--tl)"/><text x="320" y="240" fill="var(--ink)">カフェC</text>
+        <circle cx="330" cy="85" r="44" fill="var(--gold)"/><text x="330" y="90" fill="#fff" font-weight="900">森のカフェ</text></g>
+      </svg></div></div>
+  </div>
+  <p class="ref">関連するフレームワーク:<a href="#c05">CBBE(第5章)</a>・<a href="#c04">アーカーの5要素(第4章)</a></p>
+  <div class="sum"><b>要点</b><ul><li>ブランド連想は、顧客の頭の中にあるイメージのつながり。</li><li>連想を意図的に育てると、ブランドの個性や選ばれる理由が強くなる。</li><li>ポジショニングは、競合と差別化し、独自の立ち位置を明確にすること。</li><li>CBBEは4階層6要素で顧客との関係を段階的に深め、アーカーは5要素で資産価値を総合的にとらえる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(08/30)</summary><img data-n="08" alt="元スライド 08"></details>
+</div></section>
+
+<section class="ch" id="c09"><div class="wrap">
+  <div class="ch-h"><span class="no">09</span><h3>ロイヤルティと顧客との関係</h3><p class="msg">ブランドに対する顧客の「ロイヤルティ(愛着・信頼・継続意向)」を育て、顧客との長く良い関係を築くことが、ブランドの価値と成長につながります。</p></div>
+  <div class="g3">
+    <div class="card"><h4>ロイヤルティとは?</h4><p>顧客がブランドに愛着や信頼をもち、繰り返し選び、他者にもすすめたくなる気持ち。</p><div class="chips mt"><span class="chip t">繰り返し利用する</span><span class="chip t">他者にすすめる</span><span class="chip t">長く支持し続ける</span></div></div>
+    <div class="card"><h4>顧客との関係(関係性マーケティング)</h4><p>一度きりの取引で終わらせず、価値ある体験やコミュニケーションを通じて、顧客との信頼関係を長く育てる考え方。</p><div class="chips mt"><span class="chip">継続的な接点</span><span class="chip">一貫した体験</span><span class="chip">信頼の積み重ね</span></div></div>
+    <div class="card g"><h4>具体例:カフェ「みどりカフェ」</h4><ul><li>おいしいコーヒーと居心地のよい空間</li><li>スタッフの温かい接客</li><li>季節のメニューや会員向けの特典</li><li>SNSでの情報発信や交流</li></ul></div>
+  </div>
+  <p class="lbl">顧客との関係が深まり、ロイヤルティが高まる</p>
+  <ol class="flow end"><li>何度も来店する</li><li>友人にすすめる</li><li>カフェのファンになる</li><li>ブランドの価値が高まる</li></ol>
+  <p class="ref">CBBEでは最上位の「共鳴(レゾナンス)」、アーカーでは「ブランド・ロイヤルティ」にあたります(<a href="#c05">第5章</a>)。</p>
+  <div class="sum"><b>要点</b><ul><li>ロイヤルティとはブランドへの愛着・信頼・継続意向のこと。</li><li>顧客との関係は一貫した価値提供とコミュニケーションで長く育てる。</li><li>CBBEは4階層6要素で、認知から共鳴へと顧客の心の中にブランド価値を積み上げる。</li><li>よい体験・接客・特典・交流などを通じて、顧客のロイヤルティとブランドの価値を高められる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(09/30)</summary><img data-n="09" alt="元スライド 09"></details>
+</div></section>
+
+<!-- PART 3 -->
+<div class="part" id="p3"><div class="wrap"><h2>ブランドの核を定める</h2><span>第10〜14章 ・ アイデンティティ、MVV、顧客理解、約束、人格とトーン</span></div></div>
+
+<style>
+.hex{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:center}
+@media(max-width:900px){.hex{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c10"><div class="wrap">
+  <div class="ch-h"><span class="no">10</span><h3>ブランドアイデンティティの6面</h3><p class="msg">ブランドの「あるべき姿」を構成する6つの視点。個性・約束・見え方・言葉・体験・文化を一貫させることで、人に選ばれ、長く愛されるブランドをつくります。アイデンティティは、社内の判断や社外への発信を一貫させる基盤(ブランドの設計図)です。</p></div>
+  <div class="hex">
+    <div class="fig"><svg viewBox="0 0 520 482" role="img" aria-label="中心にブランドアイデンティティ(森のカフェ)、その周りに本質・個性・約束・表現・体験・文化の6面が並ぶ図">
+      <g font-size="14" text-anchor="middle">
+        <polygon points="260,170 320,205 320,275 260,310 200,275 200,205" fill="var(--teal)"/><text x="260" y="232" fill="#fff" font-weight="900" font-size="16">ブランド</text><text x="260" y="252" fill="#fff" font-weight="900" font-size="16">アイデンティティ</text><text x="260" y="276" fill="#d6ece7">(森のカフェ)</text>
+        <g transform="translate(166 75)"><polygon points="0,-62 84,-30 84,40 0,72 -84,40 -84,-30" fill="var(--card)" stroke="var(--gold)" stroke-width="3"/><text y="-16" font-weight="900" fill="var(--ink)">1. 本質</text><text y="4" font-size="12" fill="var(--mut)">コア・アイデア</text><text y="30" font-size="12" fill="var(--ink)">例:自然とくつろぎ</text></g>
+        <g transform="translate(354 75)"><polygon points="0,-62 84,-30 84,40 0,72 -84,40 -84,-30" fill="var(--card)" stroke="var(--gold)" stroke-width="3"/><text y="-16" font-weight="900" fill="var(--ink)">2. 個性</text><text y="4" font-size="12" fill="var(--mut)">パーソナリティ</text><text y="30" font-size="12" fill="var(--ink)">例:やさしく、落ち着いた</text></g>
+        <g transform="translate(428 240)"><polygon points="0,-62 84,-30 84,40 0,72 -84,40 -84,-30" fill="var(--card)" stroke="var(--gold)" stroke-width="3"/><text y="-16" font-weight="900" fill="var(--ink)">3. 約束</text><text y="4" font-size="12" fill="var(--mut)">バリュー・プロポジション</text><text y="30" font-size="12" fill="var(--ink)">例:心が整う時間</text></g>
+        <g transform="translate(354 400)"><polygon points="0,-62 84,-30 84,40 0,72 -84,40 -84,-30" fill="var(--card)" stroke="var(--gold)" stroke-width="3"/><text y="-16" font-weight="900" fill="var(--ink)">4. 表現</text><text y="4" font-size="12" fill="var(--mut)">コミュニケーション</text><text y="30" font-size="12" fill="var(--ink)">例:「自然と、ひと息」</text></g>
+        <g transform="translate(166 400)"><polygon points="0,-62 84,-30 84,40 0,72 -84,40 -84,-30" fill="var(--card)" stroke="var(--gold)" stroke-width="3"/><text y="-16" font-weight="900" fill="var(--ink)">5. 体験</text><text y="4" font-size="12" fill="var(--mut)">エクスペリエンス</text><text y="30" font-size="12" fill="var(--ink)">例:木の香り、静かな音楽</text></g>
+        <g transform="translate(92 240)"><polygon points="0,-62 84,-30 84,40 0,72 -84,40 -84,-30" fill="var(--card)" stroke="var(--gold)" stroke-width="3"/><text y="-16" font-weight="900" fill="var(--ink)">6. 文化</text><text y="4" font-size="12" fill="var(--mut)">カルチャー</text><text y="30" font-size="12" fill="var(--ink)">例:自然・人・地域</text></g>
+      </g>
+    </svg></div>
+    <div style="display:grid;gap:12px">
+      <div class="card"><ul><li><b>本質</b>:ブランドの中心となる存在意義・価値。</li><li><b>個性</b>:ブランドを人にたとえたときの性格・雰囲気。</li><li><b>約束</b>:顧客に提供する独自の価値・便益。</li><li><b>表現</b>:価値や想いを伝える言葉・トーン・メッセージ。</li><li><b>体験</b>:顧客が実際に感じる体験・サービス全体。例:木の香り、静かな音楽、丁寧な接客。</li><li><b>文化</b>:ブランドの考え方や働き方、社内の価値観。例:自然・人・地域を大切にする。</li></ul></div>
+      <div class="ba"><div class="af" style="background:var(--tl);border-color:var(--teal)"><h4 style="color:var(--teal)">アイデンティティ</h4><p style="font-size:14px">つくり手の視点。目指す姿・価値の設計、社内外の発信の基準、一貫性のあるブランドの軸。</p></div><span>⇄</span><div class="af"><h4>イメージ</h4><p style="font-size:14px">受け手の視点。顧客が感じる印象、体験や情報から形成され、発信・体験の一貫性で育つ。</p></div></div>
+    </div>
+  </div>
+  <div class="ex"><b class="lb">森のカフェ</b><p>「自然の中で、心を整える時間を提供するカフェ」として6面を設計 → 価値が明確に伝わり、お店の雰囲気に一貫性が生まれ、顧客の期待と体験が一致しやすい → 「森のカフェらしさ」が強まり、選ばれる理由になる。</p></div>
+  <div class="sum"><b>要点</b><ul><li>ブランドアイデンティティは、ブランドの「あるべき姿」を明確にした設計図。</li><li>6面(本質・個性・約束・表現・体験・文化)を一貫して設計する。</li><li>ブランドイメージは受け手の印象であり、両者を近づけることが重要。</li><li>6面がそろうと、価値が伝わり、体験や発信に一貫性が生まれ、ブランドらしさが強まる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(10/30)</summary><img data-n="10" alt="元スライド 10"></details>
+</div></section>
+
+<style>
+.mvv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mvv .card{text-align:center;border-top:8px solid var(--teal)}.mvv .card:nth-child(even){border-top-color:var(--gold)}
+.mvv small{display:block;color:var(--mut);font-weight:700}.mvv .q{background:var(--gl);border-radius:999px;padding:2px 10px;font-weight:900;font-size:14px;margin:6px 0;display:inline-block}
+.stack{display:grid;justify-items:center;gap:4px}
+.stack div{color:#fff;font-weight:900;text-align:center;padding:10px;border-radius:8px}
+@media(max-width:900px){.mvv{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.mvv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c11"><div class="wrap">
+  <div class="ch-h"><span class="no">11</span><h3>パーパス・ミッション・ビジョン・バリュー</h3><p class="msg">ブランドの「存在意義・やるべきこと・目指す姿・大切にする価値観」を体系的に定め、判断や行動を一貫させる基盤です。</p></div>
+  <div class="mvv">
+    <div class="card"><h4>パーパス</h4><small>Purpose</small><span class="q">なぜ存在するのか</span><p>社会や人に対して、企業・ブランドが果たす根源的な意義・目的。</p></div>
+    <div class="card g"><h4>ミッション</h4><small>Mission</small><span class="q">何をするのか</span><p>パーパスを実現するために、現在、事業として取り組む具体的な役割・活動。</p></div>
+    <div class="card"><h4>ビジョン</h4><small>Vision</small><span class="q">どこを目指すのか</span><p>将来、実現したい理想の状態。中長期的に到達したいブランドの姿。</p></div>
+    <div class="card g"><h4>バリュー</h4><small>Value</small><span class="q">どう行動するのか</span><p>日々の意思決定や行動の基準となる、組織・ブランドの共通の価値観・行動指針。</p></div>
+  </div>
+  <div class="g2 mt wide" style="--gc:minmax(0,.8fr) minmax(0,1.2fr)">
+    <div class="card"><h4>全体の関係と役割</h4><div class="stack mt">
+      <div style="width:40%;background:var(--gold)">ビジョン<br><small style="font-weight:400">目指すゴール</small></div>
+      <div style="width:60%;background:#2a7a70">ミッション<br><small style="font-weight:400">実現に向けた具体的な取り組み</small></div>
+      <div style="width:80%;background:#1f6c63">バリュー<br><small style="font-weight:400">取り組みの進め方の基準</small></div>
+      <div style="width:100%;background:var(--teal)">パーパス<br><small style="font-weight:400">最も上位の存在意義(土台)</small></div></div></div>
+    <div class="card"><h4>カフェの具体例:「森のカフェ」</h4><table class="t" style="box-shadow:none"><tbody>
+      <tr><th>パーパス</th><td>日常に、やすらぎと心の豊かさを届ける。</td></tr>
+      <tr><th>ミッション</th><td>こだわりのコーヒーと居心地のよい空間で、人が集い、ほっとできる時間をつくる。</td></tr>
+      <tr><th>ビジョン</th><td>地域で「また来たくなる特別なカフェ」として、人のつながりが育つ場になる。</td></tr>
+      <tr><th>バリュー</th><td>素材へのこだわり/つくり手の想いを大切にする/すべての人にやさしいおもてなし/地域とともに育つ</td></tr></tbody></table></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>4つは「存在意義→活動→目指す姿→行動基準」の関係でつながる。</li><li>相互に一貫していることで、ブランドの判断や行動にぶれがなくなる。</li><li>社内の共通認識を生み、従業員の行動や意思決定の拠り所になる。</li><li>顧客にも「このブランドは何のために、どんな価値を届けるのか」が伝わり、共感が高まる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(11/30)</summary><img data-n="11" alt="元スライド 11"></details>
+</div></section>
+
+<section class="ch" id="c12"><div class="wrap">
+  <div class="ch-h"><span class="no">12</span><h3>顧客理解とインサイト</h3><p class="msg">顧客の実態と本音(インサイト)を深く理解し、ブランドの価値づくりやコミュニケーションに生かす考え方です。</p></div>
+  <div class="g3">
+    <div class="card"><h4>顧客理解とは</h4><p>顧客の属性・行動・価値観・ニーズ・課題などを多面的に理解し、「どのような人が、なぜ、何を求めているのか」を把握すること。</p><div class="chips mt"><span class="chip t">属性(どんな人か)</span><span class="chip t">行動(どう選ぶか)</span><span class="chip t">価値観(大切にしていること)</span><span class="chip t">ニーズ(求めていること)</span><span class="chip t">課題(困っていること)</span></div></div>
+    <div class="card"><h4>インサイトとは</h4><p>顧客自身も明確には気づいていない、行動や選択の背後にある「本当の動機・深い欲求」。表面的なニーズよりも一段深く、心を動かすヒントになる。</p>
+      <div class="ba mt"><div class="b4"><h4>表面的なニーズ(顕在的)</h4><p>「おいしいコーヒーが飲みたい」</p></div><span>→</span><div class="af"><h4>インサイト(深い本音)</h4><p>「忙しい日常の中で、ほっと一息ついて気持ちを整えたい」</p></div></div></div>
+    <div class="card g"><h4>顧客理解の進め方</h4><ol style="margin:0;padding-left:1.3em"><li><b>仮説を立てる</b>:顧客像やニーズを仮に想定する。</li><li><b>情報を集める</b>:観察・インタビュー・レビューなどから実際の声や行動を把握する。</li><li><b>インサイトを見つける</b>:集めた情報の背景にある本音・隠れた欲求を読み解く。</li><li><b>施策に生かす</b>:商品・サービス・体験・発信などに反映し、ブランド価値を高める。</li></ol></div>
+  </div>
+  <p class="lbl">具体例:架空の「森のカフェ」</p>
+  <ol class="flow end"><li>顧客理解(わかったこと)<br>仕事や家事で忙しく、ひとりで落ち着ける時間を求めている。居心地のよさや気分のリセットも重視</li><li>インサイト(本音・深い欲求)<br>「がんばる日常の中で、自分をととのえる“心の余白”がほしい」</li><li>ブランドの取り組み例<br>静かで落ち着ける空間設計/ひとりでもくつろげる席の用意/「気持ちが整うカフェ」というメッセージで発信</li></ol>
+  <div class="sum"><b>要点</b><ul><li>顧客理解の目的:顧客の実態と価値観を知り、ブランドの価値を的確に届ける。</li><li>インサイトの本質:顧客の深い欲求・本音で、心を動かす価値づくりのヒント。</li><li>表面的なニーズとの違い:「何がほしいか」だけでなく、「なぜそれを求めるのか」まで理解する。</li><li>実践の進め方:仮説→情報収集→インサイト発見→施策への反映。共感・選ばれる理由・長く愛されるブランドにつながる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(12/30)</summary><img data-n="12" alt="元スライド 12"></details>
+</div></section>
+
+<style>
+.tri3{display:grid;justify-items:center;gap:6px}
+.tri3 div{width:var(--w);text-align:center;border-radius:10px;padding:10px;font-weight:900;color:#fff}
+.tri3 small{display:block;font-weight:400;font-size:12.5px}
+</style>
+<section class="ch" id="c13"><div class="wrap">
+  <div class="ch-h"><span class="no">13</span><h3>提供価値とブランドの約束</h3><p class="msg">ブランドの根幹は「お客様にどんな価値を提供するか」と「それをこれからも変わらず実現するという約束」です。</p></div>
+  <div class="g2">
+    <div class="card"><h4>提供価値の構造と関係</h4>
+      <div class="tri3 mt">
+        <div style="--w:100%;background:#5f9d94">機能的価値<small>商品・サービスの基本的な役割や性能。例:おいしいコーヒー、快適な席</small></div>
+        <div style="--w:85%;background:#2a7a70">情緒的価値<small>使うことで生まれる心地よさ、満足感、好きになる気持ち。例:リラックスできる、気分が上がる</small></div>
+        <div style="--w:70%;background:var(--teal)">象徴的価値<small>自分らしさや理想のライフスタイルを表す意味・イメージ。例:自分らしい時間を大切にするライフスタイル</small></div>
+        <span style="color:var(--gold);font-size:22px">▼</span>
+        <div style="--w:90%;background:var(--gold)">ブランドの約束(コアプロミス)<small>上記の価値を、これからも一貫して提供し続けるという約束</small></div>
+      </div></div>
+    <div style="display:grid;gap:12px;align-content:start">
+      <table class="t"><thead><tr><th>比較</th><th>提供価値</th><th class="g">ブランドの約束</th></tr></thead><tbody>
+        <tr><th>意味</th><td>顧客に提供する価値の内容</td><td>その価値を継続して実現するという宣言</td></tr>
+        <tr><th>役割</th><td>選ばれる理由・魅力をつくる</td><td>期待を裏切らない信頼をつくる</td></tr>
+        <tr><th>表現の例</th><td>「おいしいコーヒーと、心が休まる空間を提供する」</td><td>「いつ来ても、ほっとできる時間と、おいしい一杯を届けます」</td></tr></tbody></table>
+      <div class="card g"><h4>具体例:カフェ「そらカフェ」</h4><p><b>ブランドの考え方</b>:日常の中で、心がほっとする居場所を提供するカフェ。<br>機能的価値:こだわりのコーヒーと落ち着いた空間/情緒的価値:リラックスできる、気持ちが整う/象徴的価値:「自分を大切にする時間」を持てるライフスタイル</p><p class="mt" style="font-weight:900;font-size:17px;color:var(--gold)">約束:「いつ来ても、ほっとできる時間と、おいしい一杯を届けます」</p></div>
+    </div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>提供価値は、機能・情緒・象徴の3つの価値で設計する。</li><li>ブランドの約束は、その価値を一貫して届けるという宣言である。</li><li>約束は、具体的でわかりやすい言葉にし、社内外で共有する。</li><li>約束を守り続けることで、顧客の期待と信頼が積み重なり、強いブランドが育つ。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(13/30)</summary><img data-n="13" alt="元スライド 13"></details>
+</div></section>
+
+<style>
+.tone-sw{display:inline-flex;border:2px solid var(--teal);border-radius:999px;overflow:hidden;margin-bottom:12px}
+.tone-sw button{min-height:44px;padding:0 18px;border:0;background:var(--card);font-weight:700;cursor:pointer}
+.tone-sw button[aria-pressed=true]{background:var(--teal);color:#fff}
+.tone-sw button.g[aria-pressed=true]{background:var(--gold)}
+.msgs{display:grid;gap:10px}
+.msgs div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border-radius:14px;padding:12px 14px;box-shadow:0 1px 0 var(--line)}
+.msgs b{color:var(--mut);font-size:14px}
+.msgs p{font-size:18px;font-weight:700;transition:opacity .25s}
+.bars5{display:grid;gap:8px}
+.bars5 div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.bars5 b{font-size:15px}.bars5 span{color:var(--mut)}
+</style>
+<section class="ch" id="c14"><div class="wrap">
+  <div class="ch-h"><span class="no">14</span><h3>ブランド人格と言葉のトーン</h3><p class="msg">ブランドを「人のような性格」で表し、その性格に合った「言葉のトーン(話し方・語り口)」で一貫して伝える考え方です。表現の一貫性が、ブランドの印象を強くします。</p></div>
+  <div class="g2">
+    <div class="card"><h4>ブランド人格の5つの基本要素(アーカー)</h4><p style="font-size:14px">ブランドの人格を構成する代表的な5つの次元。自社ブランドの「らしさ」を整理する土台になる。</p>
+      <div class="bars5 mt"><div><b>誠実さ<br><small>Sincerity</small></b><span>正直・親しみやすい・安心できる</span></div><div><b>刺激性<br><small>Excitement</small></b><span>楽しい・新しい・わくわくする</span></div><div><b>有能性<br><small>Competence</small></b><span>信頼できる・プロフェッショナル・品質が高い</span></div><div><b>洗練性<br><small>Sophistication</small></b><span>上品・おしゃれ・洗練された</span></div><div><b>頑健性<br><small>Ruggedness</small></b><span>たくましい・自然体・アウトドア志向</span></div></div></div>
+    <div class="card"><h4>カフェの例:「森のカフェ」のブランド人格とトーン</h4>
+      <table class="t" style="box-shadow:none"><thead><tr><th>ブランド人格(性格)</th><th class="g">言葉のトーン(話し方の特徴)</th></tr></thead><tbody>
+        <tr><td>誠実でやさしい</td><td>ていねいで、あたたかい表現</td></tr><tr><td>くつろぎを大切にする</td><td>やわらかく、落ち着いた語り口</td></tr><tr><td>自然を愛する</td><td>自然や季節の言葉を取り入れる</td></tr></tbody></table></div>
+  </div>
+  <p class="lbl">言葉のトーンの具体例:同じ内容でも、トーンによって印象が大きく変わる</p>
+  <div class="tone-sw" role="group" aria-label="トーンの切り替え"><button type="button" data-t="0" aria-pressed="true">カジュアルなトーン(親しみ・活発)</button><button type="button" class="g" data-t="1" aria-pressed="false">上質なトーン(洗練・落ち着き)</button></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="sum"><b>要点</b><ul><li>ブランド人格を定義する:ブランドを人にたとえ、どんな性格・人柄かを明確にする。</li><li>アーカーの5要素(誠実さ・刺激性・有能性・洗練性・頑健性)で「らしさ」を言語化する。</li><li>言葉のトーンを決める:ブランド人格に合う話し方・語り口のルールを定め、表現の軸をつくる。</li><li>Web・SNS・店頭・広告など、すべての接点で同じトーンで伝え、実際の表現に落とし込んでチームで共有する。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(14/30)</summary><img data-n="14" alt="元スライド 14"></details>
+</div></section>
+
+<!-- PART 4 -->
+<div class="part" id="p4"><div class="wrap"><h2>見える形と体験</h2><span>第15〜18章 ・ 識別資産、ブランドアーキテクチャ、アベイラビリティ、ジャーニーマップ</span></div></div>
+
+<style>
+.sw{display:flex;gap:14px;flex-wrap:wrap}
+.sw div{text-align:center;font-size:13px}.sw i{display:block;width:76px;height:76px;border-radius:50%;margin:0 auto 6px;box-shadow:inset 0 0 0 1px #0002}
+.shp{display:grid;gap:10px}
+.shp div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.shp i{width:44px;height:44px;background:var(--teal);display:block}
+.logo{display:grid;place-items:center;gap:4px;padding:20px;background:var(--bg);border-radius:14px;text-align:center}
+.logo b{font-size:30px;color:var(--teal);font-weight:900;letter-spacing:.02em}.logo span{color:var(--gold);font-size:13px;font-weight:700}
+</style>
+<section class="ch" id="c15"><div class="wrap">
+  <div class="ch-h"><span class="no">15</span><h3>色・形・ロゴと識別資産</h3><p class="msg">ブランドをひと目で識別し、記憶に残すための「見た目の要素」と、その積み重ねでできるブランドの資産(識別資産)。ブランドの見え方をつくり、思い出してもらうための「識別のしくみ」です。</p></div>
+  <div class="g4">
+    <div class="card"><h4>1 色(カラーパレット)</h4><p>ブランドの印象やイメージを直感的に伝える要素。メイン・サブ・アクセントの組み合わせで、統一感のある世界観をつくる。</p>
+      <p class="lbl" style="margin:12px 0 6px;font-size:14px">例:Midori Cafe の配色</p>
+      <div class="sw"><div><i style="background:#155f57"></i>メイン<br><small>信頼・落ち着き</small></div><div><i style="background:#f3ead3"></i>サブ<br><small>やさしさ・清潔感</small></div><div><i style="background:#c99a2e"></i>アクセント<br><small>温かさ・こだわり</small></div></div>
+      <p class="mt" style="font-size:13.5px">色が与える印象(例):緑・ティール=安心、自然、やすらぎ/ゴールド=上質、特別感、こだわり/アイボリー=やさしい、清潔、親しみ</p></div>
+    <div class="card"><h4>2 形(シェイプ・フォルム)</h4><p>ブランドの性格や雰囲気を、形の印象で伝える要素。ロゴ、パッケージ、店舗の内装などで一貫して使うと、覚えやすくなる。</p>
+      <div class="shp mt"><div><i style="border-radius:50%"></i><span><b>丸(円)</b> やさしい、親しみやすい</span></div><div><i></i><span><b>四角(スクエア)</b> 安定、信頼、きちんとした印象</span></div><div><i style="clip-path:polygon(50% 0,100% 100%,0 100%)"></i><span><b>三角</b> 動き、向上、エネルギー</span></div><div><i style="border-radius:12px"></i><span><b>角の丸い形(ラウンド)</b> やわらかい、安心、やさしい</span></div></div></div>
+    <div class="card"><h4>3 ロゴ(ブランドの顔)</h4><p>ブランドを象徴し、ひと目で「そのブランドらしさ」を伝える印。名前・シンボル・書体(ロゴタイプ)を組み合わせてつくる。</p>
+      <div class="logo mt" aria-label="Midori Cafe のロゴ例"><svg width="64" height="50" viewBox="0 0 64 50" aria-hidden="true"><path d="M8 14h40v14a18 18 0 0 1-18 18h-4A18 18 0 0 1 8 28z" fill="#155f57"/><path d="M48 18a9 9 0 0 1 0 18" fill="none" stroke="#155f57" stroke-width="5"/><path d="M28 20c-6 4-6 14 0 18c6-4 6-14 0-18z" fill="#f3ead3"/></svg><b>Midori Cafe</b><span>やすらぎのコーヒー時間</span></div>
+      <p class="mt" style="font-size:13.5px">シンボル(モチーフ)=ブランドの象徴となる図形/ロゴタイプ(文字)=ブランド名を表す書体/タグライン=ブランドの価値や約束を短く伝える言葉</p></div>
+    <div class="card g"><h4>4 識別資産(手がかりの総体)</h4><p>ブランドを思い出したり、他と区別したりするための「識別の手がかり」の総体。色・形・ロゴに加え、書体・写真の雰囲気・パッケージ・店舗の空間なども含まれ、使い続けることでブランドの資産になる。</p>
+      <div class="chips mt"><span class="chip">パッケージ(カップ・袋)</span><span class="chip">店舗のサイン(看板)</span><span class="chip">店舗の空間(内装・雰囲気)</span><span class="chip">書体(フォントの印象)</span><span class="chip">写真のトーン</span><span class="chip">パターン・モチーフ</span></div></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>色:ブランドの印象を直感的に伝え、統一感をつくる。</li><li>形:形の特徴でブランドの性格や雰囲気を表す。ロゴは名前・シンボル・書体などで構成される顔となる印。</li><li>識別資産:色・形・ロゴに加え、書体・写真・パッケージ・店舗の空間などの総体で、ブランドを識別し記憶に残す資産。</li><li>各要素を一貫して使い続けることで、「Midori Cafe らしさ」を強め、選ばれる理由につながる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(15/30)</summary><img data-n="15" alt="元スライド 15"></details>
+</div></section>
+
+<style>
+.arch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tree{display:grid;justify-items:center;gap:0;margin:12px 0}
+.tree .p{background:var(--gl);border:2px solid var(--gold);border-radius:10px;padding:6px 12px;font-weight:900;text-align:center;font-size:14px}
+.tree .ln{width:2px;height:14px;background:var(--mut)}
+.tree .br{width:76%;height:14px;border:2px solid var(--mut);border-bottom:0;border-radius:6px 6px 0 0}
+.tree .cs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
+.tree .cs span{background:var(--tl);border-radius:8px;padding:6px 2px;text-align:center;font-weight:700;font-size:12.5px}
+.tree.m .cs span{background:var(--teal);color:#fff}.tree.m .cs span:nth-child(2){background:var(--gold)}
+.arch dl{font-size:14px;margin:0}.arch dt{font-weight:900;color:var(--teal);margin-top:6px}.arch dd{margin:0}
+@media(max-width:900px){.arch{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c16"><div class="wrap">
+  <div class="ch-h"><span class="no">16</span><h3>ブランドアーキテクチャの3つの型</h3><p class="msg">企業が、複数のブランド(事業・商品・サービス)をどのように構成・管理するかの「ブランドの設計図」。ブランド同士の関係を整理し、全体の価値を最大化するための考え方です。</p></div>
+  <div class="arch">
+    <div class="card"><h4><span class="k">1</span>モノリシック型(単一ブランド型)</h4><p>1つのブランドで、複数の事業・商品・サービスを展開する型。ブランドの力を集中でき、分かりやすい。</p>
+      <div class="tree"><span class="p">星のカフェ</span><span class="ln"></span><span class="br"></span><div class="cs"><span>カフェ</span><span>スイーツ</span><span>コーヒー豆</span></div></div>
+      <dl><dt>主な特徴</dt><dd>1つのブランドで幅広く展開</dd><dt>メリット</dt><dd>認知が集中し、育成が効率的</dd><dt>向いているケース</dt><dd>製品・サービスの関連性が高い場合</dd></dl></div>
+    <div class="card"><h4><span class="k">2</span>エンドースド型(推奨ブランド型)</h4><p>各事業・商品に個別ブランドを持ち、企業ブランドが「保証・推奨」する型。個別の個性と、企業の信頼の両方を活かせる。</p>
+      <div class="tree"><span class="p">星のカフェ<br><small>企業ブランド:保証・推奨</small></span><span class="ln"></span><span class="br"></span><div class="cs"><span>星のカフェ ラテ</span><span>星のカフェ スイーツ</span><span>星のカフェ ビーンズ</span></div></div>
+      <dl><dt>主な特徴</dt><dd>個別ブランド+企業の保証</dd><dt>メリット</dt><dd>個性と信頼の両立ができる</dd><dt>向いているケース</dt><dd>ブランドの多様化と信頼の両立を図りたい場合</dd></dl></div>
+    <div class="card g"><h4><span class="k">3</span>マルチブランド型(複数ブランド型)</h4><p>それぞれが独立したブランドとして展開する型。異なる顧客層や市場に合わせて、柔軟にブランドを育てられる。</p>
+      <div class="tree m"><span class="p">星のカフェ(企業)</span><span class="ln"></span><span class="br"></span><div class="cs"><span>星のカフェ<br><small>都会</small></span><span>森のカフェ<br><small>自然の中</small></span><span>海のカフェ<br><small>海辺</small></span></div></div>
+      <dl><dt>主な特徴</dt><dd>独立した複数ブランドを展開</dd><dt>メリット</dt><dd>市場ごとに最適なブランドを育てられる</dd><dt>向いているケース</dt><dd>異なる顧客層・市場へ展開したい場合</dd></dl></div>
+  </div>
+  <p class="lbl">理解しておきたい主要概念</p>
+  <div class="chips"><span class="chip t">ブランドの役割分担:企業・事業・商品の各ブランドが担う役割を明確にする</span><span class="chip t">ブランドの階層:企業・事業・商品(サービス)ブランドの関係を整理</span><span class="chip t">シナジー(相乗効果):ブランド同士で認知・信頼・顧客基盤などを高め合う</span><span class="chip t">投資と管理の効率:数や関係性を最適化し、育成コストと運用の負荷を抑える</span><span class="chip t">適合する事業戦略:成長方針(拡大・多角化・新市場参入など)に合った構造を選ぶ</span></div>
+  <div class="sum"><b>要点</b><ul><li>ブランドアーキテクチャは、ブランドの「構成と関係を設計する枠組み」。</li><li>主な型は「モノリシック型」「エンドースド型」「マルチブランド型」の3つ。</li><li>事業の目的・展開の広さ・ブランドの関連性に合わせて、最適な型を選ぶことが重要。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(16/30)</summary><img data-n="16" alt="元スライド 16"></details>
+</div></section>
+
+<style>
+.avail{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center}
+.avail .card{text-align:center}.avail .plus{font-size:40px;font-weight:900;color:var(--gold)}
+@media(max-width:700px){.avail{grid-template-columns:minmax(0,1fr)}.avail .plus{text-align:center}}
+</style>
+<section class="ch" id="c17"><div class="wrap">
+  <div class="ch-h"><span class="no">17</span><h3>メンタルとフィジカルのアベイラビリティ</h3><p class="msg">「思い出しやすさ」と「見つけやすさ」の両方で、選ばれる確率を高める考え方。アベイラビリティとは、消費者が「買いたい」と思ったときに、そのブランドが選択肢に入る状態のこと。ブランドを成長させるために欠かせない基本の考え方です。</p></div>
+  <div class="avail">
+    <div class="card"><h4>メンタル・アベイラビリティ</h4><p>頭の中で思い出し、候補として想起できる状態(想起のしやすさ)。</p></div>
+    <span class="plus">+</span>
+    <div class="card g"><h4>フィジカル・アベイラビリティ</h4><p>買いたいときに実際に見つけられ、手に入れられる状態(見つけやすさ・買いやすさ)。</p></div>
+  </div>
+  <div class="g4 mt">
+    <div class="card"><h4><span class="k">1</span>メンタルの強化</h4><p>ブランドが頭に浮かぶ状況を増やす。一貫したメッセージや特徴で記憶に残す。</p></div>
+    <div class="card"><h4><span class="k">2</span>フィジカルの拡張</h4><p>店舗・立地・案内表示・取扱いチャネルなど、見つけやすく、アクセスしやすくする。</p></div>
+    <div class="card"><h4><span class="k">3</span>両輪で高める</h4><p>どちらか一方では不十分。思い出しやすさと見つけやすさを、連動して高める。</p></div>
+    <div class="card"><h4><span class="k">4</span>日常接点での継続的な存在感</h4><p>広告、店頭、SNS、パッケージなど、日常のさまざまな接点で、繰り返しブランドに触れてもらう。</p></div>
+  </div>
+  <p class="lbl">カフェの事例:Café Kizuna</p>
+  <div class="ba"><div class="b4"><h4>アベイラビリティが低い状態</h4><p>「カフェに行きたいけど、どこがいいか思い出せない…」</p></div><span>→</span><div class="af"><h4>アベイラビリティが高い状態</h4><p>「そうだ、『Café Kizuna』に行こう!すぐ近くにあるし!」</p></div></div>
+  <div class="g2 mt">
+    <div class="card"><h4>メンタルの施策例</h4><ul><li>「くつろぎとつながり」を一貫して発信</li><li>店名・ロゴ・メニューの世界観を統一</li></ul><p class="mt"><b>目指す状態</b>:「くつろげるカフェ」として思い出してもらえる。</p></div>
+    <div class="card g"><h4>フィジカルの施策例</h4><ul><li>駅からの分かりやすい案内・看板を設置</li><li>通りから見える店舗デザインと入りやすい雰囲気</li></ul><p class="mt"><b>目指す状態</b>:駅近で見つけやすく、入りやすい店舗として、実際に利用できる。</p></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>アベイラビリティは、「思い出しやすさ(メンタル)」と「見つけやすさ(フィジカル)」の両方。</li><li>一貫したブランド体験と日常の接点の積み重ねで、両方を高める。</li><li>メンタルとフィジカルがそろうと、「選ばれる確率」が高まり、ブランドの成長につながる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(17/30)</summary><img data-n="17" alt="元スライド 17"></details>
+</div></section>
+
+<style>
+.jm{min-width:820px}.jm thead th{text-align:center}.jm tbody th{width:7.5em}.jm td{text-align:center}
+.jm tr.emo td{padding:0;height:70px;position:relative}
+.jm tr.emo td svg{position:absolute;inset:0;width:100%;height:100%}
+</style>
+<section class="ch" id="c18"><div class="wrap">
+  <div class="ch-h"><span class="no">18</span><h3>顧客体験とジャーニーマップ</h3><p class="msg">顧客がブランドと出会い、知り、利用し、ファンになるまでの一連の体験を理解し、よりよい体験を設計するための考え方と手法です。</p></div>
+  <div class="g2">
+    <div class="card"><h4>顧客体験(CX)とは</h4><p>顧客がブランドと関わるすべての接点で得る、認知・感情・印象の総体。商品やサービスだけでなく、情報、接客、空間、購入後のサポートまでを含み、ブランドの評価と選ばれ続ける理由につながる。</p><div class="chips mt"><span class="chip">満足・信頼の向上</span><span class="chip">リピートや口コミの促進</span><span class="chip">ブランドの好意的な評価の定着</span><span class="chip">価格だけに左右されにくい選ばれる理由の形成</span></div></div>
+    <div class="card"><h4>ジャーニーマップの作り方</h4><p>顧客の視点で、ブランドと関わる一連のプロセスを時系列で可視化し、体験の良い点・課題・改善の機会を見つけるための図。</p><ol class="mt" style="margin-bottom:0;padding-left:1.3em"><li><b>ペルソナを設定</b>:想定する顧客像を具体化する</li><li><b>プロセスを整理</b>:認知から利用後までの段階を洗い出す</li><li><b>体験を描く</b>:各段階の行動・思考・感情・接点を整理する</li><li><b>課題と改善を出す</b>:不満やつまずき、強化すべき体験を見つけ、施策につなげる</li></ol></div>
+  </div>
+  <p class="lbl">カフェのジャーニーマップの例(架空の「そよかぜカフェ」)― ペルソナ:仕事の合間に、落ち着けるカフェでおいしいコーヒーとひと息の時間を楽しみたい。目的:「心地よく過ごせる、お気に入りのカフェを見つけたい」</p>
+  <div class="scroll"><table class="t jm"><thead><tr><th>ステージ</th><th>認知(知る)</th><th>検討(調べる)</th><th>来店(体験する)</th><th>利用中(過ごす)</th><th>利用後(また利用する)</th></tr></thead><tbody>
+    <tr><th>顧客の行動</th><td>SNSでカフェの投稿を目にする</td><td>メニューや雰囲気を調べる</td><td>お店へ行き、席を選ぶ</td><td>コーヒーを楽しみ、仕事や読書をする</td><td>満足し、また行こうと思う</td></tr>
+    <tr><th>顧客の思考</th><td>雰囲気がよさそう</td><td>メニューやアクセスはどうかな?</td><td>入りやすいかな?</td><td>落ち着けて居心地がいい</td><td>また来たい。友人にも紹介したい</td></tr>
+    <tr class="emo"><th>顧客の感情</th><td colspan="5"><svg viewBox="0 0 500 70" preserveAspectRatio="none" aria-label="感情は認知から利用後に向けて段階的に上がっていく"><polyline points="50,52 150,48 250,36 350,26 450,14" fill="none" stroke="var(--gold)" stroke-width="3" vector-effect="non-scaling-stroke"/><g fill="var(--gold)"><circle cx="50" cy="52" r="6"/><circle cx="150" cy="48" r="6"/><circle cx="250" cy="36" r="6"/><circle cx="350" cy="26" r="6"/><circle cx="450" cy="14" r="6"/></g></svg></td></tr>
+    <tr><th>接点</th><td>SNS(投稿)</td><td>Webサイト(メニュー・店舗情報)</td><td>店舗(外観・接客)</td><td>商品・空間(味・居心地・Wi-Fiなど)</td><td>口コミ・SNS(感想の投稿)</td></tr>
+    <tr><th>気づき・改善の例</th><td>投稿でお店の魅力が伝わる</td><td>メニューが見やすいと検討しやすい</td><td>入りやすい雰囲気づくりを維持する</td><td>席の快適さや店内の静けさを大切にする</td><td>再来店のきっかけ(季節メニューやお知らせ)を用意する</td></tr></tbody></table></div>
+  <p class="sample" style="font-size:13px;color:var(--mut);margin-top:6px">感情の線は元資料の表情イラストを線で表した概念図です。</p>
+  <p class="ref">主要概念:顧客体験(CX)/カスタマージャーニー(認知から利用後までにたどる一連のプロセス)/ジャーニーマップ/タッチポイント(SNS、Webサイト、店舗、接客、商品など)/ペルソナ/体験設計(CXデザイン:顧客の期待を理解し、ブランドらしい一貫した心地よい体験を計画・実現すること)</p>
+  <div class="sum"><b>要点</b><ul><li>顧客体験(CX)は、ブランドの評価と選ばれ続ける理由をつくる。</li><li>ジャーニーマップで、顧客の行動・思考・感情・接点を見える化し、体験の課題と改善を見つける。</li><li>ペルソナを起点に、各接点で一貫した心地よい体験を設計し、ファンにつなげる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(18/30)</summary><img data-n="18" alt="元スライド 18"></details>
+</div></section>
+
+<!-- PART 5 -->
+<div class="part" id="p5"><div class="wrap"><h2>社内外への浸透</h2><span>第19〜21章 ・ インナーブランディング、発信の一貫性、BtoCとBtoB</span></div></div>
+
+<section class="ch" id="c19"><div class="wrap">
+  <div class="ch-h"><span class="no">19</span><h3>インナーブランディングと組織文化</h3><p class="msg">社員やスタッフがブランドの価値を理解し、共感して行動する状態をつくり、それを支える組織の考え方・習慣・雰囲気(組織文化)として根づかせることです。</p></div>
+  <ol class="flow end"><li>インナーブランディング<br>社内での浸透</li><li>組織文化<br>価値観・行動の習慣として定着</li><li>ブランドの一貫した体験<br>顧客への価値として表現</li></ol>
+  <p class="ref" style="text-align:center">↺ 社内で育てたブランドが、顧客体験とブランドの信頼につながる</p>
+  <div class="g2 mt">
+    <div class="card"><h4>インナーブランディングとは?</h4><p>社員・スタッフがブランドの「目指す姿・価値・らしさ」を理解し、共感し、自らの行動で体現できるようにする、社内向けのブランディング。</p></div>
+    <div class="card"><h4>組織文化とは?</h4><p>組織のメンバーに共有される考え方や価値観、行動の習慣、職場の雰囲気の総体で、ブランドの土台となるもの。</p></div>
+  </div>
+  <p class="lbl">主要な概念</p>
+  <div class="g5">
+    <div class="card"><h4>共通理解</h4><p>ブランドの目的・価値・約束を社内で分かりやすく共有する。</p></div>
+    <div class="card"><h4>共感と当事者意識</h4><p>ブランドを「自分ごと」として捉え、誇りと愛着を持つ。</p></div>
+    <div class="card"><h4>行動への落とし込み</h4><p>ブランドらしい行動や接客の基準を具体化し、日々の仕事に浸透させる。</p></div>
+    <div class="card"><h4>組織文化への定着</h4><p>価値観や行動が、仕組み・習慣・評価などに組み込まれ、自然に続く状態をつくる。</p></div>
+    <div class="card"><h4>社内コミュニケーション</h4><p>経営の想いや取り組みを継続的に伝え、対話を通じて理解と共感を深める。</p></div>
+  </div>
+  <p class="lbl">取り組みの前後を比較(イメージ)</p>
+  <div class="scroll"><table class="t" style="min-width:520px"><thead><tr><th></th><th>取り組み前</th><th class="g">取り組み後</th></tr></thead><tbody>
+    <tr><th>社員の意識</th><td>ブランドの考え方があいまい</td><td>目指す姿に共感し、主体的に行動</td></tr>
+    <tr><th>接客・サービス</th><td>スタッフによって対応にばらつき</td><td>ブランドらしい心地よい体験が安定</td></tr>
+    <tr><th>職場の雰囲気</th><td>指示待ちが多く、連携が弱い</td><td>前向きな声かけや協力が自然に生まれる</td></tr></tbody></table></div>
+  <div class="g2 mt">
+    <div class="card g"><h4>あるカフェの具体例:Cafe Lumière</h4><p><b>ブランドの目指す姿</b>:「日常に、やさしいひとときを届けるカフェ」</p><ul class="mt"><li>ブランドの想いをスタッフと共有</li><li>“やさしいひととき”を生む行動例(あいさつ・声かけ・気配り)を明確化</li><li>定例の対話で気づきを共有し、良い実践を称賛</li></ul></div>
+    <div class="card"><h4>ポイント:成功のコツ</h4><ul><li>経営の想いを、わかりやすい言葉で繰り返し伝える</li><li>日々の行動に落とし込める具体例を用意する</li><li>評価・育成・表彰などの仕組みと連動させる</li><li>一方的な発信ではなく、対話と参加の機会をつくる</li></ul></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>インナーブランディングは、ブランドを社内に浸透させ行動につなげる取り組み。</li><li>組織文化は、ブランドを支える共通の価値観・習慣・雰囲気である。</li><li>共通理解・共感・行動・定着・コミュニケーションが重要な要素。</li><li>社内で育ったブランドは、一貫した顧客体験となり、ブランドの信頼と価値を高める。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(19/30)</summary><img data-n="19" alt="元スライド 19"></details>
+</div></section>
+
+<style>
+.wheel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:center}
+.wheel .c{grid-column:2;grid-row:1/3;background:var(--gold);color:#fff;border-radius:50%;aspect-ratio:1;display:grid;place-items:center;text-align:center;font-weight:900;font-size:18px;max-width:180px;margin:auto;padding:14px}
+.wheel span{background:var(--card);border:2px solid var(--teal);border-radius:14px;padding:10px;text-align:center;font-size:13.5px}
+.wheel span b{display:block;color:var(--teal);font-size:15px}
+@media(max-width:600px){.wheel{grid-template-columns:minmax(0,1fr)}.wheel .c{grid-column:auto;grid-row:auto;border-radius:16px;aspect-ratio:auto;max-width:none}}
+</style>
+<section class="ch" id="c20"><div class="wrap">
+  <div class="ch-h"><span class="no">20</span><h3>アウターブランディングと発信の一貫性</h3><p class="msg">アウターブランディングは、ブランドの価値や世界観を社外に伝え、選ばれる理由をつくる取り組みです。その発信を一貫させることで、ブランドの印象が明確になり、信頼とファンが育ちます。</p></div>
+  <div class="g2">
+    <div class="card"><h4>発信の一貫性をつくる構成要素</h4><p style="font-size:14px">次の要素をそろえることで、すべての発信で同じブランドらしさを伝えられる。</p>
+      <div class="wheel mt"><span><b>メッセージ</b>何を伝えるか</span><div class="c">ブランドの<br>世界観<br><small style="font-weight:400">例:Café Hinata</small></div><span><b>コンセプト</b>ブランドの核となる考え方</span><span><b>デザイン</b>色・ロゴ・写真の雰囲気</span><span><b>トーン</b>言葉づかい・表現の雰囲気</span></div>
+      <p class="mt" style="text-align:center"><span class="chip t" style="display:inline-block"><b>体験</b>:店頭での接客・サービスの印象</span></p></div>
+    <div class="card g"><h4>カフェの具体例:Café Hinata の発信の一貫性</h4><table class="t" style="box-shadow:none"><tbody>
+      <tr><th>コンセプト</th><td>日常に、やすらぎのひとときを。</td></tr><tr><th>メッセージ</th><td>ゆっくり過ごせる心地よいカフェ</td></tr><tr><th>デザイン</th><td>やわらかな色合い(アイボリー・グリーン・木目)</td></tr><tr><th>トーン</th><td>あたたかく、やさしい言葉(例:「ほっとひと息、いかがですか?」)</td></tr><tr><th>体験</th><td>落ち着いた店内、ていねいな接客、季節のメニュー</td></tr></tbody></table></div>
+  </div>
+  <div class="ba mt"><div class="b4"><h4>一貫性がない例</h4><ul><li>SNSはカジュアル</li><li>店頭は高級感</li><li>広告のメッセージが毎回ちがう</li></ul><p class="mt">⇒ 印象がぶれ、何のブランドか分かりにくい</p></div><span>→</span><div class="af"><h4>一貫性がある例</h4><ul><li>どの媒体でも「やすらぎのカフェ」という同じメッセージ</li><li>デザイン・言葉づかいも統一</li></ul><p class="mt">⇒ ブランドの世界観が伝わり、覚えてもらいやすい</p></div></div>
+  <p class="lbl">関連する主要概念</p>
+  <div class="chips"><span class="chip t">アウターブランディング:価値を社外に伝え、認知・理解・共感・選択につなげる</span><span class="chip t">発信の一貫性:メッセージ・デザイン・トーン・体験をそろえ、印象を安定させる</span><span class="chip t">タッチポイント:店舗・Webサイト・SNS・広告・パッケージ・接客</span><span class="chip t">ブランドイメージ:発信の積み重ねで心の中に形成される印象</span><span class="chip t">ブランドガイドライン:ロゴ・色・フォント・言葉づかいなどのルール</span></div>
+  <div class="sum"><b>要点</b><ul><li>アウターブランディングは、ブランドの価値を社外に伝え、選ばれる理由をつくる。</li><li>発信の一貫性で、ブランドの印象が明確になり、信頼と愛着が育つ。</li><li>メッセージ・デザイン・トーン・体験などの要素をそろえ、すべてのタッチポイントで統一する。</li><li>コンセプトを軸に、ブランドガイドラインでルールを定め、継続して一貫した発信を行う。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(20/30)</summary><img data-n="20" alt="元スライド 20"></details>
+</div></section>
+
+<section class="ch" id="c21"><div class="wrap">
+  <div class="ch-h"><span class="no">21</span><h3>BtoCとBtoBの意思決定</h3><p class="msg">BtoC(企業から個人へ)とBtoB(企業から企業へ)では、商品・サービスの選ばれ方(意思決定のプロセス・関わる人・重視する基準)が異なります。違いを理解し、適切なブランド戦略を考えましょう。</p></div>
+  <div class="scroll"><table class="t" style="min-width:560px"><thead><tr><th>比較項目</th><th>BtoC(個人向け)</th><th class="g">BtoB(企業向け)</th></tr></thead><tbody>
+    <tr><th>意思決定者</th><td>多くは個人(自分の判断で決める)</td><td>複数の関係者・部門(担当、上司、経営層など)</td></tr>
+    <tr><th>重視する基準</th><td>好き・共感・体験・デザイン・価格の納得感</td><td>課題解決の効果・信頼性・導入のしやすさ・継続的な支援</td></tr>
+    <tr><th>検討期間</th><td>短い(その場で決めることも)</td><td>比較・検討に時間がかかる(社内での確認・承認を経る)</td></tr>
+    <tr><th>意思決定の特徴</th><td>感情的・直感的な判断が起こりやすい</td><td>論理的・合理的な判断が中心になる</td></tr></tbody></table></div>
+  <div class="g2 mt">
+    <div class="card"><h4>BtoCの例(一般の来店客)</h4><p>「雰囲気が好き」「おいしそう」「ちょっと休憩したい」などの気持ちで来店を決める。</p></div>
+    <div class="card g"><h4>BtoBの例(企業の発注)</h4><p>「社員向けのコーヒーを安定して提供したい」「品質やサポートも重視したい」など、業務のニーズに基づいて導入を決める(例:オフィスへの定期提供)。</p></div>
+  </div>
+  <p class="lbl">理解しておきたい主要概念</p>
+  <div class="g5">
+    <div class="card"><h4>意思決定プロセス</h4><p>BtoCは「知る→好きになる→買う」、BtoBは「課題認識→比較検討→社内承認→導入」が基本。</p></div>
+    <div class="card"><h4>意思決定者・関与者</h4><p>BtoCは主に個人。BtoBは担当者だけでなく、上司・関連部門・経営層など複数の人が関わる。</p></div>
+    <div class="card"><h4>重視する価値</h4><p>BtoCは「楽しさ・共感・自己表現」などの情緒的価値。BtoBは「業務効率・コストの妥当性・信頼性・サポート」などの機能的価値。</p></div>
+    <div class="card"><h4>検討期間・検討の深さ</h4><p>BtoCは短期で直感的に決まることが多い。BtoBは情報収集や比較、社内調整を経るため、検討が長く、より慎重。</p></div>
+    <div class="card g"><h4>ブランドの訴求ポイント</h4><p>BtoCでは「世界観・体験・共感」を通じて選ばれるブランドをつくる。BtoBでは「専門性・実績・継続的な支援」を示し、信頼されるパートナーとしてのブランドを築く。</p></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>BtoCは個人の感情や体験が意思決定に大きく影響する。</li><li>BtoBは複数の関係者による論理的・合理的な判断が中心。</li><li>意思決定者・基準・検討期間の違いを踏まえて戦略を設計する。</li><li>カフェでも、一般の来店客(BtoC)と企業の発注(BtoB)では、訴求すべき価値や伝え方が異なる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(21/30)</summary><img data-n="21" alt="元スライド 21"></details>
+</div></section>
+
+<!-- PART 6 -->
+<div class="part" id="p6"><div class="wrap"><h2>測定・刷新・実践</h2><span>第22〜24章 ・ ブランド測定とKPI、リブランディング、90日実践計画</span></div></div>
+
+<style>
+.loop4 svg{width:100%;max-width:380px;height:auto;display:block;margin:auto}
+</style>
+<section class="ch" id="c22"><div class="wrap">
+  <div class="ch-h"><span class="no">22</span><h3>ブランド測定とKPI</h3><p class="msg">ブランドの認知・イメージ・好意・選ばれる理由などを、調査や指標で定量・定性の両面から把握し、ブランドの強さや成長を確認すること。目標(KPI)で成長を管理します。</p></div>
+  <div class="g2 wide" style="--gc:minmax(0,1.3fr) minmax(0,1fr)">
+    <div><p class="lbl" style="margin-top:0">ブランドのKPI設定(架空の「陽だまりカフェ」)― 狙い:「くつろげて、心がやすらぐ地域の定番カフェ」を目指す</p>
+      <table class="t"><thead><tr><th>ブランドの観点</th><th>設定するKPIの例(測定する内容)</th></tr></thead><tbody>
+        <tr><th>認知</th><td>店名やブランドの想起(どれくらい思い出してもらえるか)</td></tr>
+        <tr><th>イメージ</th><td>「くつろげる」「やすらげる」などのイメージの想起</td></tr>
+        <tr><th>好意・信頼</th><td>ブランドへの好意度・信頼度(どれくらい好き・信頼しているか)</td></tr>
+        <tr><th>利用・選好</th><td>来店意向や再来店意向(また来たいと思うか)</td></tr>
+        <tr><th>ロイヤルティ</th><td>継続利用の意向や、知人への推奨意向(おすすめしたいか)</td></tr></tbody></table>
+      <p class="ref">代表的な測定フレームワーク:<a href="#c05">CBBE(4階層6要素)</a>・<a href="#c04">アーカーの5要素</a></p></div>
+    <div class="card loop4"><h4>測定から改善までの流れ</h4><p style="font-size:14px">測定は「測って終わり」ではなく、結果をもとに改善し、ブランドを継続的に強くしていくことが重要。</p>
+      <svg viewBox="0 0 360 330" role="img" aria-label="目標設定、測定、分析、改善が円環状に回り、ブランドの継続的な成長につながる図">
+        <defs><marker id="m22" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--gold)"/></marker></defs>
+        <g fill="none" stroke="var(--gold)" stroke-width="7" marker-end="url(#m22)"><path d="M232 62 Q290 80 304 132"/><path d="M304 202 Q290 260 232 278"/><path d="M128 278 Q70 260 56 202"/><path d="M56 132 Q70 80 128 62"/></g>
+        <circle cx="180" cy="168" r="58" fill="var(--teal)"/><text x="180" y="162" text-anchor="middle" fill="#fff" font-weight="900" font-size="14">ブランドの</text><text x="180" y="182" text-anchor="middle" fill="#fff" font-weight="900" font-size="14">継続的な成長</text>
+        <g text-anchor="middle" font-size="14" font-weight="900" fill="var(--ink)">
+          <g transform="translate(180 44)"><circle r="38" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/><text y="-2">①目標設定</text><text y="16" font-size="11" font-weight="400">KPIを決める</text></g>
+          <g transform="translate(316 168)"><circle r="38" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/><text y="-2">②測定</text><text y="16" font-size="11" font-weight="400">現状を把握</text></g>
+          <g transform="translate(180 290)"><circle r="38" fill="var(--card)" stroke="var(--teal)" stroke-width="3"/><text y="-2">③分析</text><text y="16" font-size="11" font-weight="400">課題・強み</text></g>
+          <g transform="translate(44 168)"><circle r="38" fill="var(--card)" stroke="var(--gold)" stroke-width="3"/><text y="-2">④改善</text><text y="16" font-size="11" font-weight="400">施策に反映</text></g>
+        </g>
+      </svg></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>ブランド測定の目的:認知・イメージ・好意・選好などを把握し、ブランドの価値と成長を確認する。</li><li>CBBEで顧客の心の中のブランド価値を4階層6要素で、アーカーでブランド・エクイティを5要素で把握できる。</li><li>KPIの設定:ブランドの狙いに合わせ、認知・イメージ・信頼・利用・ロイヤルティなどの指標を決める。</li><li>継続的な改善:目標設定→測定→分析→改善のサイクルで、ブランドを継続的に強くしていく。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(22/30)</summary><img data-n="22" alt="元スライド 22"></details>
+</div></section>
+
+<section class="ch" id="c23"><div class="wrap">
+  <div class="ch-h"><span class="no">23</span><h3>リブランディングの進め方</h3><p class="msg">リブランディングとは、ブランドの方向性や価値を見直し、市場・顧客の変化に合わせて新たなブランドを築き直す取り組みです。</p></div>
+  <div class="g4">
+    <div class="card"><h4><span class="k">1</span>現状分析と課題の特定</h4><p>ブランドの現状を多角的に確認し、見直すべき課題を明確にする。</p><p class="mt" style="font-size:13.5px"><b>確認する視点</b>:顧客の認識・イメージ/市場や競合の動き/自社の強み・弱み/ブランドの一貫性</p></div>
+    <div class="card"><h4><span class="k">2</span>新しいブランドの設計</h4><p>目指す姿を定め、ブランドの核となる価値・想い・表現を再設計する。</p><p class="mt" style="font-size:13.5px"><b>設計する要素</b>:ブランドの目的・提供価値/ブランドパーソナリティ・ビジュアル・言葉</p></div>
+    <div class="card"><h4><span class="k">3</span>施策の実行と展開</h4><p>新しいブランドを社内外に展開し、顧客との接点で一貫した体験を提供する。</p><p class="mt" style="font-size:13.5px"><b>主な施策の例</b>:店舗・商品・サービスの見直し/ロゴ・デザイン・情報発信の刷新</p></div>
+    <div class="card g"><h4><span class="k">4</span>定着と継続的な改善</h4><p>新しいブランドが顧客に浸透しているかを確認し、必要に応じて改善を続ける。</p><p class="mt" style="font-size:13.5px"><b>確認・改善の視点</b>:顧客の反応やブランドイメージの変化/社内への浸透・運用の見直し</p></div>
+  </div>
+  <p class="lbl">具体例:カフェのリブランディング</p>
+  <div class="ba"><div class="b4"><h4>Before(見直し前)</h4><ul><li>価格は手頃だがブランドの印象が弱い</li><li>周辺に競合が増え、選ばれにくくなった</li><li>「どんなカフェか」が伝わりにくい</li></ul></div><span>→</span><div class="af"><h4>After(リブランディング後:森のカフェ)</h4><ul><li>「自然とくつろげるカフェ」という価値を明確化</li><li>ロゴ・店内・メニューをコンセプトに合わせて刷新</li><li>落ち着いて過ごせる特別な体験を提供</li></ul></div></div>
+  <p class="ref">リブランディングでも、<a href="#c05">CBBE</a>の各階層と<a href="#c04">アーカーの5要素</a>を総合的に強化します。</p>
+  <div class="sum"><b>要点</b><ul><li>リブランディングは、ブランドの価値と方向性を時代や顧客の変化に合わせて再構築する。</li><li>進め方は「①現状分析 ②ブランド設計 ③実行・展開 ④定着・改善」の4ステップ。</li><li>CBBEの4階層6要素で、顧客の心の中にあるブランドの強さを体系的に理解する。</li><li>アーカーの5要素を高め、ブランドの資産価値を強化する。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(23/30)</summary><img data-n="23" alt="元スライド 23"></details>
+</div></section>
+
+<style>
+.d90{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-radius:16px;overflow:hidden}
+.d90>div{padding:18px;background:var(--card);border-top:10px solid var(--teal)}
+.d90>div:nth-child(2){background:var(--tl)}.d90>div:nth-child(3){border-top-color:var(--gold)}
+.d90 small{font-weight:900;color:var(--gold)}.d90 h4{font-size:20px;font-weight:900;margin:2px 0 6px}
+.d90 label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:14.5px;cursor:pointer}
+.d90 input{width:22px;height:22px;flex:none;accent-color:var(--gold);margin:1px 0 0}
+.d90 label:has(input:checked) span{color:var(--mut);text-decoration:line-through}
+.prog{display:flex;gap:12px;align-items:center;margin:0 0 12px;font-weight:700;flex-wrap:wrap}
+.prog .bar{width:200px;height:12px;border-radius:999px;background:var(--line);overflow:hidden}.prog .bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.prog button{min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--teal);background:var(--card);font-weight:700;cursor:pointer;font-size:14px}
+@media(max-width:820px){.d90{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ch" id="c24"><div class="wrap">
+  <div class="ch-h"><span class="no">24</span><h3>小さく始める90日実践計画</h3><p class="msg">ブランドづくりは、完璧を目指すよりも、小さく始めて短いサイクルで形にすることが成功の近道です。ブランドの考え方を、90日で「決める・つくる・届ける・見直す」まで一巡し、実際の活動に落とし込むための実践プランです。</p></div>
+  <div class="g3">
+    <div class="card"><h4>なぜ「小さく始める」のか?</h4><ul><li>準備に時間をかけすぎず、早く形にできる</li><li>実際の反応を見ながら改善できる</li><li>無理のない範囲で、継続しやすい</li></ul></div>
+    <div class="card" style="grid-column:span 2"><h4>実践の流れ(4ステップ)</h4><ol class="flow end mt"><li>1 目的を決める<br>ブランドで実現したい姿を言葉にする</li><li>2 価値を明確にする<br>独自の価値を整理する</li><li>3 体験に落とし込む<br>商品・空間・接客・発信に反映する</li><li>4 振り返って改善する<br>次のアクションを決める</li></ol></div>
+  </div>
+  <p class="lbl">90日実践計画の全体像 ― 架空の「やすらぎカフェ」の取り組みをチェックリストにしました</p>
+  <div class="prog"><span>チェック済み <b id="pd">0</b> / <span id="pt">0</span></span><span class="bar"><i id="pb"></i></span><button type="button" id="pr">リセット</button></div>
+  <div class="d90" id="d90">
+    <div><small>1〜30日 ・ 土台づくり</small><h4>ブランドの方向性を決める</h4><p style="font-size:14px">誰に・どんな価値を・どのように届けるかを明確にする。</p></div>
+    <div><small>31〜60日 ・ 形にする</small><h4>ブランドを見える形にする</h4><p style="font-size:14px">コンセプトや世界観を、商品・店づくり・発信に反映する。</p></div>
+    <div><small>61〜90日 ・ 届けて整える</small><h4>お客さまに届けて見直す</h4><p style="font-size:14px">実際の反応を踏まえ、伝え方や体験を調整し、次の改善につなげる。</p></div>
+  </div>
+  <div class="sum"><b>要点</b><ul><li>90日で「決める・つくる・届ける・見直す」を一巡する。</li><li>小さく始めて、実践しながら改善する。4つの手順(目的・価値・体験・改善)で迷わず進められる。</li><li>カフェの例のように、自社のブランドにも当てはめて具体的に計画する。</li><li>90日後は、得られた学びをもとに、次の成長サイクルへつなげる。</li></ul></div>
+  <details class="slide"><summary>元のスライドを見る(24/30)</summary><img data-n="24" alt="元スライド 24"></details>
+</div></section>
+
+<!-- GLOSSARY -->
+<style>
+.gl-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
+.gl-tools input{min-height:44px;font-size:16px;padding:6px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);width:min(100%,24em)}
+.gl-tools button{min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--teal);background:var(--card);font-weight:700;cursor:pointer;font-size:14px}
+.gl-tools button[aria-pressed=true]{background:var(--teal);color:#fff}
+.gcat{grid-column:1/-1;margin:18px 0 2px;font-weight:900;font-size:20px;color:var(--teal);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.gcat small{font-size:14px;color:var(--mut);font-weight:700}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.term h4{font-size:17px;color:var(--ink)}.term h4::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--gold);margin-right:8px}
+.term h4 small{font-size:12px;color:var(--mut);font-weight:700;margin-left:6px}
+.term p{font-size:14.5px;margin-top:4px}.term .eg{color:var(--mut);font-size:14px;margin-top:6px}
+footer{background:var(--deep);color:#cfe3de;font-size:14px}footer p{max-width:1240px;margin:0 auto 6px}
+</style>
+<div class="part" id="glossary"><div class="wrap"><h2>用語集</h2><span>6分野36語 ・ 意味と具体例</span></div></div>
+<section class="ch"><div class="wrap">
+  <div class="gl-tools"><input id="gq" type="search" placeholder="用語を検索(例:想起、トンマナ、NPS)" aria-label="用語を検索"><div id="gf" style="display:flex;flex-wrap:wrap;gap:6px"></div></div>
+  <div class="terms" id="terms"></div>
+  <p id="gempty" hidden style="color:var(--mut);margin-top:12px">該当する用語はありません。</p>
+  <details class="slide"><summary>元の用語集ページを見る(25〜30/30)</summary><div id="gslides"></div></details>
+</div></section>
+
+<footer class="band">
+  <p>提供PDF『ブランディング基礎』(全30ページ、うち用語集6ページ)をウェブページとして再構成したものです。図は元資料の内容をもとに描き直した概念図で、カフェや店名などの例はすべて資料内の架空例です。</p>
+  <p>各章の「元のスライドを見る」から原本のページを確認できます。</p>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let st={};try{st=JSON.parse(localStorage.getItem('br-state')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('br-state',JSON.stringify(st))}catch(e){}};
+
+/* slide images */
+const ia=n=>{const s=String(n).padStart(2,'0');return {src:`img/s${s}-800.webp`,srcset:`img/s${s}-800.webp 800w, img/s${s}-1672.webp 1672w`}};
+document.querySelectorAll('details.slide img[data-n]').forEach(im=>{const a=ia(im.dataset.n);Object.assign(im,{loading:'lazy',decoding:'async',width:1672,height:941});im.sizes='(max-width: 960px) 100vw, 900px';im.srcset=a.srcset;im.src=a.src});
+$('gslides').innerHTML=[25,26,27,28,29,30].map(n=>{const a=ia(n);return `<img style="margin-bottom:12px" src="${a.src}" srcset="${a.srcset}" sizes="(max-width: 960px) 100vw, 900px" width="1672" height="941" loading="lazy" decoding="async" alt="元の用語集 ${n}/30">`}).join('');
+
+/* CBBE pyramid */
+const P={
+res:['第4階層 ・ 関係性','レゾナンス(共鳴)','ブランドとの深い絆・共鳴。ブランドに愛着を持ち、繰り返し利用し、他者にもすすめたいという強い関係。','「みどりカフェがあると、日常がちょっと豊かになる」と感じ、友人にも紹介。'],
+jud:['第3階層 ・ 反応','ジャッジメント(評価)','品質・信頼性・独自性などの理性的な評価。','「コーヒーが本格的で信頼できる」(評価)'],
+fee:['第3階層 ・ 反応','フィーリング(感情)','うれしい・くつろげる・親しみなどの感情的な反応。','「落ち着いてリラックスできる」(感情)'],
+per:['第2階層 ・ 意味','パフォーマンス(機能的価値)','商品・サービスの品質や利便性など、機能的な価値。','「豆にこだわったおいしいコーヒー」(機能)'],
+ima:['第2階層 ・ 意味','イメージ(象徴的価値)','ブランドがもつ雰囲気・パーソナリティ・ライフスタイルとの適合。','「自然でやさしい、心地よいカフェ」(イメージ)'],
+sal:['第1階層 ・ 認知','セイリエンス(ブランド認知・想起)','特定の場面やニーズで、そのブランドを思い出し、認知している状態。','「カフェでゆっくりしたいとき、まず『みどりカフェ』が思い浮かぶ」。']};
+const showP=k=>{const d=P[k];$('cdet').innerHTML=`<small>${esc(d[0])}</small><h4>${esc(d[1])}</h4><p>${esc(d[2])}</p><p class="eg"><b>みどりカフェの例</b> ${esc(d[3])}</p>`;$('pyr').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+$('pyr').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showP(b.dataset.k)});showP('sal');
+
+/* tone */
+const T=[['お知らせ','新メニューが登場しました!','新しい季節のメニューをご用意いたしました。'],['来店の案内','気軽にお立ち寄りください!','ゆったりとしたひとときをお過ごしください。'],['商品の紹介','香りがよくてほっとするコーヒーです。','豊かな香りとやさしい味わいのコーヒーです。']];
+const tone=i=>{$('msgs').innerHTML=T.map(r=>`<div><b>${esc(r[0])}</b><p>${esc(r[1+i])}</p></div>`).join('');document.querySelectorAll('.tone-sw button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===i))};
+document.querySelector('.tone-sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)tone(+b.dataset.t)});tone(0);
+
+/* 90 days */
+const D=[['ターゲット:ゆったり過ごしたい人','提供価値:くつろぎと心のリフレッシュ','コンセプト:「日常に、やすらぎの一杯を」'],['コンセプトに合うメニューを用意(例:季節のドリンク、焼き菓子)','店内の雰囲気を統一(落ち着いた色・素材)','店の紹介やメニューをSNSで発信'],['店頭や会話での声をもとに、人気メニューの提供方法を調整','発信内容を見直し、コンセプトがより伝わる表現に更新']];
+const cols=$('d90').children;D.forEach((items,i)=>cols[i].insertAdjacentHTML('beforeend',items.map((t,j)=>{const k=`d${i}-${j}`;return `<label><input type="checkbox" data-k="${k}"${st[k]?' checked':''}><span>${esc(t)}</span></label>`}).join('')));
+const boxes=[...$('d90').querySelectorAll('input')];
+const upd=()=>{const n=boxes.filter(b=>b.checked).length;$('pd').textContent=n;$('pt').textContent=boxes.length;$('pb').style.width=n/boxes.length*100+'%'};
+$('d90').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;if(e.target.checked)st[k]=1;else delete st[k];save();upd()});
+let undo=null;$('pr').addEventListener('click',()=>{if(undo){st=undo;undo=null;$('pr').textContent='リセット'}else{undo={...st};boxes.forEach(b=>delete st[b.dataset.k]);$('pr').textContent='元に戻す'}boxes.forEach(b=>b.checked=!!st[b.dataset.k]);save();upd()});upd();
+
+/* glossary */
+const G=[
+['ブランドの基本',[
+['ブランド','','商品・サービス・企業などが、顧客の心の中に持つ「独自の価値やイメージの総体」。','単なる「飲料」ではなく、「爽やかで信頼できる飲料ブランド」として認識されている。'],
+['ブランディング','','ブランドの価値やイメージを計画的に作り、育て、顧客との関係を長期的に強化していく活動。','ロゴ・パッケージ・広告・店舗体験などを一貫して設計し、「品質と安心」を伝え続ける取り組み。'],
+['ブランド戦略','','ブランドで「どのような価値を、どの顧客に、どのように提供するか」を決め、実行するための中長期の方針・計画。','「働く世代に、手軽で健康的な食を提供する」と定め、商品開発・価格・コミュニケーションを統一する。'],
+['アイデンティティ','','ブランドが「自分たちらしさ」として、社会に一貫して示す核となる価値・考え方・表現の設計(ブランドの内部定義)。','理念「人の挑戦を支える」、ロゴ、ブランドカラー(ティール)、トーン&マナーを定める。'],
+['ブランドイメージ','','顧客や社会がそのブランドに対して持つ印象・連想・評価(ブランドの外部認識)。','「信頼できる」「デザインが洗練されている」「環境に配慮している」といったイメージ。'],
+['ブランドエクイティ','','ブランドがもたらす資産的な価値。顧客の選好や価格許容度、ロイヤルティなど、競争優位の源泉となる総合的な価値。','同じ機能の商品でも、ブランドの信頼や愛着があるために選ばれ続け、指名買いが起こる。']]],
+['資産と顧客心理',[
+['再認','さいにん','見聞きしたときに「知っているブランドだ」と認識できること。最も基本的なブランドの認知。','店頭で商品を見て「このブランド、知っている」と気づく。'],
+['純粋想起','じゅんすいそうき','ヒント(選択肢)を出されずに、特定のカテゴリーで思い浮かぶブランドを挙げられること。','「ランニングシューズのブランドは?」と聞かれて、特定のブランド名を思い出す。'],
+['第一想起','だいいちそうき','あるカテゴリーで、最初に思い浮かぶブランドのこと。トップ・オブ・マインドとも呼ぶ。','「カフェといえば?」と聞いて、最初に思い浮かぶブランド名がそれである。'],
+['知覚品質','ちかくひんしつ','消費者が主観的に感じる、そのブランドの品質の高さ。実際の客観的品質とは異なる場合がある。','「このブランドは、つくりがしっかりしていて高品質だと感じる。」'],
+['ブランド連想','ブランドれんそう','ブランド名を思い浮かべたときに連想されるイメージ、意味、価値などの総体。','あるアウトドアブランドから「自然・冒険・信頼・本格的」といったイメージを連想する。'],
+['ブランドロイヤルティ','','そのブランドを継続的に選び、繰り返し購入・利用する傾向。ブランド資産の重要な構成要素。','同じブランドの化粧品を何度もリピートして購入し、他のブランドに乗り換えない。']]],
+['戦略と顧客理解',[
+['パーパス','','ブランドが社会において果たす存在意義・目的。事業の判断や活動のよりどころになる。','「人と地球にやさしい暮らしをひろげる」を掲げる生活用品ブランド。'],
+['ポジショニング','','市場の中で、自社ブランドを競合と区別して、顧客の心の中に望ましい位置で認識してもらう戦略。','カフェ市場で、「仕事や勉強に集中できる落ち着いたカフェ」として位置づける。'],
+['ターゲット','','ブランドが価値を届ける中心となる顧客層。ニーズや行動、価値観が共通する人々のグループ。','「健康的な食生活に関心があり、忙しくても手軽に続けたい20〜30代の働く人」をターゲットにする。'],
+['インサイト','','顧客自身も明確に意識していない、行動の背景にある本質的な欲求や動機。','「単に便利なだけでなく、忙しい中でも“ちゃんとできている”という安心感がほしい」という気持ちを見つける。'],
+['価値提案','','ターゲットの課題や欲求を満たす、ブランドならではの価値(ベネフィット)の具体的な提案。','「短時間でも栄養バランスのとれた食事ができる」という価値を、手軽なミールキットで提案する。'],
+['ブランドプロミス','','ブランドが顧客に一貫して提供すると約束する価値・体験。すべての接点で守り続けるべき約束ごと。','「いつでも安心して使える高い品質と、誠実なサポートを提供する」と約束する。']]],
+['表現と識別資産',[
+['VI','ビジュアル・アイデンティティ','ブランドの価値や個性を、視覚要素(ロゴ、カラー、書体、デザインなど)で一貫して表現する仕組み。','ロゴ、ブランドカラー(例:ティールとゴールド)、指定書体。'],
+['トーン&マナー','トンマナ','ブランドの「らしさ」を、言葉づかい・表現のトーン・デザインの雰囲気などで統一するための基準。','言葉はやわらかく親しみやすい、写真は明るく自然な雰囲気。'],
+['タグライン','','ブランドの価値や約束を、短い言葉で印象的に伝えるキャッチフレーズ。','「もっと、いい毎日を。」「人と社会に、やさしい工夫。」'],
+['識別資産','ブランドの識別資産','ブランドを他と区別し、想起や選択につながる独自の資産(名称、ロゴ、シンボル、パッケージなど)の総称。','ブランド名、ロゴ、シンボル、特徴的なパッケージ、ジングル。'],
+['ブランドガイドライン','','ブランドの表現・運用ルールをまとめた基準書。VI、トンマナ、使用例・禁止例などを定め、一貫性を保つ。','ロゴの使用ルール、カラーの指定、表現のNG例を掲載。'],
+['ブランドアーキテクチャ','','複数のブランド(親・サブ・商品など)の関係性や役割を設計し、ブランド全体を体系的に管理する考え方。','企業ブランドの下に、複数の事業ブランドや商品ブランドを配置する。']]],
+['体験と組織',[
+['CX','カスタマーエクスペリエンス','顧客がブランドと接する一連の体験全体。商品・サービスの利用前から利用後までの総合的な体験価値。','ネットでの情報収集、購入時の対応、使い心地、サポートまで含め、「また使いたい」と感じてもらう。'],
+['タッチポイント','','顧客がブランドと接点を持つあらゆる場面・チャネル。','広告、店舗、Webサイト、SNS、商品、問い合わせ窓口、アフターサポートなど。'],
+['ジャーニーマップ','','顧客の行動・思考・感情の流れを時系列で可視化し、体験の課題や改善機会を見つけるための図。','「認知→検討→購入→利用→再購入・推奨」の各段階で、顧客の気持ちやタッチポイントを整理する。'],
+['インナーブランディング','','従業員など組織の内部に対してブランドの価値・理念を浸透させ、共感と行動につなげる活動。','理念の共有、社内研修、表彰制度などで、従業員がブランドを自分ごととして行動できるようにする。'],
+['アウターブランディング','','顧客や社会など組織の外部に向けてブランドの価値を伝え、認知・好意・選択につなげる活動。','広告・PR、SNS発信、店舗デザイン、パッケージ、イベントなどでブランドの魅力を伝える。'],
+['従業員エンゲージメント','','従業員が自社の理念・ビジョンに共感し、仕事に意欲的に取り組み、組織に貢献しようとする心理的なつながり。','「会社の目指すことに共感している」「主体的に改善提案をしている」といった状態。']]],
+['測定と改善',[
+['KPI','','目標達成の進捗を測るための重要な指標。ブランド戦略の効果を定量・定性の両面で確認し、改善の判断に使う。','「ブランド想起の向上」や「指名検索の増加率」などをKPIとして設定し、定期的に確認して施策を改善する。'],
+['ブランド監査','','自社のブランドの現状を多角的に点検・分析し、強み・課題・機会を明らかにするプロセス。戦略見直しや改善の出発点となる。','顧客調査、競合比較、社内ヒアリング、発信内容の点検などを行い、「一貫性はあるか」「期待と実態の差はないか」を確認する。'],
+['NPS','','顧客の推奨度を測る指標。「このブランドを友人や同僚にすすめたいか」を尋ね、ブランドへのロイヤルティの高さを把握する。','購入後のアンケートで「このブランドをすすめたい度合い」を0〜10の11段階で尋ね、結果をもとに顧客体験の改善に活かす。'],
+['LTV','','顧客生涯価値(Life Time Value)の略。1人の顧客が取引期間を通じてブランドにもたらす総合的な価値のこと。','一度の購入で終わらず、継続購入や関連商品の利用、長期利用につながる施策を行い、顧客のLTVを高める。'],
+['リブランディング','','市場環境の変化や事業の方向転換に合わせて、ブランドの戦略・価値・表現(ロゴ、名称、メッセージなど)を大きく見直すこと。','事業の拡大に合わせ、ブランドのコンセプトやロゴ、ブランドメッセージを刷新し、「新しい価値」を明確にして再発信する。'],
+['ブランド価値評価','','ブランドの価値を体系的に評価すること。代表的な枠組みにCBBE(顧客ベースのブランド・エクイティ)とアーカーのブランド・エクイティがある。','CBBEで「どの階層が弱いか」を確認し、アーカーの5要素で強み・課題を整理して、具体的な改善施策につなげる。']]]];
+let cat=-1;
+$('gf').innerHTML=['すべて',...G.map((g,i)=>`${i+1} ${g[0]}`)].map((t,i)=>`<button type="button" data-c="${i-1}" aria-pressed="${i===0}">${esc(t)}</button>`).join('');
+const render=()=>{const q=$('gq').value.trim().toLowerCase();let n=0;
+ $('terms').innerHTML=G.map((g,gi)=>{if(cat>=0&&cat!==gi)return'';const ts=g[1].filter(t=>!q||t.join('').toLowerCase().includes(q));n+=ts.length;if(!ts.length)return'';
+  return `<p class="gcat">用語集 ${gi+1} ${esc(g[0])} <small>${ts.length}語</small></p>`+ts.map(t=>`<div class="card term"><h4>${esc(t[0])}${t[1]?`<small>${esc(t[1])}</small>`:''}</h4><p>${esc(t[2])}</p><p class="eg">具体例:${esc(t[3])}</p></div>`).join('')}).join('');
+ $('gempty').hidden=n>0};
+$('gq').addEventListener('input',render);
+$('gf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=+b.dataset.c;$('gf').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+render();
+}
+</script>
+</body>
+</html>
